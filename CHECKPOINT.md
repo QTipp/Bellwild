@@ -1,5 +1,7 @@
 # Checkpoint
 
+> Historical notes from the supplied build. For the current redesign and verification see [CLAUDE-HANDOFF.md](CLAUDE-HANDOFF.md).
+
 ## Done
 
 - **Every milestone in the brief is playable**: the opening, foundry, archive, tower, hatch, three endings, credits, album and harder routes

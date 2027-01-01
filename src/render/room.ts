@@ -77,6 +77,45 @@ export function buildRoom(def: RoomDef, L: Level, layers: { floor: string[]; wal
   if (supplied) shape();
   for (let i = 0; i < sx * sz * 0.02; i++) { const x = r.next() * sx, z = r.next() * sz; if (at(x, z) && L.dist(x, z) > 0.4 && (def.biome === 'orchard') && r.next() < 0.5) placed.push({ f: `tuft${r.int(6)}`, x, z, y: 0, slope: 0, sway: 1, group: 0, blur: 0 }); }
   if (layers.floor.includes('gilt')) for (let z = 0; z < sz; z += S) for (let x = 0; x < sx; x += S) { const rug = (a: number, b: number) => at(x + S / 2 + a * S, z + S / 2 + b * S)?.t === 'carpet'; if (!rug(0, 0)) continue; const G = fl('gilt'), i = 0.12, w = 0.07, L = !rug(-1, 0), R1 = !rug(1, 0), U = !rug(0, -1), V = !rug(0, 1), x0 = x + (L ? i : 0), x1 = x + S - (R1 ? i : 0), z0 = z + (U ? i : 0), z1 = z + S - (V ? i : 0); if (L) top(x + i, z0, x + i + w, z1, 0.003, G); if (R1) top(x + S - i - w, z0, x + S - i, z1, 0.003, G); if (U) top(x0, z + i, x1, z + i + w, 0.003, G); if (V) top(x0, z + S - i - w, x1, z + S - i, 0.003, G); }
+  // Brass strips are in the static floor mesh. A dial has thirteen divisions,
+  // with a split mark at midnight. Leave the centres free for combat tells.
+  if (layers.floor.includes('gilt')) {
+    const brass=fl('gilt');
+    const band=(x:number,z:number,X:number,Z:number,width:number,tone:number)=>{
+      const dx=X-x,dz=Z-z, k=width/(2*Math.hypot(dx,dz)), u=k*dz,v=-k*dx;
+      const P=[[x+u,.011,z+v],[X+u,.011,Z+v],[x-u,.011,z-v],[X-u,.011,Z-v]];
+      F.quad(P,P.map(q=>uvF(q[0],q[2])),[brass,0,0,0],P.map(()=>[tone,1,HALF,HALF]));
+    };
+    for(const [x,z,X,Z] of D.inlay??[]) {
+      for(const m of [0,.135]) {
+        const w=m?.036:.079;
+        band(x+m,z+m,X-m,z+m,w,.81); band(x+m,Z-m,X-m,Z-m,w,.81);
+        band(x+m,z+m,x+m,Z-m,w,.81); band(X-m,z+m,X-m,Z-m,w,.81);
+      }
+    }
+    for (const [x,z,r] of D.dials??[]) {
+      const tick=Math.PI*2/13, pos=(a:number,b:number):[number,number]=>[x+b*Math.sin(a),z-b*Math.cos(a)];
+      for(let i=0;i<13;i++){
+        const a=tick*i;
+        if (r>6.5) {
+          // Thirteen lozenges in the outer course of a boss arena.
+          const point=pos(a,r-1.36),tip=pos(a,r-.68);
+          for (const sign of [-1,1]) {
+            const shoulder=pos(a+sign*.032,r-1);
+            band(...point,...shoulder,.084,.84);
+            band(...shoulder,...tip,.084,.84);
+          }
+          band(...pos(a+tick/2,r-.22),...pos(a+tick/2,r-.75),.15,.73);
+        }
+        for (const rad of [r,r-.16]) for(let j=0;j<5;j++){
+          const step=tick/5;
+          band(...pos(a+j*step,rad),...pos(a+(j+1)*step,rad),rad===r?.067:.031,rad===r?.81:.66);
+        }
+        for(const t of i?[a]:[a-.09/r,a+.09/r])
+          band(...pos(t,r-.16),...pos(t,r-(i?.39:.58)),.086,.93);
+      }
+    }
+  }
   // flights of steps running down from an edge into the water: [x0, z0, x1, z1, count, drop, axis]
   for (const [x0, z0, x1, z1, n, drop, ax] of (D.steps ?? []) as [number, number, number, number, number, number, string][]) for (let i = 0; i < n; i++) { const a = i / n, b = (i + 1) / n, y = -(i + 1) * drop, X0 = ax === 'x' ? x0 + (x1 - x0) * a : x0, X1 = ax === 'x' ? x0 + (x1 - x0) * b : x1, Z0 = ax === 'z' ? z0 + (z1 - z0) * a : z0, Z1 = ax === 'z' ? z0 + (z1 - z0) * b : z1; box(X0, Z0, X1, Z1, -1.6, y, wl(wallS), fl('pave')); }
   // walls: broken courses in ruins, straight ones elsewhere

@@ -1,6 +1,6 @@
 // Serves dist/web on this computer and your home network. Usage: node tools/serve.mjs [port]
 import http from 'node:http'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { pathToFileURL } from 'node:url';
-const TYPES = { html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', css: 'text/css; charset=utf-8', json: 'application/json', webmanifest: 'application/manifest+json', png: 'image/png', jpg: 'image/jpeg', woff: 'font/woff' };
+const TYPES = { mp3: 'audio/mpeg', wav: 'audio/wav', html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', css: 'text/css; charset=utf-8', json: 'application/json', webmanifest: 'application/manifest+json', png: 'image/png', jpg: 'image/jpeg', woff: 'font/woff' };
 export function serve(port = 8080, root = path.resolve(import.meta.dirname, '../dist/web')) {
   const s = http.createServer((q, r) => { let u; try { u = decodeURIComponent(new URL(q.url, 'http://x').pathname); } catch { r.statusCode = 400; return r.end(); } if (u.endsWith('/')) u += 'index.html'; const f = path.join(root, path.normalize(u)); if (!f.startsWith(root + path.sep)) { r.statusCode = 403; return r.end(); } fs.readFile(f, (e, d) => { if (e) { r.statusCode = 404; return r.end('Not found'); } r.setHeader('Content-Type', TYPES[f.split('.').pop()] ?? 'application/octet-stream'); r.setHeader('Cache-Control', /index\.html$|sw\.js$/.test(f) ? 'no-cache' : 'max-age=3600'); r.end(d); }); });
   return new Promise((ok, no) => { s.once('error', no); s.listen(port, () => ok(s)); });

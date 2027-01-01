@@ -10,8 +10,8 @@ export function browserStore(): { store: Store; durable: boolean } {
   try { const s = window.localStorage, k = 'bw1.probe'; s.setItem(k, '1'); if (s.getItem(k) !== '1') throw 0; s.removeItem(k); return { durable: true, store: { get: x => { try { return s.getItem(x); } catch { return null; } }, set: (x, v) => s.setItem(x, v), del: x => { try { s.removeItem(x); } catch { /* read-only */ } } } }; }
   catch { return { durable: false, store: new MemoryStore() }; }
 }
-export interface Settings { flashes: boolean; shake: boolean; haptics: boolean; aim: boolean; toggle: boolean; shapes: boolean; large: boolean; left: boolean; music: number; sound: number; quality: 'auto' | 'high' | 'medium' | 'low'; captions: boolean }
-export const DEFAULTS: Settings = { flashes: true, shake: true, haptics: true, aim: true, toggle: false, shapes: false, large: false, left: false, music: 0.7, sound: 0.9, quality: 'auto', captions: false };
+export interface Settings { flashes: boolean; shake: boolean; haptics: boolean; aim: boolean; toggle: boolean; shapes: boolean; large: boolean; left: boolean; music: number; sound: number; quality: 'auto' | 'high' | 'medium' | 'low'; captions: boolean; chatter: boolean }
+export const DEFAULTS: Settings = { flashes: true, shake: true, haptics: true, aim: true, toggle: false, shapes: false, large: false, left: false, music: 0.7, sound: 0.9, quality: 'auto', captions: false, chatter: true };
 export interface SlotInfo { slot: number; hero: HeroId; level: number; room: string; time: number; act: number; endings: EndingId[] }
 const K = 'bw1.';
 const wrap = (p: Profile) => { const body = JSON.stringify(p); return JSON.stringify({ v: VERSION, seq: p.seq, sum: hashStr(body), body }); };

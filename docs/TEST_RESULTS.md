@@ -1,5 +1,7 @@
 # Test results
 
+> Historical notes from the supplied build. For the current redesign and verification see [CLAUDE-HANDOFF.md](../CLAUDE-HANDOFF.md).
+
 Build `2e4f60edbeec`, 2027-01-01. Written by `node tools/report.mjs` from the runs themselves.
 
 | Suite | Result |

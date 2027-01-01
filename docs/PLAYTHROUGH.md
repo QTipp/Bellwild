@@ -2,6 +2,10 @@
 
 The opening act is built to the brief's target of 10 to 15 minutes. For scale, an autopilot that skips the reading finishes the whole story in 12 to 14 minutes.
 
+## Conversations
+
+Use **Talk** to hear a personal story or ask about local news. Mara and Tobin offer decisions from the first day. Revisit Lio after restoring the seed, Oren after his quest, Wenna after the Scriptorium and Nell before the final choice. **Journal** keeps each answer under **Promises**. You can finish any route without answering these questions.
+
 ## Act I: the orchard (levels 1 to 3)
 
 1. **New journey**, pick a slot, tap a figure to see its attacks, then **Choose**.

@@ -1,5 +1,7 @@
 # What changed since the last ZIP
 
+> Historical notes from the supplied build. For the current redesign and verification see [CLAUDE-HANDOFF.md](../CLAUDE-HANDOFF.md).
+
 The last ZIP held build `882b1a82de57`. Items, saves and controls (`src/sim/rules.ts`, `src/save`, `src/input`) are the same files as before. Two habits in fights changed, one enemy's and Pip's. Both are listed below.
 
 ## Animations

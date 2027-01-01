@@ -57,6 +57,9 @@ export const seeHero = (p: Hero, a = 0): HeroState => { const go = p.act === 'ru
 const MOVE: Record<string, string> = { basic: 'attack', tech: 'technique', fin: 'finisher', dodge: 'dodge', hurt: 'hurt', dead: 'defeat' };
 /** Metres one cycle of a straight run covers, so feet don't slide: normal running speed at the pack's own timing. */
 export const RUN = 4.3 * 0.432;
+// North and south travel half as far on screen. Keep enough cadence for a run.
+export const VERTICAL_RUN = RUN / 0.70;
+export const straightStride = (dir:Dir) => dir === 'n' || dir === 's' ? VERTICAL_RUN : RUN;
 export class HeroMotion {
   dir: Dir = 'se'; private act = ''; private t = 0; private at: [number, number] | null = null; /** where she is in her stride, from 0 to 1, whichever way she runs: the right boot lands at 0 and the left at a half */ private phase = 0; private stuck = 0; private rest = 0; private last: Pose = { key: 'idle', dir: 'se', ms: 0 }; private tail = false; private look: [number, number] = [0, 0];
   /** dt is real time since the last picture, in seconds. */
@@ -70,7 +73,7 @@ export class HeroMotion {
     if (this.tail) { const ms = this.last.ms + dt * 1000; if (ms < clip(id, 'hurt').total) return (this.last = { key: 'hurt', dir: this.dir, ms }); this.tail = false; this.rest = 0; }
     if (s.act === 'run') {
       // one stride for every heading, moved on only by ground she has just covered on foot: never by time, the camera, a dodge, a blow or a change of room
-      if (before === 'run' && s.going && moved < 0.6) this.phase = (this.phase + (stride(id, this.dir) ? Math.hypot(...project(dx, dz)) / DIAGONAL : moved / RUN)) % 1;
+      if (before === 'run' && s.going && moved < 0.6) this.phase = (this.phase + (stride(id, this.dir) ? Math.hypot(...project(dx, dz)) / DIAGONAL : moved / straightStride(this.dir))) % 1;
       // pushing at a wall, the stride waits where it is, and after a moment she stands
       this.stuck = s.going ? 0 : this.stuck + dt; if (this.stuck <= 0.1) { this.rest = 0; return (this.last = { key: 'run', dir: this.dir, ms: this.phase * clip(id, 'run').total }); }
     }

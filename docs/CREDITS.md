@@ -10,7 +10,8 @@
 | Portraits, hero line-up, title and gear icons | Cropped from the brief's paintings, or from the supplied sprites |
 | The bakery cat, the ducks | Cut out of the brief's paintings and given simple movement in code |
 | Orchard and quay scenery, water, round arena floors, carpets, planks, effects, icons | Drawn in code for this game (`tools/forge`) |
-| Music and sound | Synthesised in code while you play (`src/audio`). No recordings |
+| Prologue | Four original illustrations generated for Bellwild with OpenAI image generation. Composed for the opening in `assets/ui/prologue.jpg` |
+| Music and sound | Seven instrumental loops and eleven effects made for Bellwild with OpenAI Sound, edited, mixed and encoded for local use. The original synthesis code supplies ambience, additional cues and fallback playback |
 | Rooms, dialogue and scene text | Written for this game, following the brief |
 | Crimson Pro, Lora, Inter, Outfit | SIL Open Font License 1.1. Texts in `licences/` |
 

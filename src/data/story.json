@@ -78,8 +78,8 @@
    "title": "A loaf for a stranger",
    "giver": "mara",
    "act": 1,
-   "quote": "“First time in town, love? Funny. I made two loaves again. One’s got your face cut into it.”",
-   "text": "Follow the flour prints across the orchard. Find the missing bread stamp and defeat the Hollow Hart.",
+   "quote": "“You’ll want the heel, won’t you? Funny. I know how you like your bread and I don’t know your name.”",
+   "text": "Mara’s bread stamp has vanished. Follow the flour prints to the ferry, cross the orchard and take the stamp back from the Hollow Hart.",
    "xp": 80,
    "crowns": 60,
    "gift": "A rare coat",
@@ -91,7 +91,7 @@
    "title": "A second maker’s mark",
    "giver": "oren",
    "act": 2,
-   "quote": "“Hold that stamp to the light. Under the flour. That’s my mark, that is. I’ve never made a bread stamp in my life.”",
+   "quote": "“I keep this key under my tongue when I swim. Can’t tell you what it opens. Reckon the map might.”",
    "text": "Oren’s old foundry has been shut for years and he can’t say why. Reopen it. Divert both furnaces, then find out what he was casting.",
    "xp": 120,
    "crowns": 0,
@@ -117,14 +117,14 @@
    "title": "The names beneath the water",
    "giver": "sera",
    "act": 3,
-   "quote": "“The diving bell only goes one way. Down there they wrote everything in books. Somebody kept a list of what the bell has eaten.”",
+   "quote": "“I lit a lamp for every missing name. I ran out of oil before I got past our street. The register is still down there.”",
    "text": "Ride the diving bell to the drowned archive and find the register.",
    "xp": 0,
    "crowns": 0,
    "gift": "",
    "objective": "Take the diving bell down to the archive",
    "accept": "Go down",
-   "more": "Ask what she remembers"
+   "more": "Ask about the dive"
   },
   "register": {
    "title": "The cost of keeping someone",
@@ -143,7 +143,7 @@
    "title": "The keeper’s last morning",
    "giver": "mara",
    "act": 4,
-   "quote": "“Tomorrow it takes everything we’ve got left. So go up there and have a word with him. Take a loaf. He’ll have skipped breakfast.”",
+   "quote": "“Go and knock on his door before he takes the rest of us. Here, give him this. He’ll have skipped breakfast.”",
    "text": "Climb the Crown Tower through the last three dawns and reach the bell.",
    "xp": 220,
    "crowns": 0,
@@ -192,65 +192,65 @@
   }
  },
  "intro": [
-  "Every dawn the bell strikes twelve.",
-  "Twelve strokes hold back the drowned city.",
+  "At dawn, the bell strikes twelve.",
+  "Twelve strokes keep the drowned city below the waves.",
   "Each morning it takes one memory in payment.",
-  "Today it strikes again."
+  "Today, a thirteenth sound. A spoon against a cup."
  ],
  "mara_wait": [
   [
    "mara",
-   "The prints go out past the forge and down to the boat. My stamp’s at the other end of them, I’d put money on it."
+   "Mind the white prints by the forge, love. They go right down to the ferry. I put a crate over the last one to keep the rain off."
   ]
  ],
  "mara_turnin": [
   [
    "mara",
-   "That’s my stamp. Oh, you clever thing. I’ve been pressing loaves with the bottom of a cup."
+   "There’s the nick in the handle. Little teeth. I used to let somebody chew that while I worked."
   ],
   [
    "mara",
-   "Here. This was hanging behind the door with nobody’s name in it. It’ll fit you. I don’t know how I know that."
+   "Try this coat on. I let the sleeves down twice before I stopped knowing who I was doing it for."
   ]
  ],
  "mara_returned": [
   [
    "mara",
-   "Oh."
+   "Turn round a minute. I want to see the back of your head."
   ],
   [
    "mara",
-   "Oh, it’s you. Come here. You’re thin."
+   "Oh, sweetheart. I’d know that cowlick in a crowd of a thousand."
   ],
   [
    "mara",
-   "I kept your end piece."
+   "Come here. I kept your end piece."
   ]
  ],
  "mara_kept": [
   [
    "mara",
-   "You keep hold of it if it’s doing you good."
+   "If it’s keeping you on your feet, hang on to it. I can learn a name twice."
   ],
   [
    "mara",
-   "Sit down a minute. I’ve set two places. I couldn’t tell you why."
+   "Start with the easy bit. Do you take butter?"
   ]
  ],
  "mara_late_return": [
   [
    "mara",
-   "That’s my table. That’s all of you, and there’s me shouting about boots."
+   "I’ve been asking you the same question every morning. You’ve been kind enough to answer it."
   ],
   [
    "mara",
-   "I kept your end piece. All this time I’ve been putting it to one side and calling it waste."
+   "Butter right to the edges. I know. I know you now."
   ]
  ],
  "mara_idle": {
   "returned": [
    "Mind the step. You never do.",
-   "There’s an end piece in the crock. It’s yours, so don’t let Ren near it.",
+   "There’s an end piece in the crock. Yours. I wrote it on the lid this time.",
    "I counted twelve this morning and got to the end before I noticed I was frightened."
   ],
   "kept": [
@@ -279,17 +279,17 @@
  "oren_first": [
   [
    "oren",
-   "Morning. Weapons there, coats there, boots if you’re wet. I do horseshoes mostly. We’ve no horses."
+   "Boots on the dry shelf. Coats on the wet one. Roof leaks. I can mend you a sword, though."
   ]
  ],
  "oren_mark": [
   [
    "oren",
-   "That shield’s got my maker’s mark. I’ve never seen it before."
+   "Turn that stamp over. Twelve bars and a crooked one at the bottom. I cut that mark with a broken file."
   ],
   [
    "oren",
-   "And now the bread stamp. Same mark. Look, under the flour. A little gate with twelve bars."
+   "I’ve checked every tool in here. Half of them have got the same mark. The other half I’ve never seen before."
   ]
  ],
  "oren_more": [
@@ -305,31 +305,35 @@
  "oren_foundry": [
   [
    "oren",
-   "Twelve gates. I built those to hold the lake. A man called Vale had me weld them shut, and then he had the bell take the job out of my head so I’d never argue."
+   "Twelve gates. I know that weld. See the little moons where I lift the rod?"
   ],
   [
    "oren",
-   "So the bell’s been doing the work of twelve gates ever since. On what? What’s it been running on?"
+   "Vale had me seal them. Then he took the job clean out of my head. All that water pressing on the town, and he put the bell in charge of it."
   ],
   [
    "oren",
-   "On us. It’s been running on us. Take this. I made it for somebody your size, and I’d like to have been right about one thing."
+   "I went home and made horseshoes. Eleven years. We haven’t got a horse."
+  ],
+  [
+   "oren",
+   "Take this. I’d like one thing I made to get you home."
   ]
  ],
  "oren_returned": [
   [
    "oren",
-   "There it is. Every rivet. I can feel it in my hands before I can say it."
+   "Give us your hand. Here. Feel that? My fingers are counting rivets. I could walk the length of the dam with my eyes shut."
   ],
   [
    "oren",
-   "The sluice workshop’s open again. Pick yourself something off the rack. No charge. You’re not to argue with me before breakfast."
+   "The sluice workshop’s yours. Pick something off the rack. And put that purse away before you insult me."
   ]
  ],
  "oren_kept": [
   [
    "oren",
-   "Hang on to it, then. If I need to know what I was, I know who to ask."
+   "Keep it. You get the armour. I get another night before I have to remember signing the thing."
   ]
  ],
  "oren_idle": {
@@ -352,21 +356,25 @@
  "lio_returned": [
   [
    "lio",
-   "Oh, that’s cold. No, warm. I cast that. I pressed it out of a gate rivet, because he asked me for something that wouldn’t rot."
+   "I made this out of a rivet. He wanted something to put in the earth that wouldn’t rot."
   ],
   [
    "lio",
-   "It was for a little girl. Vale’s girl, Nell. She’s under the last tree in the Drowned Row. He wouldn’t have a name cut on the stone. He said if it wasn’t written down it might not have happened."
+   "Nell Vale. Under the last apple tree in the Drowned Row. Her father asked me to leave the stone blank."
   ],
   [
    "lio",
-   "I’ll plant this one where people can see it. It’ll grow you a quicker way to the boat, if it’s anything like me."
+   "She used to take one bite out of every apple she could reach. I’ve missed being annoyed about that."
+  ],
+  [
+   "lio",
+   "I’ll grow a path to the ferry. Come back this way and you’ll see."
   ]
  ],
  "lio_kept": [
   [
    "lio",
-   "Keep it warm, then. Bring it back when you’re done."
+   "Put it in a pocket with a hole. A seed likes to know there’s a way out."
   ]
  ],
  "lio_idle": {
@@ -626,8 +634,12 @@
      "Tomorrow it strikes thirteen on purpose, and takes the lot."
     ],
     [
+     "mara",
+     "She made such a mess with jam. I’ve just remembered that. There’s a purple thumbprint under this very table."
+    ],
+    [
      "",
-     "Nobody clears the plates."
+     "One by one, six hands reach under the table."
     ]
    ]
   },
@@ -728,63 +740,71 @@
  "vale_first": [
   [
    "vale",
-   "You’re early. No. You’re late. It’s the thirteenth, isn’t it."
+   "Forgive me. I keep listening for her to interrupt. She never let me finish a sentence."
   ],
   [
    "vale",
-   "I know the bell is cracking. I’ve heard that crack every morning for eleven years. It’s in B flat."
+   "Eleven years I’ve heard the same crack in the bronze. B flat. By the third year I could sleep through it."
   ],
   [
    "vale",
-   "When I stop, she stops. So I don’t stop. I’m sorry about your breakfast. I’m sorry about all of them."
+   "Sometimes I slept through the sound of people downstairs asking me to stop."
   ]
  ],
  "vale_free": [
   [
    "",
-   "The last red cord parts. Vale sits down on the boards as if someone had cut his strings too."
+   "The last cord snaps. Vale opens his hand. The rope has worn a groove across his palm."
   ],
   [
    "vale",
-   "I built the gates to open. Then she went under testing the last one, and I couldn’t stand to hear them move."
+   "She was on the measuring step. I could see the top of her red hood. I turned the key and I couldn’t see it any more."
   ],
   [
    "nell",
-   "Papa. There’s a hatch. It’s little. You always said it was for inspecting."
+   "Papa. Down here. The little door you said I mustn’t touch."
+  ],
+  [
+   "vale",
+   "You can touch it, love."
   ]
  ],
  "nell_first": [
   [
    "nell",
-   "You’re the one with the loaf. I can smell it. Well, I can remember smelling it. Somebody lent me that one."
+   "You smell of bread. Wait. Let me keep that for a second."
   ],
   [
    "nell",
-   "I’m not really all here. I’m a bit of everybody. Your Mara did my laugh."
+   "Mara gave me the laugh that comes out when I’m drinking. I wish she’d given me a different one. It goes up my nose."
   ],
   [
    "nell",
-   "Would you open the little hatch? I’ll tap, and you finish. You’ll know the note."
+   "I can reach the little hatch from here. I’ll tap my bit. Will you do the last note?"
   ]
  ],
  "nell_log": [
   [
    "nell",
-   "That’s my writing. I had to do it in capitals so the clerk could read it."
+   "That’s my writing. See how the G goes backwards? Papa made me do a whole page of those."
   ],
   [
    "nell",
-   "I was right! You do have to wait longer. He opened the next gate on twelve. It needed twelve and then one more."
+   "I wrote WAIT. He opened the next gate on twelve and the water hit me before I could say it again."
   ],
   [
    "nell",
-   "Look at the dial. That’s the gap. That’s where the thirteenth goes. It isn’t for taking. It’s for waiting."
+   "Look at the gap on the dial. Keep your hand still for one more beat. That’s what the thirteenth is for."
   ]
  ],
  "vale_log": [
   [
    "vale",
-   "One beat. It was one beat."
+   "One beat. I heard her call out, and I looked at the clock instead."
+  ],
+  [
+   "vale",
+   "I remember being pleased with myself. Exactly on time."
   ]
  ],
  "endings": {
@@ -899,7 +919,32 @@
    ]
   }
  },
- "credits": [["Bellwild", "The Thirteenth Toll"], ["Design, story, paintings and sprites", "The Bellwild brief and its sprite packs"], ["Places, props, animals and effects", "Drawn in code for this game"], ["Sound and music", "Made in code from bronze, boats, bread and water"], ["Type", "Crimson Pro, Lora, Inter and Outfit, under the SIL Open Font License"], ["With thanks to", "whoever kept your end piece"]],
+ "credits": [
+  [
+   "Bellwild",
+   "The Thirteenth Toll"
+  ],
+  [
+   "Design, story, paintings and sprites",
+   "The Bellwild brief and its sprite packs"
+  ],
+  [
+   "Places, props, animals and effects",
+   "Drawn in code for this game"
+  ],
+  [
+   "Sound and music",
+   "Original recordings made with OpenAI Sound and in-game synthesis"
+  ],
+  [
+   "Type",
+   "Crimson Pro, Lora, Inter and Outfit, under the SIL Open Font License"
+  ],
+  [
+   "With thanks to",
+   "whoever kept your end piece"
+  ]
+ ],
  "residents": [
   "Wenna’s brother",
   "Old Harl",

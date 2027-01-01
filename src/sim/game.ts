@@ -1,3 +1,4 @@
+import { answer, greeting, commit, supperLines, scenery, voices } from './conversations.ts';
 // The session: quests, routes, rewards, saves and what changes in town. No DOM here, so tests can play it.
 import S from '../data/story.json' with { type: 'json' };
 import * as R from './rules.ts';
@@ -10,7 +11,7 @@ import type { Saves } from '../save/save.ts';
 
 export const STORY = S; export type Line = [string, string];
 export type Ask =
-  | { ui: 'scene'; title?: string; lines: Line[]; then?: Ask; place?: 'table' | 'here'; look?: string; tag?: string }
+  | { ui: 'scene'; title?: string; lines: Line[]; contact?: string; then?: Ask; place?: 'table' | 'here'; look?: string; tag?: string }
   | { ui: 'quest'; id: string } | { ui: 'reward'; title: string; xp: number; crowns: number; item?: Item; levels: number; then?: Ask }
   | { ui: 'memory'; id: MemoryId; then?: Ask } | { ui: 'store' } | { ui: 'talents'; bell: boolean } | { ui: 'loft' } | { ui: 'ferry' } | { ui: 'compare'; uid: string } | { ui: 'pick'; items: Item[]; title: string } | { ui: 'hatch' } | { ui: 'note' } | { ui: 'death'; first: boolean } | { ui: 'travel'; room: string; at?: [number, number] } | { ui: 'ending'; id: EndingId } | { ui: 'none' };
 export interface Near { id: string; label: string; x: number; z: number; run: () => Ask | null }
@@ -26,9 +27,9 @@ export class Game {
   save(): boolean { const ok = this.saves.save(this.p); if (!ok) this.note('nosave', 'Couldn’t save. Your last safe save is still intact.'); return ok; }
 
   // ---------------------------------------------------------------- lifecycle
-  start(slot: number, hero: HeroId, seed = (Date.now() ^ (slot * 7919)) >>> 0) { this.saves.erase(slot); this.p = R.newProfile(hero, slot, seed); this.p.quests.loaf = 'offered'; this.p.objective = 'Talk to Mara'; this.save(); this.enter('quay'); }
+  start(slot: number, hero: HeroId, seed = (Date.now() ^ (slot * 7919)) >>> 0) { this.saves.erase(slot); this.carry.talk={}; this.p = R.newProfile(hero, slot, seed); this.p.quests.loaf = 'offered'; this.p.objective = 'Talk to Mara'; this.save(); this.enter('quay'); }
   /** Continue always returns to the last safe room. */
-  resume(slot: number): boolean { const p = this.saves.load(slot); if (!p) return false; this.p = p; const s = R.stats(p); if (p.hp <= 0) p.hp = s.maxHp; p.hp = Math.min(p.hp, s.maxHp); this.enter(ROOMS[p.safeRoom] ? p.safeRoom : 'quay'); return true; }
+  resume(slot: number): boolean { const p = this.saves.load(slot); if (!p) return false; this.carry.talk={}; this.p = p; const s = R.stats(p); if (p.hp <= 0) p.hp = s.maxHp; p.hp = Math.min(p.hp, s.maxHp); this.enter(ROOMS[p.safeRoom] ? p.safeRoom : 'quay'); return true; }
   adopt(p: Profile) { this.p = p; this.enter(ROOMS[p.safeRoom] ? p.safeRoom : 'quay'); }
 
   enter(id: string, at?: [number, number]) {
@@ -41,7 +42,7 @@ export class Game {
   openRun(r: Route, hard: boolean) { const p = this.p; p.runs++; p.run = { id: p.runs, seed: (hashStr(`${p.runs}:${r.id}`, p.rng.loot) >>> 0), route: r.id, hard, cleared: [], claimed: [] }; }
   /** Room definitions that depend on earlier choices. */
   shape(d: RoomDef): RoomDef {
-    const p = this.p; if (d.id !== 'quay') return d; let q = d;
+    const p = this.p; if (d.id !== 'quay') return d; let q:RoomDef = { ...d, props:[...d.props,...scenery(p)] };
     if (p.memories.seed === 'returned') q = { ...q, floor: [...q.floor, { r: [26.5, 15.5, 29.5, 21], t: 'grass' }], props: [...q.props, ['trellis', 27.2, 20.4, { r: 0 }], ['sapling', 24.4, 21.2, { r: 0.2 }], ['potw', 28.9, 18.4], ['potw', 27, 17]] };
     if (p.flags.divingbell) q = { ...q, props: [...q.props, ['divingbell', 19.6, 35, { r: 0, y: -0.45 }]] }; return q;
   }
@@ -71,22 +72,41 @@ export class Game {
   // ---------------------------------------------------------------- town
   /** Scenes that wait for the family: the quest hand-ins come first, then supper. */
   private homecoming() { const p = this.p; for (const r of ROUTES) if (r.supper && r.supper !== 'act1' && p.flags[`supper_${r.supper}`] === 1) { this.queue.push(this.supper(r.supper)); break; } this.progress(); }
-  supper(id: string): Ask { const s = (S.suppers as unknown as Record<string, { title: string; lines: Line[] }>)[id]; this.p.flags[`supper_${id}`] = 2; this.save(); return { ui: 'scene', title: s.title, lines: this.voices(s.lines), place: 'table' }; }
+  supper(id: string): Ask { const s = (S.suppers as unknown as Record<string, { title: string; lines: Line[] }>)[id]; this.p.flags[`supper_${id}`] = 2; this.save(); return { ui: 'scene', title: s.title, lines: supperLines(this.p,id,s.lines), place: 'table' }; }
   /** The player's own hero never talks in the third person: their lines pass to a sibling. */
   voices(l: Line[]): Line[] { const h = this.p.hero, alt = HERO_IDS.filter(x => x !== h); let i = 0; return l.map(([w, t]) => (w === h ? [alt[i++ % 3], t] : [w, t]) as Line); }
   mood(m: MemoryId): 'before' | 'returned' | 'kept' { const s = this.p.memories[m]; return s === 'none' ? 'before' : s === 'returned' ? 'returned' : 'kept'; }
-  private idle(id: string, set: string[]): Ask { const n = this.carry.talk[id] ?? 0; this.carry.talk[id] = n + 1; return { ui: 'scene', lines: [[id, set[n % set.length]]] }; }
+  private idle(id: string, set: string[]): Ask { const n = this.carry.talk[id] ?? 0; this.carry.talk[id] = n + 1; const text = id==='mara' ? set[n % set.length] : greeting(this.p,id,n,set);
+    return { ui:'scene', lines:[[id,text]] };  }
+  reply(id:string,index:number) {
+    if(!commit(this.p,id,index))return false;
+    this.save();
+    return true;
+  }
   talk(id: string): Ask {
+    const event=this.meet(id);
+    if(event.ui==='scene' && event.place!=='table' && voices[id]){
+      event.contact=id;
+      if(id==='mara' && event.lines.length===1 && this.p.quests.loaf==='active')
+        event.lines=[[id,voices.mara.hero[this.p.hero]],...event.lines];
+    }
+    return event;
+  }
+  private meet(id: string): Ask {
     const p = this.p, q = p.quests, f = p.flags, sc = (k: string, then?: Ask): Ask => ({ ui: 'scene', lines: (S as unknown as Record<string, Line[]>)[k], then });
     if (id === 'mara') {
       if (q.loaf === 'offered') return { ui: 'quest', id: 'loaf' }; if (q.loaf === 'active') return sc('mara_wait'); if (q.loaf === 'ready') return sc('mara_turnin', this.turnIn());
       if (f.supper_act1 === 1) return this.supper('act1'); if (q.register === 'ready') return this.readRegister(); if (q.tower === 'offered') return { ui: 'quest', id: 'tower' }; if (['held', 'active', 'loft'].includes(p.memories.breakfast) && !f.asked_breakfast_today) { f.asked_breakfast_today = 1; return { ui: 'memory', id: 'breakfast' }; } delete f.asked_breakfast_today; return this.idle('mara', S.mara_idle[this.mood('breakfast')]);
     }
-    if (id === 'oren') { const store: Ask = { ui: 'store' }; if (q.loaf === 'done' && !f.mark) { f.mark = 1; q.orens_map = 'offered'; this.progress(); this.save(); return sc('oren_mark', { ui: 'quest', id: 'orens_map' }); } if (q.orens_map === 'offered') return { ui: 'quest', id: 'orens_map' }; if (q.foundry === 'ready') return sc('oren_foundry', this.foundryReward()); if (['held', 'active', 'loft'].includes(p.memories.blueprint) && q.foundry === 'done' && !f.asked_blueprint_today) { f.asked_blueprint_today = 1; return { ui: 'memory', id: 'blueprint', then: store }; } delete f.asked_blueprint_today; if (p.memories.blueprint === 'returned' && !f.freeweapon) return this.freeWeapon(); if (!f.met_oren) { f.met_oren = 1; return sc('oren_first', store); } return store; }
-    if (id === 'lio') { if (['held', 'active', 'loft'].includes(p.memories.seed) && !f.asked_seed_today) { f.asked_seed_today = 1; return { ui: 'memory', id: 'seed' }; } delete f.asked_seed_today; if (!f.met_lio) { f.met_lio = 1; return sc('lio_first'); } return this.idle('lio', S.lio_idle[this.mood('seed')]); }
+    if (id === 'oren') { const store: Ask = { ui: 'store' }; if (q.loaf === 'done' && !f.mark) { f.mark = 1; q.orens_map = 'offered'; this.progress(); this.save(); return sc('oren_mark', { ui: 'quest', id: 'orens_map' }); } if (q.orens_map === 'offered') return { ui: 'quest', id: 'orens_map' }; if (q.foundry === 'ready') return sc('oren_foundry', this.foundryReward()); if (['held', 'active', 'loft'].includes(p.memories.blueprint) && q.foundry === 'done' && !f.asked_blueprint_today) { f.asked_blueprint_today = 1; return { ui: 'memory', id: 'blueprint', then: store }; } delete f.asked_blueprint_today; if (p.memories.blueprint === 'returned' && !f.freeweapon) return this.freeWeapon(); if (!f.met_oren) { f.met_oren = 1; return {ui:'scene',lines:[['oren',voices.oren.hero[p.hero]],...S.oren_first as Line[]],then:store}; } return store; }
+    if (id === 'lio') { if (['held', 'active', 'loft'].includes(p.memories.seed) && !f.asked_seed_today) { f.asked_seed_today = 1; return { ui: 'memory', id: 'seed' }; } delete f.asked_seed_today; if (!f.met_lio) { f.met_lio = 1; return {ui:'scene',lines:[['lio',voices.lio.hero[p.hero]],...S.lio_first as Line[]]}; } return this.idle('lio', S.lio_idle[this.mood('seed')]); }
     if (id === 'wenna') return this.idle('wenna', S.wenna_idle); if (id === 'harl') return this.idle('harl', S.harl_idle); if (id === 'tobin') return this.idle('tobin', S.tobin_idle); if (id === 'pell') return this.idle('pell', S.pell_idle); if (id === 'minnow') return this.idle('minnow', S.minnow_idle);
     if (HERO_IDS.includes(id as HeroId)) { if (q.foundry === 'done' && q.archive === 'offered' && id === this.archivist()) return { ui: 'quest', id: 'archive' }; return this.idle(id, (S.sib_idle as Record<string, string[]>)[id]); }
-    if (id === 'nell') { if (['held', 'active', 'loft'].includes(p.memories.testlog)) return { ui: 'memory', id: 'testlog' }; if (!f.met_nell) { f.met_nell = 1; this.save(); return sc('nell_first', { ui: 'note' }); } return { ui: 'hatch' }; } if (id === 'vale') return p.memories.testlog === 'returned' ? sc('vale_log') : sc('vale_first'); return { ui: 'none' };
+    if (id === 'nell') { if (['held', 'active', 'loft'].includes(p.memories.testlog)) return { ui: 'memory', id: 'testlog' }; if (!f.met_nell) { f.met_nell = 1; this.save(); return sc('nell_first', { ui: 'note' }); } return { ui: 'hatch' }; } if (id === 'vale') {
+      const promise=answer(p,'nell');
+      if(promise)return {ui:'scene',lines:[promise.witness,...(p.memories.testlog==='returned'?S.vale_log:S.vale_first) as Line[]]};
+      return p.memories.testlog === 'returned' ? sc('vale_log') : sc('vale_first');
+    } return { ui: 'none' };
   }
   archivist(): HeroId { return this.p.hero === 'sera' ? 'kit' : 'sera'; }
   siblings(): HeroId[] { return HERO_IDS.filter(h => h !== this.p.hero); }
@@ -97,7 +117,18 @@ export class Game {
   private readRegister(): Ask { const p = this.p, Q = S.quests.register; const r = R.payQuest(p, 'register', { xp: Q.xp, crowns: Q.crowns }); if (r.paid) { p.quests.archive = 'done'; p.quests.tower = 'offered'; if (r.levels) this.levelled(r.levels); } this.progress(); this.save(); return { ui: 'reward', title: Q.title, xp: Q.xp, crowns: Q.crowns, levels: r.levels, then: { ui: 'quest', id: 'tower' } }; }
   freeWeapon(): Ask { const p = this.p, L = R.dropLevel(p, 4), mk = (m: 'power' | 'hp' | 'speed') => R.makeItem(p, 'weapon', L, 1, [{ k: m, v: R.TUNING.mods[m] }]); return { ui: 'pick', title: 'Choose one from the sluice workshop', items: [mk('power'), mk('hp'), mk('speed')] }; }
   takeFree(it: Item): Ask { const p = this.p; if (p.flags.freeweapon) return { ui: 'none' }; p.flags.freeweapon = 1; it.fresh = true; R.stow(p, it); this.save(); return { ui: 'compare', uid: it.uid }; }
-  memory(m: MemoryId, choice: 'return' | 'keep'): Ask { const p = this.p; let out: Ask = { ui: 'none' }; if (choice === 'return') { if (!R.returnMemory(p, m).ok) return out; this.world.refresh(R.stats(p)); const late = m === 'breakfast' && p.flags.supper_act1 === 2; out = { ui: 'scene', lines: (m === 'breakfast' ? (late ? S.mara_late_return : S.mara_returned) : m === 'blueprint' ? S.oren_returned : m === 'seed' ? S.lio_returned : S.nell_log) as Line[], then: m === 'blueprint' ? this.freeWeapon() : m === 'breakfast' && p.flags.supper_act1 === 1 ? undefined : undefined }; } else out = { ui: 'scene', lines: (m === 'breakfast' ? S.mara_kept : m === 'blueprint' ? S.oren_kept : m === 'seed' ? S.lio_kept : [['nell', 'You can read it to me later. I’m good at waiting. That’s the whole idea.']]) as Line[] }; this.progress(); this.save(); return out; }
+  memory(m: MemoryId, choice: 'return' | 'keep'): Ask { const p = this.p; let out: Ask = { ui: 'none' }; if (choice === 'return') { if (!R.returnMemory(p, m).ok) return out; this.world.refresh(R.stats(p)); const late = m === 'breakfast' && p.flags.supper_act1 === 2; out = { ui: 'scene', lines: (m === 'breakfast' ? (late ? S.mara_late_return : S.mara_returned) : m === 'blueprint' ? S.oren_returned : m === 'seed' ? S.lio_returned : S.nell_log) as Line[], then: m === 'blueprint' ? this.freeWeapon() : m === 'breakfast' && p.flags.supper_act1 === 1 ? undefined : undefined }; } else out = { ui: 'scene', lines: (m === 'breakfast' ? S.mara_kept : m === 'blueprint' ? S.oren_kept : m === 'seed' ? S.lio_kept : [['nell', 'All right. Will you fold the corner over? I’d like to know where we got to.']]) as Line[] };
+    // Keeping the log still lets Nell tap the tune. A later conversation
+    // offers the log again so it can still be returned before choosing.
+    if(m==='testlog' && choice==='keep' && p.room==='hatch' && out.ui==='scene'){
+      if(p.flags.met_nell)out.then={ui:'hatch'};
+      else {
+        p.flags.met_nell=1;
+        out.then={ui:'scene',contact:'nell',lines:S.nell_first as Line[],then:{ui:'note'}};
+      }
+    }
+    this.progress(); this.save(); return out;
+  }
 
   // ---------------------------------------------------------------- things nearby
   near(): Near | null {

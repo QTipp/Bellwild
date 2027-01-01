@@ -1,5 +1,7 @@
 # Decisions made about gaps in the brief
 
+> Historical notes from the supplied build. For the current redesign and verification see [CLAUDE-HANDOFF.md](../CLAUDE-HANDOFF.md).
+
 ## Look
 
 - **The animation pack is played exactly as supplied.** The game reads the pack's own sheets, `manifest.json` and `player.js`, unchanged and at their own paths. Whole cells are drawn on whole pixels, on the supplied foot points. Nothing is turned, stretched, blended or mirrored in code.

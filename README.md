@@ -19,6 +19,15 @@ This route needs the computer to stay on, because phones only allow offline stor
 
 If this folder is a GitHub repository, GitHub Pages can do that for you. In the repository's Settings, open Pages, pick the `main` branch and the root folder, and save. A few minutes later the game is at `https://YOUR-NAME.github.io/Bellwild/dist/web/`.
 
+## Working on the source
+
+Start with [CLAUDE-HANDOFF.md](CLAUDE-HANDOFF.md). It explains the newest revision: the dialogue and its choices, the illustrated opening, the recorded score, the menus, and the new bridges and dials. It was written for a source-only ZIP. This repository also holds the built game in `dist/`, so you only need to build after a change. Use Node 22.18+ or Node 24:
+
+```sh
+npm ci
+npm run all
+```
+
 ## Controls
 
 | | Touch | Keyboard |
@@ -31,7 +40,7 @@ If this folder is a GitHub repository, GitHub Pages can do that for you. In the 
 | Talk, open, travel | Tap the gold button | E or Enter |
 | Pause | Top right | Esc or P |
 
-Settings has aim assist, tap-to-keep-attacking, a left-handed layout, large text, extra hazard shapes, sound captions, and switches for flashes, shake and vibration.
+Settings has aim assist, tap-to-keep-attacking, a left-handed layout, large text, extra hazard shapes, sound captions, and switches for flashes, shake, vibration and market chatter.
 
 ## What's in this folder
 
@@ -42,14 +51,14 @@ Settings has aim assist, tap-to-keep-attacking, a left-handed layout, large text
 | `src/render/`, `src/ui/`, `src/input/`, `src/audio/`, `src/save/` | Drawing, menus, touch, sound and saves |
 | `src/data/` | **Everything you can edit**: heroes, talents, items, enemies, rooms, story and tuning |
 | `art/` | Supplied animations, footwork, scenery and paintings, untouched, with checksums |
-| `assets/` | Runtime scenery, interface images and fonts, built from `art/`. Character sheets are copied straight from `art/animations` and `art/footwork` |
+| `assets/` | Runtime scenery, interface images, fonts, prologue art, score and effects. Character sheets are copied straight from `art/animations` and `art/footwork` |
 | `tools/` | Art, build and serve scripts |
 | `tests/` | The test suites |
 | `docs/` | Playthrough, decisions, test results, artwork still needed, credits |
 
 ## Change something and rebuild
 
-The build needs Node 22.18 or later and `npm install` once (esbuild and TypeScript, for building only).
+The build needs Node 22.18 or later and `npm ci` once (esbuild and TypeScript, for building only).
 
 ```
 npm run check    # types
@@ -65,4 +74,4 @@ To watch any character in any clip and direction, open the game with `#lab` at t
 
 To place a piece of scenery, add a line to `props` in a room: its name, then x and z in metres. Foundry, archive and tower pieces use the short names in `tools/forge/scenery.ts`. Orchard and quay pieces use their own, such as `["orchard/ivy-arch", 12, 14]` or `["quay/bench", 9, 20]`. The game loads those sheets only for rooms that use them.
 
-Useful places to start: `src/data/tuning.json` for damage, prices and drop rates, `src/data/enemies.json` for warnings and health, `src/data/story.json` for every line of dialogue, and `src/data/rooms*.json` for maps.
+Useful places to start: `src/data/tuning.json` for damage, prices and drop rates, `src/data/enemies.json` for warnings and health, `src/data/story.json` for quests and story scenes, `src/sim/conversations.ts` for everyone’s topics and promises, and `src/data/rooms*.json` for maps.
