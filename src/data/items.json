@@ -1,0 +1,25 @@
+{
+  "grades": ["Plain", "Fine", "Rare", "Relic"],
+  "weapons": {
+    "ada": { "noun": "hammer", "first": ["Quay", "Ferry", "Foundry", "Sluice", "Buoy", "Anchor", "Gatehouse", "Register", "Belfry", "Crown"] },
+    "kit": { "noun": "bow", "first": ["Reed", "Ferry", "Foundry", "Heron", "Alder", "Withy", "Causeway", "Margin", "Rookery", "Crown"] },
+    "sera": { "noun": "lamp", "first": ["Tallow", "Ferry", "Foundry", "Harbour", "Salt", "Vigil", "Undertow", "Index", "Matins", "Crown"] },
+    "ren": { "noun": "sickles", "first": ["Smuggler’s", "Ferry", "Foundry", "Eelgrass", "Moorline", "Night", "Lockgate", "Paperknife", "Bellrope", "Crown"] }
+  },
+  "wearables": {
+    "coat": ["Oilcloth coat", "Hearth coat", "Quay plate", "Smock of nails", "Slag apron", "Brasswater mail", "Diver’s jacket", "Vellum coat", "Lampblack coat", "Keeper’s mantle"],
+    "boots": ["Towpath boots", "Mudlark boots", "Reed boots", "Clinker boots", "Hobnail boots", "Cinder boots", "Stackwalkers", "Tidemark boots", "Stair boots", "Dawn boots"],
+    "gloves": ["Baker’s mitts", "Rope gloves", "Net gloves", "Tong gloves", "Rivet gloves", "Bellfounder’s cuffs", "Binder’s gloves", "Ink sleeves", "Ringer’s gloves", "Crown gloves"],
+    "charm": ["Apple pip", "Bread token", "Ferry penny", "Brass washer", "Valve wheel", "Lucky rivet", "Pearl button", "Bookmark ribbon", "Spare clapper", "First light"]
+  },
+  "relics": {
+    "ada": [ { "id": "bellfounder", "name": "The Bellfounder", "text": "Repeats Peal once at half power." }, { "id": "loudhailer", "name": "The Long Answer", "text": "A perfect Brace also fills two pips." } ],
+    "kit": [ { "id": "secondthought", "name": "Second Thought", "text": "Volley fires again at half power after 0.5 s." }, { "id": "pipsribbon", "name": "Pip’s Ribbon", "text": "Pip’s bite also slows by 30% for 2 s." } ],
+    "sera": [ { "id": "borrowedlight", "name": "Borrowed Light", "text": "Flare leaves a small Pool for 2 s." }, { "id": "smallvoices", "name": "Small Voices", "text": "Every fourth Spark fills an extra pip." } ],
+    "ren": [ { "id": "lastboat", "name": "The Last Boat", "text": "Reap heals 3% HP per stack consumed." }, { "id": "twotides", "name": "Two Tides", "text": "Slip can be used twice before it recharges." } ],
+    "coat": [ { "id": "seconddoor", "name": "The Second Door", "text": "The first hit in each room deals half damage." } ],
+    "boots": [ { "id": "wetfooted", "name": "Wetfooted", "text": "Dodge recharges 0.3 s sooner." } ],
+    "gloves": [ { "id": "warmhands", "name": "Warm Hands", "text": "Start each room with one pip." } ],
+    "charm": [ { "id": "endpiece", "name": "The End Piece", "text": "Finishers heal 4% HP." } ]
+  }
+}

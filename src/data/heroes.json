@@ -1,0 +1,58 @@
+{
+  "ada": {
+    "name": "Ada", "trade": "Bellguard", "short": "Block & counter", "colour": "#f5866b",
+    "line": "Reliable at close range. Time Brace to turn a hit into a shockwave.",
+    "about": "Ada’s first memory is of Mara pulling her out of the lake. She still hates deep water.",
+    "job": "harbour watch",
+    "basic": { "name": "Strike", "icon": "hammer", "text": "Swings a hammer in a short arc for 100% power.", "range": 1.95, "half": 62 },
+    "tech": { "name": "Brace", "icon": "shield", "cooldown": 5, "aim": "none", "text": "Blocks for 0.6 s. Block in the first 0.25 s to counter for 150% power." },
+    "fin": { "name": "Peal", "icon": "burst", "aim": "none", "text": "Hits nearby foes for 240%." },
+    "talents": [
+      [ { "id": "ada11", "name": "Broad rim", "text": "Brace lasts 0.3 s longer." }, { "id": "ada12", "name": "True pitch", "text": "Perfect timing window grows to 0.4 s." }, { "id": "ada13", "name": "Gatekeeper", "text": "Perfect blocks repeat the counter after 0.5 seconds." } ],
+      [ { "id": "ada21", "name": "Clapper", "text": "Third Strike deals 40% more damage." }, { "id": "ada22", "name": "Heavy hand", "text": "Third Strike staggers normal foes for 1 s." }, { "id": "ada23", "name": "Bellsmith", "text": "Every third Strike emits a free 60% power wave." } ],
+      [ { "id": "ada31", "name": "Far chime", "text": "Peal reaches 30% farther." }, { "id": "ada32", "name": "Deep note", "text": "Peal slows by 30% for 3 s." }, { "id": "ada33", "name": "Cantor", "text": "Peal pulls foes in, then hits again at half strength." } ]
+    ]
+  },
+  "kit": {
+    "name": "Kit", "trade": "Briar Scout", "short": "Bow & companion", "colour": "#86d2c0",
+    "line": "Keeps his distance. Every third hit marks a target for Pip to bite.",
+    "about": "Kit reads a trail by its broken stems. His stoat, Pip, refuses to go near the flooded apple trees.",
+    "job": "forager",
+    "basic": { "name": "Shoot", "icon": "bow", "text": "Fires one arrow for 100% power. Every third hit marks a target for 4 s and Pip bites it for 50%.", "range": 9.5, "half": 40 },
+    "tech": { "name": "Snare", "icon": "snare", "cooldown": 6, "aim": "point", "reach": 7, "radius": 1.6, "text": "Pins foes for 2 s where it lands." },
+    "fin": { "name": "Volley", "icon": "volley", "aim": "dir", "reach": 9, "text": "Fires five arrows at 55% each." },
+    "talents": [
+      [ { "id": "kit11", "name": "Fletching", "text": "Arrows pierce one extra target." }, { "id": "kit12", "name": "Long draw", "text": "Deal +25% beyond 5 metres." }, { "id": "kit13", "name": "Deadeye", "text": "A hit on a marked foe sends a 75% arrow back." } ],
+      [ { "id": "kit21", "name": "Red ribbon", "text": "Marks last 2 s longer." }, { "id": "kit22", "name": "Sharp teeth", "text": "Pip’s bite deals 90% power." }, { "id": "kit23", "name": "Packmaster", "text": "Pip bites marked foes every 1.5 s until the mark fades." } ],
+      [ { "id": "kit31", "name": "Wide net", "text": "Snare gains 40% radius." }, { "id": "kit32", "name": "Barbs", "text": "Snare deals 80% power on contact." }, { "id": "kit33", "name": "Trapper", "text": "Volley plants a second Snare at the impact point." } ]
+    ]
+  },
+  "sera": {
+    "name": "Sera", "trade": "Wickwitch", "short": "Zones & bursts", "colour": "#c9b0f5",
+    "line": "Controls the ground. Drop a Pool, then burst foes who stand in it.",
+    "about": "Sera used to catalogue the dead. The little voices in her lamp still ask her for directions home.",
+    "job": "lamplighter",
+    "basic": { "name": "Spark", "icon": "spark", "text": "Fires a bolt for 100% power.", "range": 8, "half": 40 },
+    "tech": { "name": "Pool", "icon": "pool", "cooldown": 7, "aim": "point", "reach": 7, "radius": 1.9, "text": "Places a circle for 4 s, dealing 45% power each second." },
+    "fin": { "name": "Flare", "icon": "flare", "aim": "point", "reach": 8, "radius": 2, "text": "Bursts at the target for 180%, plus 90% if inside Pool." },
+    "talents": [
+      [ { "id": "sera11", "name": "Blue oil", "text": "Pool lasts 2 s longer." }, { "id": "sera12", "name": "Undertow", "text": "Pool slows by 30%." }, { "id": "sera13", "name": "Tidecaller", "text": "A second Pool mirrors the first beneath Sera. Overlap hits once." } ],
+      [ { "id": "sera21", "name": "Prism", "text": "Every third Spark forks at 50% power." }, { "id": "sera22", "name": "Glass wick", "text": "Forks bounce to one more foe." }, { "id": "sera23", "name": "Lamplighter", "text": "Flare fires three 65% Sparks at nearby foes." } ],
+      [ { "id": "sera31", "name": "Salt ring", "text": "Casting Flare shields 8% HP for 3 s." }, { "id": "sera32", "name": "Steady fire", "text": "While shielded, Spark gains 25% damage." }, { "id": "sera33", "name": "Vesper", "text": "An intact expiring shield bursts for 180% power." } ]
+    ]
+  },
+  "ren": {
+    "name": "Ren", "trade": "Reaver", "short": "Dash & bleed", "colour": "#ecbe7f",
+    "line": "Fast and exposed. Stack bleeds with both sickles, then cash them in.",
+    "about": "Ren used to smuggle people past the tide gates. He knows exactly how many will fit in the last boat.",
+    "job": "boat mender",
+    "basic": { "name": "Cut", "icon": "sickles", "text": "Strikes with both sickles for 100% power and adds one bleed stack, up to five. Each deals 10% power per second for 4 s.", "range": 1.75, "half": 68 },
+    "tech": { "name": "Slip", "icon": "slip", "cooldown": 4, "aim": "dir", "reach": 4, "text": "Crosses a target." },
+    "fin": { "name": "Reap", "icon": "reap", "aim": "none", "text": "Consumes stacks for 140% plus 45% per stack." },
+    "talents": [
+      [ { "id": "ren11", "name": "Slipstream", "text": "Slip travels 25% farther." }, { "id": "ren12", "name": "Back cut", "text": "Slip applies two bleed stacks." }, { "id": "ren13", "name": "Ferryman", "text": "Reap at five stacks resets Slip instantly." } ],
+      [ { "id": "ren21", "name": "Deep nick", "text": "Bleeds last 2 s longer." }, { "id": "ren22", "name": "Open vein", "text": "Each stack deals 15% power per second." }, { "id": "ren23", "name": "Harvester", "text": "Reap spreads consumed stacks to nearby foes." } ],
+      [ { "id": "ren31", "name": "Hard turn", "text": "Dodging grants 20% speed for 2 s." }, { "id": "ren32", "name": "Wake", "text": "Next Cut after a dodge strikes a wider arc." }, { "id": "ren33", "name": "Privateer", "text": "Dodge through a hit to prime a free 120% Cut." } ]
+    ]
+  }
+}

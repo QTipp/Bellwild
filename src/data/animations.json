@@ -1,0 +1,14 @@
+{
+  "_note": "Links the fight to the supplied animation pack in art/animations. Frames, timing and pivots come from the pack's own manifest. Damage is decided by the simulation, never by this file.",
+  "_actors": "Names in the game on the left, names in the pack on the right. Anyone not listed has the same name in both.",
+  "actors": { "picker_a": "grey", "picker_b": "straw", "picker_c": "red", "casting": "knight", "proof": "proofreader", "bell": "toll", "guesta": "townswoman", "guestb": "townsman" },
+  "_moments": "When each move takes effect in the fight, on the move's own clock in seconds. The pack's contact frame is on screen at that moment, and the frames either side are spread to fit. A move with no moment is simply fitted to its own length. tests/motion.test.ts measures these against real fights.",
+  "moments": {
+    "ada": { "attack": 0.18, "finisher": 0.33 },
+    "kit": { "attack": 0.18, "technique": 0.23, "finisher": 0.28 },
+    "sera": { "attack": 0.18, "technique": 0.18, "finisher": 0.315 },
+    "ren": { "attack": 0.18, "technique": 0.05, "finisher": 0.23 }
+  },
+  "_pip": "bite: seconds from the leap to the bite landing. naps: quiet seconds before he curls up. bound: metres one bound covers.",
+  "pip": { "bite": 0.26, "naps": 9, "bound": 2.6 }
+}

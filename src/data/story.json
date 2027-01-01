@@ -1,0 +1,941 @@
+{
+ "rhyme": [
+  "One for the oven, two for the door,",
+  "three for the salt on the scullery floor,",
+  "four for the ferry and five for the chain,",
+  "six for the sluice when it’s swollen with rain,",
+  "seven for sleepers, eight for the stair,",
+  "nine for the name of the one who was there,",
+  "ten for the lantern, eleven the key,",
+  "twelve for the water that waits on the quay."
+ ],
+ "rhymeGap": "“And then there’s one more,” she says. “There was always one more. It’s gone.”",
+ "thirteenth": "and thirteen’s the chair that we’re saving for thee.",
+ "speakers": {
+  "mara": {
+   "name": "Mara",
+   "role": "Baker"
+  },
+  "oren": {
+   "name": "Oren",
+   "role": "Smith"
+  },
+  "lio": {
+   "name": "Lio",
+   "role": "Gardener"
+  },
+  "wenna": {
+   "name": "Wenna",
+   "role": "Fruit seller"
+  },
+  "harl": {
+   "name": "Harl",
+   "role": "Flower seller"
+  },
+  "tobin": {
+   "name": "Tobin",
+   "role": "Boatwright"
+  },
+  "vale": {
+   "name": "Keeper Vale",
+   "role": "Keeper of the bell"
+  },
+  "nell": {
+   "name": "Nell",
+   "role": "In the bell"
+  },
+  "ada": {
+   "name": "Ada",
+   "role": "Harbour watch"
+  },
+  "kit": {
+   "name": "Kit",
+   "role": "Forager"
+  },
+  "sera": {
+   "name": "Sera",
+   "role": "Lamplighter"
+  },
+  "ren": {
+   "name": "Ren",
+   "role": "Boat mender"
+  },
+  "pell": {
+   "name": "Pell",
+   "role": "On the steps"
+  },
+  "minnow": {
+   "name": "Minnow",
+   "role": "On the steps"
+  },
+  "you": {
+   "name": "",
+   "role": ""
+  }
+ },
+ "quests": {
+  "loaf": {
+   "title": "A loaf for a stranger",
+   "giver": "mara",
+   "act": 1,
+   "quote": "“First time in town, love? Funny. I made two loaves again. One’s got your face cut into it.”",
+   "text": "Follow the flour prints across the orchard. Find the missing bread stamp and defeat the Hollow Hart.",
+   "xp": 80,
+   "crowns": 60,
+   "gift": "A rare coat",
+   "objective": "Follow the flour prints to the ferry",
+   "accept": "Take the ferry",
+   "more": "Tell me more"
+  },
+  "orens_map": {
+   "title": "A second maker’s mark",
+   "giver": "oren",
+   "act": 2,
+   "quote": "“Hold that stamp to the light. Under the flour. That’s my mark, that is. I’ve never made a bread stamp in my life.”",
+   "text": "Oren’s old foundry has been shut for years and he can’t say why. Reopen it. Divert both furnaces, then find out what he was casting.",
+   "xp": 120,
+   "crowns": 0,
+   "gift": "",
+   "objective": "Take the ferry to Brasswater",
+   "accept": "Take the map",
+   "more": "Ask about the mark"
+  },
+  "foundry": {
+   "title": "The smith who forged the tide",
+   "giver": "oren",
+   "act": 2,
+   "quote": "“Twelve gates. Look at them. I built those. I built every one, and I’ve been telling folk I do horseshoes.”",
+   "text": "Bring Oren what the mould showed you.",
+   "xp": 240,
+   "crowns": 160,
+   "gift": "A rare weapon",
+   "objective": "Show Oren the casting",
+   "accept": "",
+   "more": ""
+  },
+  "archive": {
+   "title": "The names beneath the water",
+   "giver": "sera",
+   "act": 3,
+   "quote": "“The diving bell only goes one way. Down there they wrote everything in books. Somebody kept a list of what the bell has eaten.”",
+   "text": "Ride the diving bell to the drowned archive and find the register.",
+   "xp": 0,
+   "crowns": 0,
+   "gift": "",
+   "objective": "Take the diving bell down to the archive",
+   "accept": "Go down",
+   "more": "Ask what she remembers"
+  },
+  "register": {
+   "title": "The cost of keeping someone",
+   "giver": "mara",
+   "act": 3,
+   "quote": "“Read me my page again, love. Slower. I want to hear what I used to know.”",
+   "text": "Bring the register home and read it aloud.",
+   "xp": 420,
+   "crowns": 260,
+   "gift": "",
+   "objective": "Read the register to the quay",
+   "accept": "",
+   "more": ""
+  },
+  "tower": {
+   "title": "The keeper’s last morning",
+   "giver": "mara",
+   "act": 4,
+   "quote": "“Tomorrow it takes everything we’ve got left. So go up there and have a word with him. Take a loaf. He’ll have skipped breakfast.”",
+   "text": "Climb the Crown Tower through the last three dawns and reach the bell.",
+   "xp": 220,
+   "crowns": 0,
+   "gift": "",
+   "objective": "Take the ferry to the Crown Tower",
+   "accept": "Climb the tower",
+   "more": "Ask about Vale"
+  }
+ },
+ "memories": {
+  "breakfast": {
+   "name": "Breakfast",
+   "source": "The Hollow Hart",
+   "effect": "Once per room, heal 20% HP when you fall below 30%.",
+   "ret": "Mara recognises you. Her loaf restores 10% HP at the start of each new room.",
+   "to": "mara",
+   "clue": "Six bowls on a table meant for eight. A woman’s hands, floured to the elbow, cutting the end off a loaf and putting it on your plate without asking.",
+   "change": "Mara will know your name again. The bakery sets a place for you every morning."
+  },
+  "blueprint": {
+   "name": "Blueprint",
+   "source": "The Brass Foreman",
+   "effect": "After a dodge, gain 20 armour for 2 seconds.",
+   "ret": "Oren opens the sluice workshop. Choose one free Fine weapon.",
+   "to": "oren",
+   "clue": "Twelve gates in brown ink, signed by Oren. A second hand has written WELD SHUT across every one of them. The initials are E.V.",
+   "change": "Oren remembers building the gates. His hammer starts again before dawn."
+  },
+  "testlog": {
+   "name": "Test log",
+   "source": "The Index",
+   "effect": "The first finisher in each room costs one fewer pip.",
+   "ret": "Read it to Nell at the hatch. She shows the gate delay on the tower dial.",
+   "to": "nell",
+   "clue": "Gate trials, in a child’s careful capitals. ‘Papa says count twelve and wait. I think you have to wait LONGER.’ The last page is wet.",
+   "change": "Nell learns how she died, and how to fix it."
+  },
+  "seed": {
+   "name": "Brass seed",
+   "source": "The Drowned Row",
+   "effect": "Dodge leaves thorns for 2 s. Enemies take 30% power per second.",
+   "ret": "Gardener Lio grows a shortcut to the ferry. Her story reveals where Nell is buried.",
+   "to": "lio",
+   "clue": "A seed cast in brass, warm as a pocket. Someone planted it at the end of a row of apple trees and set a small stone beside it. The stone has no name on it.",
+   "change": "Lio remembers who she planted the last tree for. A green path opens to the ferry."
+  }
+ },
+ "intro": [
+  "Every dawn the bell strikes twelve.",
+  "Twelve strokes hold back the drowned city.",
+  "Each morning it takes one memory in payment.",
+  "Today it strikes again."
+ ],
+ "mara_wait": [
+  [
+   "mara",
+   "The prints go out past the forge and down to the boat. My stamp’s at the other end of them, I’d put money on it."
+  ]
+ ],
+ "mara_turnin": [
+  [
+   "mara",
+   "That’s my stamp. Oh, you clever thing. I’ve been pressing loaves with the bottom of a cup."
+  ],
+  [
+   "mara",
+   "Here. This was hanging behind the door with nobody’s name in it. It’ll fit you. I don’t know how I know that."
+  ]
+ ],
+ "mara_returned": [
+  [
+   "mara",
+   "Oh."
+  ],
+  [
+   "mara",
+   "Oh, it’s you. Come here. You’re thin."
+  ],
+  [
+   "mara",
+   "I kept your end piece."
+  ]
+ ],
+ "mara_kept": [
+  [
+   "mara",
+   "You keep hold of it if it’s doing you good."
+  ],
+  [
+   "mara",
+   "Sit down a minute. I’ve set two places. I couldn’t tell you why."
+  ]
+ ],
+ "mara_late_return": [
+  [
+   "mara",
+   "That’s my table. That’s all of you, and there’s me shouting about boots."
+  ],
+  [
+   "mara",
+   "I kept your end piece. All this time I’ve been putting it to one side and calling it waste."
+  ]
+ ],
+ "mara_idle": {
+  "returned": [
+   "Mind the step. You never do.",
+   "There’s an end piece in the crock. It’s yours, so don’t let Ren near it.",
+   "I counted twelve this morning and got to the end before I noticed I was frightened."
+  ],
+  "kept": [
+   "Two places again. I’ve stopped putting the second one away.",
+   "You’ve a look of somebody. Don’t tell me. It’ll come.",
+   "The loaf with your face on it came out better today. You look less worried."
+  ],
+  "before": [
+   "Follow the flour, love."
+  ]
+ },
+ "firstloss": [
+  [
+   "mara",
+   "You’ve let that burn, I see. So have I. Sit."
+  ],
+  [
+   "",
+   "She turns the loaf over and cuts from the good side."
+  ],
+  [
+   "mara",
+   "There. Nobody at this table ever has to eat the black bit alone. Now go and have another go at it."
+  ]
+ ],
+ "oren_first": [
+  [
+   "oren",
+   "Morning. Weapons there, coats there, boots if you’re wet. I do horseshoes mostly. We’ve no horses."
+  ]
+ ],
+ "oren_mark": [
+  [
+   "oren",
+   "That shield’s got my maker’s mark. I’ve never seen it before."
+  ],
+  [
+   "oren",
+   "And now the bread stamp. Same mark. Look, under the flour. A little gate with twelve bars."
+  ]
+ ],
+ "oren_more": [
+  [
+   "oren",
+   "There’s a foundry across the water at Brasswater. I’ve walked past the ferry sign every day for years and never once thought to ask who shut it."
+  ],
+  [
+   "oren",
+   "I’ve got a key to it. It’s on my own ring. Tell me that’s not strange."
+  ]
+ ],
+ "oren_foundry": [
+  [
+   "oren",
+   "Twelve gates. I built those to hold the lake. A man called Vale had me weld them shut, and then he had the bell take the job out of my head so I’d never argue."
+  ],
+  [
+   "oren",
+   "So the bell’s been doing the work of twelve gates ever since. On what? What’s it been running on?"
+  ],
+  [
+   "oren",
+   "On us. It’s been running on us. Take this. I made it for somebody your size, and I’d like to have been right about one thing."
+  ]
+ ],
+ "oren_returned": [
+  [
+   "oren",
+   "There it is. Every rivet. I can feel it in my hands before I can say it."
+  ],
+  [
+   "oren",
+   "The sluice workshop’s open again. Pick yourself something off the rack. No charge. You’re not to argue with me before breakfast."
+  ]
+ ],
+ "oren_kept": [
+  [
+   "oren",
+   "Hang on to it, then. If I need to know what I was, I know who to ask."
+  ]
+ ],
+ "oren_idle": {
+  "before": [
+   "Mind the anvil, it’s only just gone off the boil."
+  ],
+  "returned": [
+   "I’ve started on the hinges. Twelve pair. It’s good to have big work."
+  ],
+  "kept": [
+   "I dreamt about rivets. Hundreds of them. I woke up and my hands were tired."
+  ]
+ },
+ "lio_first": [
+  [
+   "lio",
+   "Everything in these beds came up from seed I don’t remember buying. I just water it and act surprised."
+  ]
+ ],
+ "lio_returned": [
+  [
+   "lio",
+   "Oh, that’s cold. No, warm. I cast that. I pressed it out of a gate rivet, because he asked me for something that wouldn’t rot."
+  ],
+  [
+   "lio",
+   "It was for a little girl. Vale’s girl, Nell. She’s under the last tree in the Drowned Row. He wouldn’t have a name cut on the stone. He said if it wasn’t written down it might not have happened."
+  ],
+  [
+   "lio",
+   "I’ll plant this one where people can see it. It’ll grow you a quicker way to the boat, if it’s anything like me."
+  ]
+ ],
+ "lio_kept": [
+  [
+   "lio",
+   "Keep it warm, then. Bring it back when you’re done."
+  ]
+ ],
+ "lio_idle": {
+  "before": [
+   "If you find anything growing in the Drowned Row, tell me. I planted that row. I can’t think who for."
+  ],
+  "returned": [
+   "I go and sit with her on Sundays now. She’s good company."
+  ],
+  "kept": [
+   "Seeds don’t mind waiting. It’s most of what they do."
+  ]
+ },
+ "wenna_idle": [
+  "Apples from the orchard, picked by people in masks. I don’t ask. They leave the money.",
+  "My brother used to do the picking. I think I had a brother.",
+  "Two for a crown, or one for nothing if you tell me something you remember."
+ ],
+ "harl_idle": [
+  "Lilies for a birthday, lilac for sorry. I had a third kind for something. It’s sold out, whatever it was.",
+  "The bell woke me before the bell did. Figure that one out.",
+  "Take a sprig for the baker. She likes the white ones. Somebody told me that once."
+ ],
+ "tobin_idle": [
+  "Built this skiff for six. I’ve only ever rowed it with one. Bit big for one.",
+  "The water’s up a finger since yesterday. It’s been up a finger every day since I started checking.",
+  "There’s rooftops down there. On a still morning you can see somebody’s washing line."
+ ],
+ "pell_idle": [
+  "We’re counting ducks. There’s three and a bit.",
+  "Mara gave us the burnt one. The good side’s the bottom.",
+  "You’re not meant to go past the fourth step. The fourth step’s gone, so it’s the third one now."
+ ],
+ "minnow_idle": [
+  "I had a friend who was better at counting than Pell. I can’t think who.",
+  "If you hold your ear to the wall you can hear a bell. Pell says it’s only pipes.",
+  "I’m six. I’ve been six for ages."
+ ],
+ "sib_idle": {
+  "ada": [
+   "I’ve got the watch tonight. I’ll stand well back from the edge, thanks.",
+   "If something swings at you, let it. Then answer it. That’s the whole trade.",
+   "First thing I remember is Mara’s arm round my middle and the lake going away from me."
+  ],
+  "kit": [
+   "Pip won’t go near the flooded trees. I’d listen to him. He’s right about most things except socks.",
+   "Those prints aren’t boots. Whoever walked there was barefoot and in no hurry.",
+   "I brought mushrooms. Two kinds. I’m fairly sure which is which."
+  ],
+  "sera": [
+   "The lamp’s talkative today. They keep asking me which way is home. I say up.",
+   "I did eleven lamps and stood there wondering what I was waiting for.",
+   "Used to write the names of the dead for a living. Good hand. Bad hours."
+  ],
+  "ren": [
+   "This hull takes nine. Ten if nobody breathes. I’ve done the sums more than once.",
+   "There’s a gate under the pier that isn’t on any chart. I used to know which ones opened.",
+   "I was a smuggler. People, mostly. You’d be amazed how quiet a family can be."
+  ]
+ },
+ "suppers": {
+  "act1": {
+   "title": "Supper / The second loaf",
+   "lines": [
+    [
+     "",
+     "Six of you round a table that seats eight. Nobody mentions it."
+    ],
+    [
+     "ren",
+     "So it had apples in its horns."
+    ],
+    [
+     "kit",
+     "Antlers."
+    ],
+    [
+     "ren",
+     "So it had apples in its antlers. Pass the butter."
+    ],
+    [
+     "mara",
+     "Elbows."
+    ],
+    [
+     "sera",
+     "It wasn’t trying to eat you. It was trying to bring something back, and it had forgotten how to put things down."
+    ],
+    [
+     "ada",
+     "It broke four pillars putting things down."
+    ],
+    [
+     "mara",
+     "Eat. There’s a good side on every one of those, I’ve checked."
+    ]
+   ]
+  },
+  "sluice": {
+   "title": "Supper / Soot",
+   "lines": [
+    [
+     "",
+     "You leave a black handprint on the tablecloth. Mara puts the salt over it."
+    ],
+    [
+     "oren",
+     "One furnace turned. I heard it from here. I was halfway through a horseshoe and I knew what note it would make."
+    ],
+    [
+     "ada",
+     "How do you know a note you’ve never heard?"
+    ],
+    [
+     "oren",
+     "Same way you know a stair in the dark."
+    ],
+    [
+     "ren",
+     "I always miss the last one."
+    ],
+    [
+     "mara",
+     "He does. Every night. I’ve started waiting for it."
+    ]
+   ]
+  },
+  "casting": {
+   "title": "Supper / Both hands",
+   "lines": [
+    [
+     "kit",
+     "Pip found a glove. It’s got a hand painted on it, so you know which hand."
+    ],
+    [
+     "oren",
+     "That’s mine. That’s my left. I never could tell at speed."
+    ],
+    [
+     "sera",
+     "You remember that?"
+    ],
+    [
+     "oren",
+     "I remember being teased about it. I can’t get the face."
+    ],
+    [
+     "",
+     "He puts the glove beside his plate, palm up, for the rest of the meal."
+    ]
+   ]
+  },
+  "mould": {
+   "title": "Supper / Twelve gates",
+   "lines": [
+    [
+     "",
+     "Oren draws it on the table in flour. Twelve gates, twelve hinges, one lake."
+    ],
+    [
+     "ren",
+     "I used to get people past these. I thought they’d always been shut."
+    ],
+    [
+     "oren",
+     "They were built to open. That’s the point of a gate."
+    ],
+    [
+     "mara",
+     "One for the oven, two for the door."
+    ],
+    [
+     "",
+     "She stops with the ladle in the air. Oren has numbered the drawing, and the numbers go in the same order."
+    ]
+   ]
+  },
+  "stacks": {
+   "title": "Supper / Wet books",
+   "lines": [
+    [
+     "",
+     "Four books are drying on the oven rail. The kitchen smells of pond."
+    ],
+    [
+     "sera",
+     "Every one of them is a list of ordinary things. ‘The sound of the gate at my aunt’s.’ ‘How to whistle.’"
+    ],
+    [
+     "ren",
+     "Who’d steal how to whistle?"
+    ],
+    [
+     "ada",
+     "Somebody who needed one more."
+    ],
+    [
+     "",
+     "Kit tries to whistle. He can’t. He looks at the rail for a while."
+    ]
+   ]
+  },
+  "scriptorium": {
+   "title": "Supper / Handwriting",
+   "lines": [
+    [
+     "kit",
+     "They’ve got our names down there. On the masks. There was one with Wenna’s brother’s name, inside the chin."
+    ],
+    [
+     "ada",
+     "We’ve been fighting the neighbours."
+    ],
+    [
+     "sera",
+     "We’ve been fighting what the neighbours lost. It’s been trying to walk home. It just doesn’t know what shape to be."
+    ],
+    [
+     "mara",
+     "Then you hit them gently."
+    ],
+    [
+     "ada",
+     "I hit them with a hammer."
+    ],
+    [
+     "mara",
+     "Gently, then, with a hammer."
+    ]
+   ]
+  },
+  "index": {
+   "title": "Supper / The register",
+   "lines": [
+    [
+     "",
+     "You read until the candle goes. Every page is somebody at this table, or the next one along."
+    ],
+    [
+     "sera",
+     "Nell Vale. Aged nine. Drowned at the thirteenth gate trial. And underneath, a different ink. ‘Kept.’"
+    ],
+    [
+     "ren",
+     "Kept how?"
+    ],
+    [
+     "sera",
+     "With us. A bit from everybody who ever met her. That’s what it’s been buying every morning. Another day of her."
+    ],
+    [
+     "mara",
+     "And tomorrow?"
+    ],
+    [
+     "sera",
+     "Tomorrow it strikes thirteen on purpose, and takes the lot."
+    ],
+    [
+     "",
+     "Nobody clears the plates."
+    ]
+   ]
+  },
+  "dawn3": {
+   "title": "Supper / Yesterday",
+   "lines": [
+    [
+     "",
+     "You climbed through yesterday. In the tower it’s still raining. Your coat is dry on one side."
+    ],
+    [
+     "ada",
+     "What was it like?"
+    ],
+    [
+     "ren",
+     "We were all in it. We were having this supper. You asked what it was like."
+    ],
+    [
+     "mara",
+     "And what did I say?"
+    ],
+    [
+     "ren",
+     "Elbows."
+    ]
+   ]
+  },
+  "dawn2": {
+   "title": "Supper / The day before",
+   "lines": [
+    [
+     "kit",
+     "In the day before yesterday, Pip was sitting on the bell rope. He looked at me as if I was late."
+    ],
+    [
+     "sera",
+     "I left a lamp lit up there. Two days ago. I remember thinking, that’s for somebody coming the wrong way up the stairs."
+    ],
+    [
+     "oren",
+     "Thank you, then."
+    ],
+    [
+     "sera",
+     "Don’t. It’s the only one I’ve ever lit that I was sure about."
+    ]
+   ]
+  },
+  "dawn1": {
+   "title": "Before the bell",
+   "lines": [
+    [
+     "",
+     "It’s dark. Mara is up anyway. She has cut thirteen slices without counting."
+    ],
+    [
+     "mara",
+     "Take him this. It’s the good side."
+    ],
+    [
+     "ada",
+     "He’s spent the whole town, Mara."
+    ],
+    [
+     "mara",
+     "I know what he’s spent. He’ll still be hungry."
+    ]
+   ]
+  }
+ },
+ "furnace": [
+  [
+   "",
+   "The valve shrieks, gives, and turns. The furnaces cough and go dark. Down the line, something very large stops humming."
+  ]
+ ],
+ "mould": [
+  [
+   "",
+   "The Foreman’s last blow rings the mould like a bell. Brass runs into the cracks and cools as a map: twelve gates, each one signed on the hinge."
+  ],
+  [
+   "",
+   "A diving bell swings down from the crane, its lamp still lit."
+  ]
+ ],
+ "register": [
+  [
+   "",
+   "The last mirror drops. What’s behind it is only a book, open on a lectern, very full."
+  ],
+  [
+   "",
+   "Each masked thing you met down here is written in it, beside the name of somebody who sold you an apple this morning."
+  ]
+ ],
+ "vale_first": [
+  [
+   "vale",
+   "You’re early. No. You’re late. It’s the thirteenth, isn’t it."
+  ],
+  [
+   "vale",
+   "I know the bell is cracking. I’ve heard that crack every morning for eleven years. It’s in B flat."
+  ],
+  [
+   "vale",
+   "When I stop, she stops. So I don’t stop. I’m sorry about your breakfast. I’m sorry about all of them."
+  ]
+ ],
+ "vale_free": [
+  [
+   "",
+   "The last red cord parts. Vale sits down on the boards as if someone had cut his strings too."
+  ],
+  [
+   "vale",
+   "I built the gates to open. Then she went under testing the last one, and I couldn’t stand to hear them move."
+  ],
+  [
+   "nell",
+   "Papa. There’s a hatch. It’s little. You always said it was for inspecting."
+  ]
+ ],
+ "nell_first": [
+  [
+   "nell",
+   "You’re the one with the loaf. I can smell it. Well, I can remember smelling it. Somebody lent me that one."
+  ],
+  [
+   "nell",
+   "I’m not really all here. I’m a bit of everybody. Your Mara did my laugh."
+  ],
+  [
+   "nell",
+   "Would you open the little hatch? I’ll tap, and you finish. You’ll know the note."
+  ]
+ ],
+ "nell_log": [
+  [
+   "nell",
+   "That’s my writing. I had to do it in capitals so the clerk could read it."
+  ],
+  [
+   "nell",
+   "I was right! You do have to wait longer. He opened the next gate on twelve. It needed twelve and then one more."
+  ],
+  [
+   "nell",
+   "Look at the dial. That’s the gap. That’s where the thirteenth goes. It isn’t for taking. It’s for waiting."
+  ]
+ ],
+ "vale_log": [
+  [
+   "vale",
+   "One beat. It was one beat."
+  ]
+ ],
+ "endings": {
+  "rope": {
+   "name": "Take the rope",
+   "tag": "Always available",
+   "preview": "Accept Vale’s place. The bell takes one memory from you each dawn. The town stays dry and Nell stays with you.",
+   "scene": [
+    [
+     "",
+     "You take the rope. It’s warm where his hands were."
+    ],
+    [
+     "nell",
+     "You don’t have to talk. Papa didn’t. But you can."
+    ],
+    [
+     "",
+     "Twelve strokes at dawn. The town stays dry. Every morning you put something down and can’t think what it was."
+    ],
+    [
+     "",
+     "Years later you come down for a loaf."
+    ],
+    [
+     "mara",
+     "First time in town, love? Sit there, by the fire. That one’s yours."
+    ],
+    [
+     "",
+     "It’s a good chair. The seat is worn to somebody’s shape. You fit it exactly, and you no longer know why."
+    ]
+   ]
+  },
+  "cut": {
+   "name": "Cut the rope",
+   "tag": "Always available",
+   "preview": "Ring the evacuation bell and take the last ferry out. All held memories return. Nell fades as the rooftops slip under.",
+   "scene": [
+    [
+     "ren",
+     "Nine in that one. Ten if nobody breathes. Come on. I’ve done this before."
+    ],
+    [
+     "",
+     "All at once everybody remembers everything. People stop on the pier with their hands over their mouths."
+    ],
+    [
+     "nell",
+     "Oh, there they all go. That tickles."
+    ],
+    [
+     "vale",
+     "I’m here. I’m here, I’m not going anywhere."
+    ],
+    [
+     "",
+     "The rooftops slip under one at a time, politely, like people leaving a party."
+    ],
+    [
+     "",
+     "On the far shore there’s no oven, so Mara teaches you all to build one. The first loaf comes out black."
+    ],
+    [
+     "mara",
+     "Well, turn it over."
+    ],
+    [
+     "",
+     "It’s black on that side as well. Everyone eats it anyway."
+    ]
+   ]
+  },
+  "gates": {
+   "name": "Open the gates",
+   "tag": "Restore three witnesses",
+   "preview": "Reopen the gates together. The rhyme gives the order, the plans give the route and the log gives the missing delay.",
+   "need": "Return Mara’s breakfast, Oren’s blueprint and Nell’s test log.",
+   "scene": [
+    [
+     "mara",
+     "One for the oven. Two for the door."
+    ],
+    [
+     "oren",
+     "Hinge is good. Next."
+    ],
+    [
+     "",
+     "Twelve gates, twelve hands, up and down the drowned streets. Each one groans and swings and the lake begins, very slowly, to have somewhere else to be."
+    ],
+    [
+     "nell",
+     "Now wait. Everybody wait. Longer than you want to."
+    ],
+    [
+     "",
+     "Nobody breathes. Then one more note, from the hatch, quite small."
+    ],
+    [
+     "",
+     "In the morning there are streets. They’re filthy. People go down in their socks to look."
+    ],
+    [
+     "",
+     "Mara lays breakfast for the whole quay. There are thirteen chairs, and one of them stands empty."
+    ],
+    [
+     "",
+     "It bears Nell’s name. Somebody has already put an end piece on the plate."
+    ]
+   ]
+  }
+ },
+ "credits": [["Bellwild", "The Thirteenth Toll"], ["Design, story, paintings and sprites", "The Bellwild brief and its sprite packs"], ["Places, props, animals and effects", "Drawn in code for this game"], ["Sound and music", "Made in code from bronze, boats, bread and water"], ["Type", "Crimson Pro, Lora, Inter and Outfit, under the SIL Open Font License"], ["With thanks to", "whoever kept your end piece"]],
+ "residents": [
+  "Wenna’s brother",
+  "Old Harl",
+  "Tobin",
+  "Pell",
+  "Minnow",
+  "The lockkeeper’s wife",
+  "Aunt Brill",
+  "Joss of the nets",
+  "The piano teacher",
+  "Widow Carrow",
+  "Little Edda",
+  "The night postman",
+  "Corin",
+  "Bram Fenn",
+  "Somebody’s mother",
+  "The boy from the kiln",
+  "Ivy Marl",
+  "Mr Teasel",
+  "The other Tobin",
+  "Hob the cooper",
+  "Lettie",
+  "The old ferryman",
+  "Sable Finch",
+  "Nan Orrick"
+ ],
+ "hints": {
+  "walk": "Slide your left thumb to walk. Mara’s at the bakery door.",
+  "move": "Slide your left thumb to walk. Hold the big button to attack.",
+  "hart": "Step out of the lane. Let it hit the stone.",
+  "lane": "Step out of the lane. Let it hit the stone.",
+  "mould": "Stand near the mould and move when the circle locks. Make him hit it.",
+  "mirrors": "Break all three mirrors to open the register.",
+  "winch": "Stand in a winch ring between pulses. Pass through the pale gaps.",
+  "cords": "Your own attacks are coming back. Break the three red cords.",
+  "valve": "Stand in the ring to turn the valve.",
+  "pages": "Pick up a page, then match its mark to a lit desk."
+ }
+}
