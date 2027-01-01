@@ -1,0 +1,36 @@
+{
+ "name": "Bellwild",
+ "short_name": "Bellwild",
+ "description": "A small action RPG about a bell, a table and somebody who should have been sitting at it.",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "landscape",
+ "background_color": "#08181c",
+ "theme_color": "#08181c",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "assets/ui/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/ui/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/ui/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

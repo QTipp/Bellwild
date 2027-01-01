@@ -66,6 +66,7 @@ The last ZIP held build `882b1a82de57`. Items, saves and controls (`src/sim/rule
 
 ## Open points
 
+- The diagonal runs now have twelve drawings and both feet. Running straight up, down, left or right still has the earlier six, so those look less smooth beside them.
 - Enemies fight from two drawn sides, as the pack intends. Facing up or down the screen, they show the nearer side.
 - Kit's Snare is drawn as a trap set at his feet, while the rules throw it up to 7 metres. The throw effect shows where it lands.
 - The orchard and quay pieces from the scenery pack are registered as extras and not placed, as that prompt asks.

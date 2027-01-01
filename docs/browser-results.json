@@ -1,0 +1,256 @@
+{
+ "runs": {
+  "art": {
+   "build": "2e4f60edbeec",
+   "date": "2027-01-01T02:03:55.539Z",
+   "rows": [
+    {
+     "name": "No character is cut by the floor, in any frame of any animation",
+     "ok": true,
+     "ms": 21685,
+     "note": "6732 frames on 142 sheets, every pixel showing"
+    },
+    {
+     "name": "No scenery is cut by the floor, in any room",
+     "ok": true,
+     "ms": 6836,
+     "note": "101 different pieces from 935 placed in 25 rooms"
+    },
+    {
+     "name": "Nothing stands in front of a hero as she arrives, in any room",
+     "ok": true,
+     "ms": 11599,
+     "note": "27 rooms, never less than 100% of her showing"
+    }
+   ]
+  },
+  "motion": {
+   "build": "2e4f60edbeec",
+   "date": "2027-01-01T02:39:13.250Z",
+   "rows": [
+    {
+     "name": "All four heroes run, strike, use both skills and dodge in all eight directions",
+     "ok": true,
+     "ms": 127286,
+     "note": "160 moves seen on screen"
+    },
+    {
+     "name": "Running any way, she holds still on the screen: the camera and her pixels move as one",
+     "ok": true,
+     "ms": 10960,
+     "note": "at most 0.02 of a pixel between pictures"
+    },
+    {
+     "name": "Mara gestures while she speaks, then listens; everyone else waits",
+     "ok": true,
+     "ms": 8896
+    },
+    {
+     "name": "Townsfolk with no fixed place stroll; everyone at a counter stays put",
+     "ok": true,
+     "ms": 12843,
+     "note": "both townsfolk walked"
+    },
+    {
+     "name": "Every room loads the people it needs before it shows them, and lets the last room’s go",
+     "ok": true,
+     "ms": 10896,
+     "note": "most 45 MB (quay), slowest load 360 ms here"
+    },
+    {
+     "name": "On a phone six times slower the same fight plays, with whole moves and nothing missed",
+     "ok": true,
+     "ms": 13003,
+     "note": "12 pictures a second, 8 of 8 swings landed"
+    }
+   ]
+  },
+  "layout": {
+   "build": "2e4f60edbeec",
+   "date": "2027-01-01T02:08:11.688Z",
+   "rows": [
+    {
+     "name": "667×375: every menu and control fits",
+     "ok": true,
+     "ms": 9745,
+     "note": "27 menus, 104 buttons"
+    },
+    {
+     "name": "667×375, large text: every menu and control fits",
+     "ok": true,
+     "ms": 9336,
+     "note": "27 menus, 103 buttons"
+    },
+    {
+     "name": "844×390: every menu and control fits",
+     "ok": true,
+     "ms": 9715,
+     "note": "27 menus, 111 buttons"
+    },
+    {
+     "name": "844×390, large text: every menu and control fits",
+     "ok": true,
+     "ms": 9852,
+     "note": "27 menus, 107 buttons"
+    },
+    {
+     "name": "932×430: every menu and control fits",
+     "ok": true,
+     "ms": 10473,
+     "note": "27 menus, 116 buttons"
+    },
+    {
+     "name": "932×430, large text: every menu and control fits",
+     "ok": true,
+     "ms": 10195,
+     "note": "27 menus, 115 buttons"
+    },
+    {
+     "name": "390×844, laid on its side: every menu and control fits",
+     "ok": true,
+     "ms": 9850,
+     "note": "27 menus, 119 buttons"
+    }
+   ]
+  },
+  "controls": {
+   "build": "2e4f60edbeec",
+   "date": "2027-01-01T02:09:40.129Z",
+   "rows": [
+    {
+     "name": "move while aiming a skill, and it lands where the thumb pointed",
+     "ok": true,
+     "ms": 9967
+    },
+    {
+     "name": "drag back to cancel: no cast and no cooldown",
+     "ok": true,
+     "ms": 9112
+    },
+    {
+     "name": "swapping fingers never leaves a control stuck",
+     "ok": true,
+     "ms": 19859
+    },
+    {
+     "name": "leaving the app in the middle of a dodge pauses, forgets the fingers and casts nothing",
+     "ok": true,
+     "ms": 12569
+    },
+    {
+     "name": "portrait pauses behind a hint and turning back resumes safely",
+     "ok": true,
+     "ms": 6388
+    },
+    {
+     "name": "a phone that won’t turn can play sideways: stick, buttons and aiming all follow",
+     "ok": true,
+     "ms": 11912
+    },
+    {
+     "name": "a double tap buys one hammer",
+     "ok": true,
+     "ms": 6477
+    },
+    {
+     "name": "attack toggle, left-handed layout and large text",
+     "ok": true,
+     "ms": 12155
+    }
+   ]
+  },
+  "offline": {
+   "build": "2e4f60edbeec",
+   "date": "2027-01-01T02:10:08.246Z",
+   "rows": [
+    {
+     "name": "the installed site starts a new journey with the network and the server gone",
+     "ok": true,
+     "ms": 10388,
+     "note": "208 files stored on the first visit"
+    },
+    {
+     "name": "the single file opens from disk, plays, saves and continues",
+     "ok": true,
+     "ms": 11212,
+     "note": "37.2 MB"
+    },
+    {
+     "name": "blocked storage still plays, and says so",
+     "ok": true,
+     "ms": 6514
+    }
+   ]
+  },
+  "story": {
+   "build": "2e4f60edbeec",
+   "date": "2027-01-01T02:35:04.017Z",
+   "rows": [
+    {
+     "name": "the first defeat plays the good side of the loaf, then restarts the room at full health",
+     "ok": true,
+     "ms": 43660
+    },
+    {
+     "name": "pack, locks, loft and memory cases by touch",
+     "ok": true,
+     "ms": 44205
+    },
+    {
+     "name": "Ada: the whole story, every ending, credits and album",
+     "ok": true,
+     "ms": 1084567,
+     "note": "350 real taps, 20 minutes of game time, level 20, 1421 crowns"
+    },
+    {
+     "name": "Kit: a new save, title to the changed bakery, closed and reopened",
+     "ok": true,
+     "ms": 103706,
+     "note": "34 real taps"
+    },
+    {
+     "name": "Sera: a new save, title to the waiting bakery, closed and reopened",
+     "ok": true,
+     "ms": 100819,
+     "note": "32 real taps"
+    },
+    {
+     "name": "Ren: a new save, title to the waiting bakery, closed and reopened",
+     "ok": true,
+     "ms": 118812,
+     "note": "36 real taps"
+    }
+   ]
+  },
+  "profile": {
+   "build": "2e4f60edbeec",
+   "date": "2027-01-01T02:47:56.736Z",
+   "rows": [
+    {
+     "name": "a busy archive room for a minute, nine enemies at once",
+     "ok": true,
+     "ms": 63162,
+     "data": {
+      "room": "index1",
+      "seconds": 60,
+      "gpu": "ANGLE (Mesa, Vulkan 1.4.354 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)",
+      "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+      "cores": 2,
+      "frames": 991,
+      "median": 50,
+      "p95": 83.40000000000146,
+      "worst": 116.69999999999982,
+      "sim": 0.3688193743585164,
+      "draw": 0.6285570131311256,
+      "tier": 2,
+      "target": "1598×738",
+      "foes": 9,
+      "dead": 6,
+      "heapStartMB": 5.843757629394531,
+      "heapEndMB": 11.152698516845703
+     }
+    }
+   ]
+  }
+ }
+}
