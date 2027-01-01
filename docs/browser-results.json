@@ -226,55 +226,71 @@
   },
   "story": {
    "build": "b293e5301e16",
-   "date": "2027-01-01T10:42:06.115Z",
+   "date": "2027-01-01T11:04:38.854Z",
    "rows": [
     {
      "name": "the first defeat plays the good side of the loaf, then restarts the room at full health",
-     "ok": false,
-     "ms": 8104,
-     "note": "page.evaluate: Target page, context or browser has been closed\n"
+     "ok": true,
+     "ms": 31040
     },
     {
      "name": "pack, locks, loft and memory cases by touch",
-     "ok": false,
-     "ms": 1,
-     "note": "browser.newContext: Target page, context or browser has been closed\n"
+     "ok": true,
+     "ms": 30050
     },
     {
      "name": "Ada: the whole story, every ending, credits and album",
-     "ok": false,
-     "ms": 1,
-     "note": "browser.newContext: Target page, context or browser has been closed\n"
+     "ok": true,
+     "ms": 857997,
+     "note": "348 real taps, 18 minutes of game time, level 20, 1511 crowns"
     },
     {
      "name": "Kit: a new save, title to the changed bakery, closed and reopened",
-     "ok": false,
-     "ms": 0,
-     "note": "browser.newContext: Target page, context or browser has been closed\n"
+     "ok": true,
+     "ms": 82441,
+     "note": "32 real taps"
     },
     {
      "name": "Sera: a new save, title to the waiting bakery, closed and reopened",
-     "ok": false,
-     "ms": 1,
-     "note": "browser.newContext: Target page, context or browser has been closed\n"
+     "ok": true,
+     "ms": 91290,
+     "note": "34 real taps"
     },
     {
      "name": "Ren: a new save, title to the waiting bakery, closed and reopened",
-     "ok": false,
-     "ms": 0,
-     "note": "browser.newContext: Target page, context or browser has been closed\n"
+     "ok": true,
+     "ms": 89182,
+     "note": "32 real taps"
     }
    ]
   },
   "profile": {
    "build": "b293e5301e16",
-   "date": "2027-01-01T10:42:06.118Z",
+   "date": "2027-01-01T11:05:42.010Z",
    "rows": [
     {
      "name": "a busy archive room for a minute, nine enemies at once",
-     "ok": false,
-     "ms": 1,
-     "note": "browser.newContext: Target page, context or browser has been closed\n"
+     "ok": true,
+     "ms": 63152,
+     "data": {
+      "room": "index1",
+      "seconds": 60,
+      "gpu": "ANGLE (Mesa, Vulkan 1.4.354 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)",
+      "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+      "cores": 2,
+      "frames": 796,
+      "median": 66.69999999999709,
+      "p95": 116.60000000000036,
+      "worst": 133.3000000000029,
+      "sim": 0.43530150753944347,
+      "draw": 0.703768844219292,
+      "tier": 2,
+      "target": "1598×738",
+      "foes": 9,
+      "dead": 8,
+      "heapStartMB": 5.472377777099609,
+      "heapEndMB": 10.208229064941406
+     }
     }
    ]
   }

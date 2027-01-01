@@ -1,16 +1,14 @@
 # Test results
 
-> Historical notes from the supplied build. For the current redesign and verification see [CLAUDE-HANDOFF.md](../CLAUDE-HANDOFF.md).
-
-Build `2e4f60edbeec`, 2027-01-01. Written by `node tools/report.mjs` from the runs themselves.
+Build `b293e5301e16`, 2027-01-01. Written by `node tools/report.mjs` from the runs themselves.
 
 | Suite | Result |
 | --- | --- |
 | Type check | pass |
-| Rules, fights, rooms, campaigns, animations, scenery | 199 of 199 pass |
-| Browser: art, animations, layout, touch, offline, full playthrough | 33 of 33 pass |
+| Rules, fights, rooms, campaigns, conversations, animations, scenery | 207 of 207 pass |
+| Browser: art, animations, layout, touch, offline, sound, opening, conversations, full playthrough | 37 of 37 pass |
 
-Machine: Intel(R) Xeon(R) Processor @ 2.30GHz, 2 cores, Linux 6.18.44, Node v22.24.0. Browser: headless Chrome with software graphics.
+Machine: Intel(R) Xeon(R) Processor @ 2.10GHz, 2 cores, Linux 6.18.44, Node v22.24.0. Browser: headless Chrome with software graphics.
 
 ## Performance
 
@@ -19,11 +17,11 @@ Measured for 60 seconds in The Hall of Names (`index1`), with nine enemies and c
 | | |
 | --- | --- |
 | Graphics | **Software only, with no graphics chip** (llvmpipe) |
-| Frame time | median 50.0 ms, 95th percentile 83.4 ms, worst 117 ms (20 fps median) |
-| Game logic | 0.37 ms a frame |
-| Drawing calls | 0.63 ms a frame |
+| Frame time | median 66.7 ms, 95th percentile 116.6 ms, worst 133 ms (15 fps median) |
+| Game logic | 0.44 ms a frame |
+| Drawing calls | 0.70 ms a frame |
 | Quality step chosen | lightest |
-| Memory | 6 MB at the start, 11 MB after |
+| Memory | 5 MB at the start, 10 MB after |
 
 These numbers say the logic is cheap and memory holds steady. They are **not** a phone frame rate. That needs a real phone.
 
@@ -40,10 +38,24 @@ These numbers say the logic is cheap and memory holds steady. They are **not** a
 
 ## Browser tests
 
+**Layout at the three brief sizes**
+
+- Pass: 667×375: every menu and control fits (29 menus, 117 buttons)
+- Pass: 667×375, large text: every menu and control fits (29 menus, 116 buttons)
+- Pass: 844×390: every menu and control fits (29 menus, 124 buttons)
+- Pass: 844×390, large text: every menu and control fits (29 menus, 120 buttons)
+- Pass: 932×430: every menu and control fits (29 menus, 129 buttons)
+- Pass: 932×430, large text: every menu and control fits (29 menus, 128 buttons)
+- Pass: 390×844, laid on its side: every menu and control fits (29 menus, 132 buttons)
+
+**Conversations**
+
+- Pass: talk, decline, make a promise, check the journal, reload and hear from Pell (Large text, 667×375, Sera. Quest, Journal, Pell, Kit, shop and hatch verified.)
+
 **Nothing cropped**
 
 - Pass: No character is cut by the floor, in any frame of any animation (6732 frames on 142 sheets, every pixel showing)
-- Pass: No scenery is cut by the floor, in any room (101 different pieces from 935 placed in 25 rooms)
+- Pass: No scenery is cut by the floor, in any room (101 different pieces from 985 placed in 25 rooms)
 - Pass: Nothing stands in front of a hero as she arrives, in any room (27 rooms, never less than 100% of her showing)
 
 **Animations in the running game**
@@ -52,18 +64,8 @@ These numbers say the logic is cheap and memory holds steady. They are **not** a
 - Pass: Running any way, she holds still on the screen: the camera and her pixels move as one (at most 0.02 of a pixel between pictures)
 - Pass: Mara gestures while she speaks, then listens; everyone else waits
 - Pass: Townsfolk with no fixed place stroll; everyone at a counter stays put (both townsfolk walked)
-- Pass: Every room loads the people it needs before it shows them, and lets the last room’s go (most 45 MB (quay), slowest load 360 ms here)
-- Pass: On a phone six times slower the same fight plays, with whole moves and nothing missed (12 pictures a second, 8 of 8 swings landed)
-
-**Layout at the three brief sizes**
-
-- Pass: 667×375: every menu and control fits (27 menus, 104 buttons)
-- Pass: 667×375, large text: every menu and control fits (27 menus, 103 buttons)
-- Pass: 844×390: every menu and control fits (27 menus, 111 buttons)
-- Pass: 844×390, large text: every menu and control fits (27 menus, 107 buttons)
-- Pass: 932×430: every menu and control fits (27 menus, 116 buttons)
-- Pass: 932×430, large text: every menu and control fits (27 menus, 115 buttons)
-- Pass: 390×844, laid on its side: every menu and control fits (27 menus, 119 buttons)
+- Pass: Every room loads the people it needs before it shows them, and lets the last room’s go (most 45 MB (quay), slowest load 610 ms here)
+- Pass: On a phone six times slower the same fight plays, with whole moves and nothing missed (8 pictures a second, 7 of 7 swings landed)
 
 **Real multi-touch**
 
@@ -78,18 +80,27 @@ These numbers say the logic is cheap and memory holds steady. They are **not** a
 
 **Offline and saving**
 
-- Pass: the installed site starts a new journey with the network and the server gone (208 files stored on the first visit)
-- Pass: the single file opens from disk, plays, saves and continues (37.2 MB)
+- Pass: the installed site starts a new journey with the network and the server gone (227 files stored on the first visit)
+- Pass: the single file opens from disk, plays, saves and continues (46.9 MB)
 - Pass: blocked storage still plays, and says so
+
+**Music and sound effects**
+
+- Pass: the score and sound effects decode on mobile web (home, quay, wild, forge, abyss, crown, hunt and 11 effects)
+- Pass: the score and sound effects decode offline (home, quay, wild, forge, abyss, crown, hunt and 11 effects)
+
+**The illustrated opening**
+
+- Pass: the complete prologue leads into Hearth Quay with the selected hero (Four illustrations, five captions, Ren in Hearth Quay)
 
 **Played through the interface**
 
 - Pass: the first defeat plays the good side of the loaf, then restarts the room at full health
 - Pass: pack, locks, loft and memory cases by touch
-- Pass: Ada: the whole story, every ending, credits and album (350 real taps, 20 minutes of game time, level 20, 1421 crowns)
-- Pass: Kit: a new save, title to the changed bakery, closed and reopened (34 real taps)
-- Pass: Sera: a new save, title to the waiting bakery, closed and reopened (32 real taps)
-- Pass: Ren: a new save, title to the waiting bakery, closed and reopened (36 real taps)
+- Pass: Ada: the whole story, every ending, credits and album (348 real taps, 18 minutes of game time, level 20, 1511 crowns)
+- Pass: Kit: a new save, title to the changed bakery, closed and reopened (32 real taps)
+- Pass: Sera: a new save, title to the waiting bakery, closed and reopened (34 real taps)
+- Pass: Ren: a new save, title to the waiting bakery, closed and reopened (32 real taps)
 
 **Busy room**
 
@@ -184,6 +195,20 @@ These numbers say the logic is cheap and memory holds steady. They are **not** a
 - Pass: Ren beats the Hart after every pillar has gone
 - Pass: a struck pillar opens the heart for two seconds; without one it tires after two patterns
 - Pass: fights are deterministic
+
+**Conversations and promises** (`tests/conversations.test.ts`)
+
+- Pass: all residents and off-duty siblings have a story and a personal reaction for each playable pairing
+- Pass: six decisions, twelve consequences, speech, local decoration and save recovery
+- Pass: hidden choices and information stay locked until the right story beats
+- Pass: keeping the log leads into the final note, with a later option to return it
+- Pass: supper and all three endings reflect earlier answers without changing the base script
+- Pass: market lines are proximity gated, rate limited and independent of combat randomness
+
+**Bridges, boardwalks and dials** (`tests/crossings.test.ts`)
+
+- Pass: new crossings have clearance for the hero along their length
+- Pass: engraved dials stay on solid floors
 
 **Supplied animations** (`tests/motion.test.ts`)
 
