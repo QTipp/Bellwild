@@ -1,0 +1,423 @@
+{
+  "region": "Hearth Quay",
+  "adultPixels": 98,
+  "units": "px",
+  "origin": "top left",
+  "small": {
+    "file": "small.png",
+    "width": 1024,
+    "height": 1024,
+    "cell": 256,
+    "columns": 4,
+    "rows": 4,
+    "pivot": [
+      128,
+      216
+    ],
+    "frames": {
+      "lantern-post": {
+        "label": "Lantern post",
+        "index": 0,
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 68,
+          "y": 62,
+          "w": 81,
+          "h": 164
+        }
+      },
+      "stone-lantern": {
+        "label": "Stone lantern",
+        "index": 1,
+        "x": 256,
+        "y": 0,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 96,
+          "y": 117,
+          "w": 63,
+          "h": 112
+        }
+      },
+      "barrel": {
+        "label": "Barrel",
+        "index": 2,
+        "x": 512,
+        "y": 0,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 101,
+          "y": 159,
+          "w": 53,
+          "h": 68
+        }
+      },
+      "crate": {
+        "label": "Crate",
+        "index": 3,
+        "x": 768,
+        "y": 0,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 95,
+          "y": 160,
+          "w": 65,
+          "h": 72
+        }
+      },
+      "flour-sack": {
+        "label": "Flour sack",
+        "index": 4,
+        "x": 0,
+        "y": 256,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 104,
+          "y": 172,
+          "w": 48,
+          "h": 54
+        }
+      },
+      "bread-basket": {
+        "label": "Bread basket",
+        "index": 5,
+        "x": 256,
+        "y": 256,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 102,
+          "y": 172,
+          "w": 51,
+          "h": 57
+        }
+      },
+      "bun-table": {
+        "label": "Bun table",
+        "index": 6,
+        "x": 512,
+        "y": 256,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 73,
+          "y": 140,
+          "w": 109,
+          "h": 101
+        }
+      },
+      "white-flower-tub": {
+        "label": "White flower tub",
+        "index": 7,
+        "x": 768,
+        "y": 256,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 89,
+          "y": 151,
+          "w": 78,
+          "h": 78
+        }
+      },
+      "pink-flower-tub": {
+        "label": "Pink flower tub",
+        "index": 8,
+        "x": 0,
+        "y": 512,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 89,
+          "y": 151,
+          "w": 78,
+          "h": 78
+        }
+      },
+      "bench": {
+        "label": "Bench",
+        "index": 9,
+        "x": 256,
+        "y": 512,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 81,
+          "y": 154,
+          "w": 93,
+          "h": 84
+        }
+      },
+      "mooring-post": {
+        "label": "Mooring post",
+        "index": 10,
+        "x": 512,
+        "y": 512,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 99,
+          "y": 138,
+          "w": 48,
+          "h": 89
+        }
+      },
+      "anvil": {
+        "label": "Anvil",
+        "index": 11,
+        "x": 768,
+        "y": 512,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 93,
+          "y": 148,
+          "w": 69,
+          "h": 81
+        }
+      },
+      "weapon-rack": {
+        "label": "Weapon rack",
+        "index": 12,
+        "x": 0,
+        "y": 768,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 70,
+          "y": 115,
+          "w": 115,
+          "h": 123
+        }
+      },
+      "iron-stove": {
+        "label": "Iron stove",
+        "index": 13,
+        "x": 256,
+        "y": 768,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 97,
+          "y": 119,
+          "w": 62,
+          "h": 111
+        }
+      },
+      "supper-chair": {
+        "label": "Supper chair",
+        "index": 14,
+        "x": 512,
+        "y": 768,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 96,
+          "y": 138,
+          "w": 64,
+          "h": 90
+        },
+        "alternate": "carved-supper-chair"
+      },
+      "carved-supper-chair": {
+        "label": "Carved supper chair",
+        "index": 15,
+        "x": 768,
+        "y": 768,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 96,
+          "y": 138,
+          "w": 64,
+          "h": 90
+        },
+        "alternate": "supper-chair"
+      }
+    }
+  },
+  "large": {
+    "file": "large.png",
+    "width": 1024,
+    "height": 1024,
+    "cell": 512,
+    "columns": 2,
+    "rows": 2,
+    "pivot": [
+      256,
+      440
+    ],
+    "frames": {
+      "quay-bell": {
+        "label": "Quay bell",
+        "index": 0,
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512,
+        "pivot": [
+          256,
+          440
+        ],
+        "bounds": {
+          "x": 156,
+          "y": 225,
+          "w": 199,
+          "h": 237
+        }
+      },
+      "fruit-stall": {
+        "label": "Fruit stall",
+        "index": 1,
+        "x": 512,
+        "y": 0,
+        "w": 512,
+        "h": 512,
+        "pivot": [
+          256,
+          440
+        ],
+        "bounds": {
+          "x": 151,
+          "y": 240,
+          "w": 209,
+          "h": 235
+        }
+      },
+      "flower-stall": {
+        "label": "Flower stall",
+        "index": 2,
+        "x": 0,
+        "y": 512,
+        "w": 512,
+        "h": 512,
+        "pivot": [
+          256,
+          440
+        ],
+        "bounds": {
+          "x": 153,
+          "y": 240,
+          "w": 206,
+          "h": 235
+        }
+      },
+      "gondola": {
+        "label": "Gondola",
+        "index": 3,
+        "x": 512,
+        "y": 512,
+        "w": 512,
+        "h": 512,
+        "pivot": [
+          256,
+          440
+        ],
+        "bounds": {
+          "x": 97,
+          "y": 265,
+          "w": 317,
+          "h": 228
+        }
+      }
+    }
+  },
+  "textures": {
+    "floor": {
+      "file": "floor.png",
+      "width": 512,
+      "height": 512,
+      "metres": [
+        4,
+        4
+      ],
+      "repeatX": true,
+      "repeatY": true,
+      "view": "top"
+    },
+    "wall": {
+      "file": "wall.png",
+      "width": 1024,
+      "height": 512,
+      "metres": [
+        12,
+        5
+      ],
+      "repeatX": true,
+      "repeatY": false,
+      "view": "front",
+      "ground": "bottom"
+    }
+  }
+}

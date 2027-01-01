@@ -1,0 +1,48 @@
+{
+  "title": "Bellwild scenery",
+  "version": 1,
+  "adultPixels": 98,
+  "regions": {
+    "foundry": {
+      "region": "Foundry",
+      "frames": "foundry/frames.json",
+      "preview": "previews/foundry.jpg",
+      "pages": [
+        19
+      ]
+    },
+    "archive": {
+      "region": "Archive",
+      "frames": "archive/frames.json",
+      "preview": "previews/archive.jpg",
+      "pages": [
+        20
+      ]
+    },
+    "crown-tower": {
+      "region": "Crown Tower",
+      "frames": "crown-tower/frames.json",
+      "preview": "previews/crown-tower.jpg",
+      "pages": [
+        21
+      ]
+    },
+    "orchard": {
+      "region": "Orchard",
+      "frames": "orchard/frames.json",
+      "preview": "previews/orchard.jpg",
+      "pages": [
+        8,
+        9
+      ]
+    },
+    "hearth-quay": {
+      "region": "Hearth Quay",
+      "frames": "hearth-quay/frames.json",
+      "preview": "previews/hearth-quay.jpg",
+      "pages": [
+        6
+      ]
+    }
+  }
+}

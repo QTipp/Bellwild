@@ -1,0 +1,62 @@
+{
+ "cat": {
+  "parts": [
+   {
+    "n": "body",
+    "x": 923,
+    "y": 420,
+    "px": null,
+    "py": null
+   }
+  ],
+  "foot": [
+   950,
+   474
+  ]
+ },
+ "duck": {
+  "parts": [
+   {
+    "n": "body",
+    "x": 1441,
+    "y": 695,
+    "px": null,
+    "py": null
+   }
+  ],
+  "foot": [
+   1464,
+   728
+  ]
+ },
+ "duckling": {
+  "parts": [
+   {
+    "n": "body",
+    "x": 1403,
+    "y": 720,
+    "px": null,
+    "py": null
+   }
+  ],
+  "foot": [
+   1418,
+   744
+  ]
+ },
+ "pip": {
+  "parts": [
+   {
+    "n": "body",
+    "x": 363,
+    "y": 602,
+    "px": null,
+    "py": null
+   }
+  ],
+  "foot": [
+   404,
+   646
+  ]
+ }
+}

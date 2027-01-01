@@ -1,0 +1,427 @@
+{
+  "region": "Orchard",
+  "adultPixels": 98,
+  "units": "px",
+  "origin": "top left",
+  "small": {
+    "file": "small.png",
+    "width": 1024,
+    "height": 1024,
+    "cell": 256,
+    "columns": 4,
+    "rows": 4,
+    "pivot": [
+      128,
+      216
+    ],
+    "frames": {
+      "apple-basket": {
+        "label": "Apple basket",
+        "index": 0,
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 100,
+          "y": 167,
+          "w": 56,
+          "h": 61
+        },
+        "alternate": "tipped-basket"
+      },
+      "tipped-basket": {
+        "label": "Tipped basket",
+        "index": 1,
+        "x": 256,
+        "y": 0,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 89,
+          "y": 172,
+          "w": 77,
+          "h": 63
+        },
+        "alternate": "apple-basket"
+      },
+      "stone-lantern": {
+        "label": "Stone lantern",
+        "index": 2,
+        "x": 512,
+        "y": 0,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 99,
+          "y": 114,
+          "w": 57,
+          "h": 115
+        }
+      },
+      "ribbon-stick": {
+        "label": "Ribbon stick",
+        "index": 3,
+        "x": 768,
+        "y": 0,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 67,
+          "y": 111,
+          "w": 87,
+          "h": 118
+        }
+      },
+      "white-blossom-bush": {
+        "label": "White blossom bush",
+        "index": 4,
+        "x": 0,
+        "y": 256,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 79,
+          "y": 146,
+          "w": 98,
+          "h": 86
+        }
+      },
+      "pink-blossom-bush": {
+        "label": "Pink blossom bush",
+        "index": 5,
+        "x": 256,
+        "y": 256,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 83,
+          "y": 150,
+          "w": 90,
+          "h": 83
+        }
+      },
+      "lily-pads": {
+        "label": "Lily pads",
+        "index": 6,
+        "x": 512,
+        "y": 256,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 79,
+          "y": 185,
+          "w": 97,
+          "h": 62
+        }
+      },
+      "broken-wall": {
+        "label": "Broken wall",
+        "index": 7,
+        "x": 768,
+        "y": 256,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 68,
+          "y": 144,
+          "w": 120,
+          "h": 98
+        }
+      },
+      "chest-shut": {
+        "label": "Chest shut",
+        "index": 8,
+        "x": 0,
+        "y": 512,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 84,
+          "y": 157,
+          "w": 88,
+          "h": 78
+        },
+        "alternate": "chest-open"
+      },
+      "chest-open": {
+        "label": "Chest open",
+        "index": 9,
+        "x": 256,
+        "y": 512,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 84,
+          "y": 141,
+          "w": 88,
+          "h": 94
+        },
+        "alternate": "chest-shut"
+      },
+      "wayside-bell": {
+        "label": "Wayside bell",
+        "index": 10,
+        "x": 512,
+        "y": 512,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 103,
+          "y": 94,
+          "w": 87,
+          "h": 131
+        }
+      },
+      "white-pillar": {
+        "label": "White pillar",
+        "index": 11,
+        "x": 768,
+        "y": 512,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 91,
+          "y": 73,
+          "w": 81,
+          "h": 160
+        },
+        "alternate": "pillar-stump"
+      },
+      "pillar-stump": {
+        "label": "Pillar stump",
+        "index": 12,
+        "x": 0,
+        "y": 768,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 87,
+          "y": 138,
+          "w": 81,
+          "h": 95
+        },
+        "alternate": "white-pillar"
+      },
+      "fallen-column": {
+        "label": "Fallen column",
+        "index": 13,
+        "x": 256,
+        "y": 768,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 60,
+          "y": 149,
+          "w": 136,
+          "h": 95
+        }
+      },
+      "wayside-grave": {
+        "label": "Wayside grave",
+        "index": 14,
+        "x": 512,
+        "y": 768,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 83,
+          "y": 141,
+          "w": 89,
+          "h": 89
+        }
+      },
+      "brass-seed": {
+        "label": "Brass seed",
+        "index": 15,
+        "x": 768,
+        "y": 768,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 101,
+          "y": 192,
+          "w": 54,
+          "h": 35
+        }
+      }
+    }
+  },
+  "large": {
+    "file": "large.png",
+    "width": 1024,
+    "height": 1024,
+    "cell": 512,
+    "columns": 2,
+    "rows": 2,
+    "pivot": [
+      256,
+      440
+    ],
+    "frames": {
+      "apple-tree": {
+        "label": "Apple tree",
+        "index": 0,
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512,
+        "pivot": [
+          256,
+          440
+        ],
+        "bounds": {
+          "x": 79,
+          "y": 136,
+          "w": 367,
+          "h": 332
+        }
+      },
+      "cherry-tree": {
+        "label": "Cherry tree",
+        "index": 1,
+        "x": 512,
+        "y": 0,
+        "w": 512,
+        "h": 512,
+        "pivot": [
+          256,
+          440
+        ],
+        "bounds": {
+          "x": 87,
+          "y": 170,
+          "w": 347,
+          "h": 298
+        }
+      },
+      "ivy-arch": {
+        "label": "Ivy arch",
+        "index": 2,
+        "x": 0,
+        "y": 512,
+        "w": 512,
+        "h": 512,
+        "pivot": [
+          256,
+          440
+        ],
+        "bounds": {
+          "x": 110,
+          "y": 181,
+          "w": 292,
+          "h": 287
+        }
+      },
+      "banner-gateway": {
+        "label": "Banner gateway",
+        "index": 3,
+        "x": 512,
+        "y": 512,
+        "w": 512,
+        "h": 512,
+        "pivot": [
+          256,
+          440
+        ],
+        "bounds": {
+          "x": 84,
+          "y": 131,
+          "w": 343,
+          "h": 334
+        }
+      }
+    }
+  },
+  "textures": {
+    "floor": {
+      "file": "floor.png",
+      "width": 512,
+      "height": 512,
+      "metres": [
+        4,
+        4
+      ],
+      "repeatX": true,
+      "repeatY": true,
+      "view": "top"
+    },
+    "wall": {
+      "file": "wall.png",
+      "width": 1024,
+      "height": 512,
+      "metres": [
+        12,
+        5
+      ],
+      "repeatX": true,
+      "repeatY": false,
+      "view": "front",
+      "ground": "bottom"
+    }
+  }
+}

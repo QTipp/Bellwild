@@ -1,0 +1,2725 @@
+{
+  "version": 4,
+  "cell": 128,
+  "pivot": [
+    64,
+    108
+  ],
+  "defaultCycleMs": 432,
+  "stepMs": 36,
+  "stridePx": 107.33126291998991,
+  "strideX": 96,
+  "strideY": 48,
+  "views": [
+    "sw",
+    "nw",
+    "ne",
+    "se"
+  ],
+  "sequences": {
+    "ada.run.sw": {
+      "file": "DiagonalRun/ada.png",
+      "row": 0,
+      "actor": "ada",
+      "direction": "sw",
+      "action": "run",
+      "loop": true,
+      "pivot": [
+        64,
+        108
+      ],
+      "durationMs": 432,
+      "frames": [
+        {
+          "name": "ada.run.sw.01",
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": "right",
+          "sole": [
+            49,
+            108
+          ],
+          "step": 1,
+          "contact": "right"
+        },
+        {
+          "name": "ada.run.sw.02",
+          "x": 128,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": "right",
+          "sole": [
+            57,
+            104
+          ]
+        },
+        {
+          "name": "ada.run.sw.03",
+          "x": 256,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": "right",
+          "sole": [
+            65,
+            100
+          ]
+        },
+        {
+          "name": "ada.run.sw.04",
+          "x": 384,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.sw.05",
+          "x": 512,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.sw.06",
+          "x": 640,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.sw.07",
+          "x": 768,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "left",
+          "sole": [
+            57,
+            112
+          ],
+          "step": 2,
+          "contact": "left"
+        },
+        {
+          "name": "ada.run.sw.08",
+          "x": 896,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "left",
+          "sole": [
+            65,
+            108
+          ]
+        },
+        {
+          "name": "ada.run.sw.09",
+          "x": 1024,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": "left",
+          "sole": [
+            73,
+            104
+          ]
+        },
+        {
+          "name": "ada.run.sw.10",
+          "x": 1152,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.sw.11",
+          "x": 1280,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.sw.12",
+          "x": 1408,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": null,
+          "sole": null
+        }
+      ]
+    },
+    "ada.run.nw": {
+      "file": "DiagonalRun/ada.png",
+      "row": 1,
+      "actor": "ada",
+      "direction": "nw",
+      "action": "run",
+      "loop": true,
+      "pivot": [
+        64,
+        108
+      ],
+      "durationMs": 432,
+      "frames": [
+        {
+          "name": "ada.run.nw.01",
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "right",
+          "sole": [
+            57,
+            98
+          ],
+          "step": 1,
+          "contact": "right"
+        },
+        {
+          "name": "ada.run.nw.02",
+          "x": 128,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "right",
+          "sole": [
+            65,
+            102
+          ]
+        },
+        {
+          "name": "ada.run.nw.03",
+          "x": 256,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "right",
+          "sole": [
+            73,
+            106
+          ]
+        },
+        {
+          "name": "ada.run.nw.04",
+          "x": 384,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.nw.05",
+          "x": 512,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.nw.06",
+          "x": 640,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.nw.07",
+          "x": 768,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "left",
+          "sole": [
+            49,
+            102
+          ],
+          "step": 2,
+          "contact": "left"
+        },
+        {
+          "name": "ada.run.nw.08",
+          "x": 896,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "left",
+          "sole": [
+            57,
+            106
+          ]
+        },
+        {
+          "name": "ada.run.nw.09",
+          "x": 1024,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": "left",
+          "sole": [
+            65,
+            110
+          ]
+        },
+        {
+          "name": "ada.run.nw.10",
+          "x": 1152,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.nw.11",
+          "x": 1280,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.nw.12",
+          "x": 1408,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": null,
+          "sole": null
+        }
+      ]
+    },
+    "ada.run.ne": {
+      "file": "DiagonalRun/ada.png",
+      "row": 2,
+      "actor": "ada",
+      "direction": "ne",
+      "action": "run",
+      "loop": true,
+      "pivot": [
+        64,
+        108
+      ],
+      "durationMs": 432,
+      "frames": [
+        {
+          "name": "ada.run.ne.01",
+          "x": 0,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "right",
+          "sole": [
+            78,
+            102
+          ],
+          "step": 1,
+          "contact": "right"
+        },
+        {
+          "name": "ada.run.ne.02",
+          "x": 128,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "right",
+          "sole": [
+            70,
+            106
+          ]
+        },
+        {
+          "name": "ada.run.ne.03",
+          "x": 256,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": "right",
+          "sole": [
+            62,
+            110
+          ]
+        },
+        {
+          "name": "ada.run.ne.04",
+          "x": 384,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.ne.05",
+          "x": 512,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.ne.06",
+          "x": 640,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.ne.07",
+          "x": 768,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "left",
+          "sole": [
+            70,
+            98
+          ],
+          "step": 2,
+          "contact": "left"
+        },
+        {
+          "name": "ada.run.ne.08",
+          "x": 896,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "left",
+          "sole": [
+            62,
+            102
+          ]
+        },
+        {
+          "name": "ada.run.ne.09",
+          "x": 1024,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "left",
+          "sole": [
+            54,
+            106
+          ]
+        },
+        {
+          "name": "ada.run.ne.10",
+          "x": 1152,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.ne.11",
+          "x": 1280,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.ne.12",
+          "x": 1408,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": null,
+          "sole": null
+        }
+      ]
+    },
+    "ada.run.se": {
+      "file": "DiagonalRun/ada.png",
+      "row": 3,
+      "actor": "ada",
+      "direction": "se",
+      "action": "run",
+      "loop": true,
+      "pivot": [
+        64,
+        108
+      ],
+      "durationMs": 432,
+      "frames": [
+        {
+          "name": "ada.run.se.01",
+          "x": 0,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "right",
+          "sole": [
+            70,
+            112
+          ],
+          "step": 1,
+          "contact": "right"
+        },
+        {
+          "name": "ada.run.se.02",
+          "x": 128,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "right",
+          "sole": [
+            62,
+            108
+          ]
+        },
+        {
+          "name": "ada.run.se.03",
+          "x": 256,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": "right",
+          "sole": [
+            54,
+            104
+          ]
+        },
+        {
+          "name": "ada.run.se.04",
+          "x": 384,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.se.05",
+          "x": 512,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.se.06",
+          "x": 640,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.se.07",
+          "x": 768,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": "left",
+          "sole": [
+            78,
+            108
+          ],
+          "step": 2,
+          "contact": "left"
+        },
+        {
+          "name": "ada.run.se.08",
+          "x": 896,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": "left",
+          "sole": [
+            70,
+            104
+          ]
+        },
+        {
+          "name": "ada.run.se.09",
+          "x": 1024,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": "left",
+          "sole": [
+            62,
+            100
+          ]
+        },
+        {
+          "name": "ada.run.se.10",
+          "x": 1152,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.se.11",
+          "x": 1280,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ada.run.se.12",
+          "x": 1408,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        }
+      ]
+    },
+    "kit.run.sw": {
+      "file": "DiagonalRun/kit.png",
+      "row": 0,
+      "actor": "kit",
+      "direction": "sw",
+      "action": "run",
+      "loop": true,
+      "pivot": [
+        64,
+        108
+      ],
+      "durationMs": 432,
+      "frames": [
+        {
+          "name": "kit.run.sw.01",
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": "right",
+          "sole": [
+            49,
+            108
+          ],
+          "step": 1,
+          "contact": "right"
+        },
+        {
+          "name": "kit.run.sw.02",
+          "x": 128,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": "right",
+          "sole": [
+            57,
+            104
+          ]
+        },
+        {
+          "name": "kit.run.sw.03",
+          "x": 256,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": "right",
+          "sole": [
+            65,
+            100
+          ]
+        },
+        {
+          "name": "kit.run.sw.04",
+          "x": 384,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.sw.05",
+          "x": 512,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.sw.06",
+          "x": 640,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.sw.07",
+          "x": 768,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "left",
+          "sole": [
+            57,
+            112
+          ],
+          "step": 2,
+          "contact": "left"
+        },
+        {
+          "name": "kit.run.sw.08",
+          "x": 896,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "left",
+          "sole": [
+            65,
+            108
+          ]
+        },
+        {
+          "name": "kit.run.sw.09",
+          "x": 1024,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": "left",
+          "sole": [
+            73,
+            104
+          ]
+        },
+        {
+          "name": "kit.run.sw.10",
+          "x": 1152,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.sw.11",
+          "x": 1280,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.sw.12",
+          "x": 1408,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        }
+      ]
+    },
+    "kit.run.nw": {
+      "file": "DiagonalRun/kit.png",
+      "row": 1,
+      "actor": "kit",
+      "direction": "nw",
+      "action": "run",
+      "loop": true,
+      "pivot": [
+        64,
+        108
+      ],
+      "durationMs": 432,
+      "frames": [
+        {
+          "name": "kit.run.nw.01",
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "right",
+          "sole": [
+            57,
+            98
+          ],
+          "step": 1,
+          "contact": "right"
+        },
+        {
+          "name": "kit.run.nw.02",
+          "x": 128,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "right",
+          "sole": [
+            65,
+            102
+          ]
+        },
+        {
+          "name": "kit.run.nw.03",
+          "x": 256,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "right",
+          "sole": [
+            73,
+            106
+          ]
+        },
+        {
+          "name": "kit.run.nw.04",
+          "x": 384,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.nw.05",
+          "x": 512,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.nw.06",
+          "x": 640,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.nw.07",
+          "x": 768,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "left",
+          "sole": [
+            49,
+            102
+          ],
+          "step": 2,
+          "contact": "left"
+        },
+        {
+          "name": "kit.run.nw.08",
+          "x": 896,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "left",
+          "sole": [
+            57,
+            106
+          ]
+        },
+        {
+          "name": "kit.run.nw.09",
+          "x": 1024,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": "left",
+          "sole": [
+            65,
+            110
+          ]
+        },
+        {
+          "name": "kit.run.nw.10",
+          "x": 1152,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.nw.11",
+          "x": 1280,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.nw.12",
+          "x": 1408,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": null,
+          "sole": null
+        }
+      ]
+    },
+    "kit.run.ne": {
+      "file": "DiagonalRun/kit.png",
+      "row": 2,
+      "actor": "kit",
+      "direction": "ne",
+      "action": "run",
+      "loop": true,
+      "pivot": [
+        64,
+        108
+      ],
+      "durationMs": 432,
+      "frames": [
+        {
+          "name": "kit.run.ne.01",
+          "x": 0,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "right",
+          "sole": [
+            78,
+            102
+          ],
+          "step": 1,
+          "contact": "right"
+        },
+        {
+          "name": "kit.run.ne.02",
+          "x": 128,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "right",
+          "sole": [
+            70,
+            106
+          ]
+        },
+        {
+          "name": "kit.run.ne.03",
+          "x": 256,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": "right",
+          "sole": [
+            62,
+            110
+          ]
+        },
+        {
+          "name": "kit.run.ne.04",
+          "x": 384,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.ne.05",
+          "x": 512,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.ne.06",
+          "x": 640,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.ne.07",
+          "x": 768,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "left",
+          "sole": [
+            70,
+            98
+          ],
+          "step": 2,
+          "contact": "left"
+        },
+        {
+          "name": "kit.run.ne.08",
+          "x": 896,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "left",
+          "sole": [
+            62,
+            102
+          ]
+        },
+        {
+          "name": "kit.run.ne.09",
+          "x": 1024,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "left",
+          "sole": [
+            54,
+            106
+          ]
+        },
+        {
+          "name": "kit.run.ne.10",
+          "x": 1152,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.ne.11",
+          "x": 1280,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.ne.12",
+          "x": 1408,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": null,
+          "sole": null
+        }
+      ]
+    },
+    "kit.run.se": {
+      "file": "DiagonalRun/kit.png",
+      "row": 3,
+      "actor": "kit",
+      "direction": "se",
+      "action": "run",
+      "loop": true,
+      "pivot": [
+        64,
+        108
+      ],
+      "durationMs": 432,
+      "frames": [
+        {
+          "name": "kit.run.se.01",
+          "x": 0,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "right",
+          "sole": [
+            70,
+            112
+          ],
+          "step": 1,
+          "contact": "right"
+        },
+        {
+          "name": "kit.run.se.02",
+          "x": 128,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "right",
+          "sole": [
+            62,
+            108
+          ]
+        },
+        {
+          "name": "kit.run.se.03",
+          "x": 256,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": "right",
+          "sole": [
+            54,
+            104
+          ]
+        },
+        {
+          "name": "kit.run.se.04",
+          "x": 384,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.se.05",
+          "x": 512,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.se.06",
+          "x": 640,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.se.07",
+          "x": 768,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": "left",
+          "sole": [
+            78,
+            108
+          ],
+          "step": 2,
+          "contact": "left"
+        },
+        {
+          "name": "kit.run.se.08",
+          "x": 896,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": "left",
+          "sole": [
+            70,
+            104
+          ]
+        },
+        {
+          "name": "kit.run.se.09",
+          "x": 1024,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": "left",
+          "sole": [
+            62,
+            100
+          ]
+        },
+        {
+          "name": "kit.run.se.10",
+          "x": 1152,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.se.11",
+          "x": 1280,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "kit.run.se.12",
+          "x": 1408,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": null,
+          "sole": null
+        }
+      ]
+    },
+    "ren.run.sw": {
+      "file": "DiagonalRun/ren.png",
+      "row": 0,
+      "actor": "ren",
+      "direction": "sw",
+      "action": "run",
+      "loop": true,
+      "pivot": [
+        64,
+        108
+      ],
+      "durationMs": 432,
+      "frames": [
+        {
+          "name": "ren.run.sw.01",
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": "right",
+          "sole": [
+            49,
+            108
+          ],
+          "step": 1,
+          "contact": "right"
+        },
+        {
+          "name": "ren.run.sw.02",
+          "x": 128,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": "right",
+          "sole": [
+            57,
+            104
+          ]
+        },
+        {
+          "name": "ren.run.sw.03",
+          "x": 256,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": "right",
+          "sole": [
+            65,
+            100
+          ]
+        },
+        {
+          "name": "ren.run.sw.04",
+          "x": 384,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.sw.05",
+          "x": 512,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.sw.06",
+          "x": 640,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.sw.07",
+          "x": 768,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "left",
+          "sole": [
+            57,
+            112
+          ],
+          "step": 2,
+          "contact": "left"
+        },
+        {
+          "name": "ren.run.sw.08",
+          "x": 896,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "left",
+          "sole": [
+            65,
+            108
+          ]
+        },
+        {
+          "name": "ren.run.sw.09",
+          "x": 1024,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": "left",
+          "sole": [
+            73,
+            104
+          ]
+        },
+        {
+          "name": "ren.run.sw.10",
+          "x": 1152,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.sw.11",
+          "x": 1280,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.sw.12",
+          "x": 1408,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": null,
+          "sole": null
+        }
+      ]
+    },
+    "ren.run.nw": {
+      "file": "DiagonalRun/ren.png",
+      "row": 1,
+      "actor": "ren",
+      "direction": "nw",
+      "action": "run",
+      "loop": true,
+      "pivot": [
+        64,
+        108
+      ],
+      "durationMs": 432,
+      "frames": [
+        {
+          "name": "ren.run.nw.01",
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "right",
+          "sole": [
+            57,
+            98
+          ],
+          "step": 1,
+          "contact": "right"
+        },
+        {
+          "name": "ren.run.nw.02",
+          "x": 128,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "right",
+          "sole": [
+            65,
+            102
+          ]
+        },
+        {
+          "name": "ren.run.nw.03",
+          "x": 256,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "right",
+          "sole": [
+            73,
+            106
+          ]
+        },
+        {
+          "name": "ren.run.nw.04",
+          "x": 384,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.nw.05",
+          "x": 512,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.nw.06",
+          "x": 640,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.nw.07",
+          "x": 768,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "left",
+          "sole": [
+            49,
+            102
+          ],
+          "step": 2,
+          "contact": "left"
+        },
+        {
+          "name": "ren.run.nw.08",
+          "x": 896,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "left",
+          "sole": [
+            57,
+            106
+          ]
+        },
+        {
+          "name": "ren.run.nw.09",
+          "x": 1024,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": "left",
+          "sole": [
+            65,
+            110
+          ]
+        },
+        {
+          "name": "ren.run.nw.10",
+          "x": 1152,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.nw.11",
+          "x": 1280,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.nw.12",
+          "x": 1408,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": null,
+          "sole": null
+        }
+      ]
+    },
+    "ren.run.ne": {
+      "file": "DiagonalRun/ren.png",
+      "row": 2,
+      "actor": "ren",
+      "direction": "ne",
+      "action": "run",
+      "loop": true,
+      "pivot": [
+        64,
+        108
+      ],
+      "durationMs": 432,
+      "frames": [
+        {
+          "name": "ren.run.ne.01",
+          "x": 0,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "right",
+          "sole": [
+            78,
+            102
+          ],
+          "step": 1,
+          "contact": "right"
+        },
+        {
+          "name": "ren.run.ne.02",
+          "x": 128,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "right",
+          "sole": [
+            70,
+            106
+          ]
+        },
+        {
+          "name": "ren.run.ne.03",
+          "x": 256,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": "right",
+          "sole": [
+            62,
+            110
+          ]
+        },
+        {
+          "name": "ren.run.ne.04",
+          "x": 384,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.ne.05",
+          "x": 512,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.ne.06",
+          "x": 640,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.ne.07",
+          "x": 768,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "left",
+          "sole": [
+            70,
+            98
+          ],
+          "step": 2,
+          "contact": "left"
+        },
+        {
+          "name": "ren.run.ne.08",
+          "x": 896,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "left",
+          "sole": [
+            62,
+            102
+          ]
+        },
+        {
+          "name": "ren.run.ne.09",
+          "x": 1024,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": "left",
+          "sole": [
+            54,
+            106
+          ]
+        },
+        {
+          "name": "ren.run.ne.10",
+          "x": 1152,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.ne.11",
+          "x": 1280,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.ne.12",
+          "x": 1408,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": null,
+          "sole": null
+        }
+      ]
+    },
+    "ren.run.se": {
+      "file": "DiagonalRun/ren.png",
+      "row": 3,
+      "actor": "ren",
+      "direction": "se",
+      "action": "run",
+      "loop": true,
+      "pivot": [
+        64,
+        108
+      ],
+      "durationMs": 432,
+      "frames": [
+        {
+          "name": "ren.run.se.01",
+          "x": 0,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "right",
+          "sole": [
+            70,
+            112
+          ],
+          "step": 1,
+          "contact": "right"
+        },
+        {
+          "name": "ren.run.se.02",
+          "x": 128,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "right",
+          "sole": [
+            62,
+            108
+          ]
+        },
+        {
+          "name": "ren.run.se.03",
+          "x": 256,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": "right",
+          "sole": [
+            54,
+            104
+          ]
+        },
+        {
+          "name": "ren.run.se.04",
+          "x": 384,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.se.05",
+          "x": 512,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.se.06",
+          "x": 640,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.se.07",
+          "x": 768,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": "left",
+          "sole": [
+            78,
+            108
+          ],
+          "step": 2,
+          "contact": "left"
+        },
+        {
+          "name": "ren.run.se.08",
+          "x": 896,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": "left",
+          "sole": [
+            70,
+            104
+          ]
+        },
+        {
+          "name": "ren.run.se.09",
+          "x": 1024,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": "left",
+          "sole": [
+            62,
+            100
+          ]
+        },
+        {
+          "name": "ren.run.se.10",
+          "x": 1152,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.se.11",
+          "x": 1280,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "ren.run.se.12",
+          "x": 1408,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": null,
+          "sole": null
+        }
+      ]
+    },
+    "sera.run.sw": {
+      "file": "DiagonalRun/sera.png",
+      "row": 0,
+      "actor": "sera",
+      "direction": "sw",
+      "action": "run",
+      "loop": true,
+      "pivot": [
+        64,
+        108
+      ],
+      "durationMs": 432,
+      "frames": [
+        {
+          "name": "sera.run.sw.01",
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": "right",
+          "sole": [
+            49,
+            108
+          ],
+          "step": 1,
+          "contact": "right"
+        },
+        {
+          "name": "sera.run.sw.02",
+          "x": 128,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": "right",
+          "sole": [
+            57,
+            104
+          ]
+        },
+        {
+          "name": "sera.run.sw.03",
+          "x": 256,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": "right",
+          "sole": [
+            65,
+            100
+          ]
+        },
+        {
+          "name": "sera.run.sw.04",
+          "x": 384,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.sw.05",
+          "x": 512,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.sw.06",
+          "x": 640,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.sw.07",
+          "x": 768,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "left",
+          "sole": [
+            57,
+            112
+          ],
+          "step": 2,
+          "contact": "left"
+        },
+        {
+          "name": "sera.run.sw.08",
+          "x": 896,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "left",
+          "sole": [
+            65,
+            108
+          ]
+        },
+        {
+          "name": "sera.run.sw.09",
+          "x": 1024,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": "left",
+          "sole": [
+            73,
+            104
+          ]
+        },
+        {
+          "name": "sera.run.sw.10",
+          "x": 1152,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.sw.11",
+          "x": 1280,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.sw.12",
+          "x": 1408,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        }
+      ]
+    },
+    "sera.run.nw": {
+      "file": "DiagonalRun/sera.png",
+      "row": 1,
+      "actor": "sera",
+      "direction": "nw",
+      "action": "run",
+      "loop": true,
+      "pivot": [
+        64,
+        108
+      ],
+      "durationMs": 432,
+      "frames": [
+        {
+          "name": "sera.run.nw.01",
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": "right",
+          "sole": [
+            57,
+            98
+          ],
+          "step": 1,
+          "contact": "right"
+        },
+        {
+          "name": "sera.run.nw.02",
+          "x": 128,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": "right",
+          "sole": [
+            65,
+            102
+          ]
+        },
+        {
+          "name": "sera.run.nw.03",
+          "x": 256,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": "right",
+          "sole": [
+            73,
+            106
+          ]
+        },
+        {
+          "name": "sera.run.nw.04",
+          "x": 384,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.nw.05",
+          "x": 512,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.nw.06",
+          "x": 640,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.nw.07",
+          "x": 768,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "left",
+          "sole": [
+            49,
+            102
+          ],
+          "step": 2,
+          "contact": "left"
+        },
+        {
+          "name": "sera.run.nw.08",
+          "x": 896,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "left",
+          "sole": [
+            57,
+            106
+          ]
+        },
+        {
+          "name": "sera.run.nw.09",
+          "x": 1024,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": "left",
+          "sole": [
+            65,
+            110
+          ]
+        },
+        {
+          "name": "sera.run.nw.10",
+          "x": 1152,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.nw.11",
+          "x": 1280,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.nw.12",
+          "x": 1408,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        }
+      ]
+    },
+    "sera.run.ne": {
+      "file": "DiagonalRun/sera.png",
+      "row": 2,
+      "actor": "sera",
+      "direction": "ne",
+      "action": "run",
+      "loop": true,
+      "pivot": [
+        64,
+        108
+      ],
+      "durationMs": 432,
+      "frames": [
+        {
+          "name": "sera.run.ne.01",
+          "x": 0,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "right",
+          "sole": [
+            78,
+            102
+          ],
+          "step": 1,
+          "contact": "right"
+        },
+        {
+          "name": "sera.run.ne.02",
+          "x": 128,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "right",
+          "sole": [
+            70,
+            106
+          ]
+        },
+        {
+          "name": "sera.run.ne.03",
+          "x": 256,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": "right",
+          "sole": [
+            62,
+            110
+          ]
+        },
+        {
+          "name": "sera.run.ne.04",
+          "x": 384,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.ne.05",
+          "x": 512,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.ne.06",
+          "x": 640,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.ne.07",
+          "x": 768,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": "left",
+          "sole": [
+            70,
+            98
+          ],
+          "step": 2,
+          "contact": "left"
+        },
+        {
+          "name": "sera.run.ne.08",
+          "x": 896,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": "left",
+          "sole": [
+            62,
+            102
+          ]
+        },
+        {
+          "name": "sera.run.ne.09",
+          "x": 1024,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": "left",
+          "sole": [
+            54,
+            106
+          ]
+        },
+        {
+          "name": "sera.run.ne.10",
+          "x": 1152,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.ne.11",
+          "x": 1280,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.ne.12",
+          "x": 1408,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": null,
+          "sole": null
+        }
+      ]
+    },
+    "sera.run.se": {
+      "file": "DiagonalRun/sera.png",
+      "row": 3,
+      "actor": "sera",
+      "direction": "se",
+      "action": "run",
+      "loop": true,
+      "pivot": [
+        64,
+        108
+      ],
+      "durationMs": 432,
+      "frames": [
+        {
+          "name": "sera.run.se.01",
+          "x": 0,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "right",
+          "sole": [
+            70,
+            112
+          ],
+          "step": 1,
+          "contact": "right"
+        },
+        {
+          "name": "sera.run.se.02",
+          "x": 128,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 1,
+          "support": "right",
+          "sole": [
+            62,
+            108
+          ]
+        },
+        {
+          "name": "sera.run.se.03",
+          "x": 256,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": "right",
+          "sole": [
+            54,
+            104
+          ]
+        },
+        {
+          "name": "sera.run.se.04",
+          "x": 384,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 2,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.se.05",
+          "x": 512,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.se.06",
+          "x": 640,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 3,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.se.07",
+          "x": 768,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": "left",
+          "sole": [
+            78,
+            108
+          ],
+          "step": 2,
+          "contact": "left"
+        },
+        {
+          "name": "sera.run.se.08",
+          "x": 896,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 4,
+          "support": "left",
+          "sole": [
+            70,
+            104
+          ]
+        },
+        {
+          "name": "sera.run.se.09",
+          "x": 1024,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": "left",
+          "sole": [
+            62,
+            100
+          ]
+        },
+        {
+          "name": "sera.run.se.10",
+          "x": 1152,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 5,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.se.11",
+          "x": 1280,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": null,
+          "sole": null
+        },
+        {
+          "name": "sera.run.se.12",
+          "x": 1408,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "ms": 36,
+          "outfitPose": 6,
+          "support": null,
+          "sole": null
+        }
+      ]
+    }
+  }
+}

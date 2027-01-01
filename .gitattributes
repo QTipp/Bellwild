@@ -1,0 +1,5 @@
+# Keep every file byte for byte, so the artwork checksums hold on any computer
+* -text
+# For the language bar on GitHub only
+dist/** linguist-generated
+art/** linguist-vendored

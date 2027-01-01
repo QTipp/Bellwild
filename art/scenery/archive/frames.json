@@ -1,0 +1,425 @@
+{
+  "region": "Archive",
+  "adultPixels": 98,
+  "units": "px",
+  "origin": "top left",
+  "small": {
+    "file": "small.png",
+    "width": 1024,
+    "height": 1024,
+    "cell": 256,
+    "columns": 4,
+    "rows": 4,
+    "pivot": [
+      128,
+      216
+    ],
+    "frames": {
+      "desk-unlit": {
+        "label": "Desk unlit",
+        "index": 0,
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 65,
+          "y": 124,
+          "w": 125,
+          "h": 116
+        },
+        "alternate": "desk-lit"
+      },
+      "desk-lit": {
+        "label": "Desk lit",
+        "index": 1,
+        "x": 256,
+        "y": 0,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 65,
+          "y": 124,
+          "w": 125,
+          "h": 116
+        },
+        "alternate": "desk-unlit"
+      },
+      "short-book-stack": {
+        "label": "Short book stack",
+        "index": 2,
+        "x": 512,
+        "y": 0,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 107,
+          "y": 187,
+          "w": 42,
+          "h": 39
+        }
+      },
+      "tall-book-stack": {
+        "label": "Tall book stack",
+        "index": 3,
+        "x": 768,
+        "y": 0,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 101,
+          "y": 151,
+          "w": 54,
+          "h": 75
+        }
+      },
+      "armillary-sphere": {
+        "label": "Armillary sphere",
+        "index": 4,
+        "x": 0,
+        "y": 256,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 94,
+          "y": 105,
+          "w": 68,
+          "h": 126
+        }
+      },
+      "candle-stand": {
+        "label": "Candle stand",
+        "index": 5,
+        "x": 256,
+        "y": 256,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 103,
+          "y": 123,
+          "w": 49,
+          "h": 103
+        }
+      },
+      "scroll-rack": {
+        "label": "Scroll rack",
+        "index": 6,
+        "x": 512,
+        "y": 256,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 87,
+          "y": 125,
+          "w": 82,
+          "h": 110
+        }
+      },
+      "register-lectern": {
+        "label": "Register lectern",
+        "index": 7,
+        "x": 768,
+        "y": 256,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 87,
+          "y": 133,
+          "w": 82,
+          "h": 97
+        }
+      },
+      "purple-coral": {
+        "label": "Purple coral",
+        "index": 8,
+        "x": 0,
+        "y": 512,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 93,
+          "y": 147,
+          "w": 69,
+          "h": 81
+        }
+      },
+      "pink-coral": {
+        "label": "Pink coral",
+        "index": 9,
+        "x": 256,
+        "y": 512,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 98,
+          "y": 152,
+          "w": 60,
+          "h": 75
+        }
+      },
+      "broken-column": {
+        "label": "Broken column",
+        "index": 10,
+        "x": 512,
+        "y": 512,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 90,
+          "y": 151,
+          "w": 76,
+          "h": 78
+        }
+      },
+      "loose-pages": {
+        "label": "Loose pages",
+        "index": 11,
+        "x": 768,
+        "y": 512,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 86,
+          "y": 181,
+          "w": 84,
+          "h": 70
+        }
+      },
+      "mirror-whole": {
+        "label": "Mirror whole",
+        "index": 12,
+        "x": 0,
+        "y": 768,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 82,
+          "y": 83,
+          "w": 91,
+          "h": 146
+        },
+        "alternate": "mirror-shattered"
+      },
+      "mirror-shattered": {
+        "label": "Mirror shattered",
+        "index": 13,
+        "x": 256,
+        "y": 768,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 82,
+          "y": 83,
+          "w": 91,
+          "h": 146
+        },
+        "alternate": "mirror-whole"
+      },
+      "brass-lamp-post": {
+        "label": "Brass lamp post",
+        "index": 14,
+        "x": 512,
+        "y": 768,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 99,
+          "y": 104,
+          "w": 58,
+          "h": 126
+        }
+      },
+      "brass-bound-chest": {
+        "label": "Brass bound chest",
+        "index": 15,
+        "x": 768,
+        "y": 768,
+        "w": 256,
+        "h": 256,
+        "pivot": [
+          128,
+          216
+        ],
+        "bounds": {
+          "x": 82,
+          "y": 157,
+          "w": 91,
+          "h": 77
+        }
+      }
+    }
+  },
+  "large": {
+    "file": "large.png",
+    "width": 1024,
+    "height": 1024,
+    "cell": 512,
+    "columns": 2,
+    "rows": 2,
+    "pivot": [
+      256,
+      440
+    ],
+    "frames": {
+      "bookcase-down-left": {
+        "label": "Bookcase down left",
+        "index": 0,
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512,
+        "pivot": [
+          256,
+          440
+        ],
+        "bounds": {
+          "x": 187,
+          "y": 226,
+          "w": 137,
+          "h": 246
+        }
+      },
+      "bookcase-down-right": {
+        "label": "Bookcase down right",
+        "index": 1,
+        "x": 512,
+        "y": 0,
+        "w": 512,
+        "h": 512,
+        "pivot": [
+          256,
+          440
+        ],
+        "bounds": {
+          "x": 187,
+          "y": 226,
+          "w": 137,
+          "h": 246
+        }
+      },
+      "crowned-reader": {
+        "label": "Crowned reader",
+        "index": 2,
+        "x": 0,
+        "y": 512,
+        "w": 512,
+        "h": 512,
+        "pivot": [
+          256,
+          440
+        ],
+        "bounds": {
+          "x": 155,
+          "y": 186,
+          "w": 201,
+          "h": 293
+        }
+      },
+      "diving-bell": {
+        "label": "Diving bell",
+        "index": 3,
+        "x": 512,
+        "y": 512,
+        "w": 512,
+        "h": 512,
+        "pivot": [
+          256,
+          440
+        ],
+        "bounds": {
+          "x": 160,
+          "y": 203,
+          "w": 221,
+          "h": 265
+        }
+      }
+    }
+  },
+  "textures": {
+    "floor": {
+      "file": "floor.png",
+      "width": 512,
+      "height": 512,
+      "metres": [
+        4,
+        4
+      ],
+      "repeatX": true,
+      "repeatY": true,
+      "view": "top"
+    },
+    "wall": {
+      "file": "wall.png",
+      "width": 1024,
+      "height": 512,
+      "metres": [
+        12,
+        5
+      ],
+      "repeatX": true,
+      "repeatY": false,
+      "view": "front",
+      "ground": "bottom"
+    }
+  }
+}

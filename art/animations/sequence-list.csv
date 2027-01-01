@@ -1,0 +1,995 @@
+sequence,alias,character,action,direction,file,row_zero_based,first_column,frames,frame_times_ms,total_ms,loop,cue,cue_ms,pivot_x,pivot_y,cell_px
+ada.idle.se,,Ada,idle,se,Heroes/ada/se.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+ada.idle.sw,,Ada,idle,sw,Heroes/ada/sw.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+ada.idle.s,,Ada,idle,s,Heroes/ada/s.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+ada.idle.n,,Ada,idle,n,Heroes/ada/n.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+ada.idle.ne,,Ada,idle,ne,Heroes/ada/ne.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+ada.idle.nw,,Ada,idle,nw,Heroes/ada/nw.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+ada.idle.e,,Ada,idle,e,Heroes/ada/e.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+ada.idle.w,,Ada,idle,w,Heroes/ada/w.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+ada.run.se,,Ada,run,se,Heroes/ada/se.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+ada.run.sw,,Ada,run,sw,Heroes/ada/sw.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+ada.run.s,,Ada,run,s,Heroes/ada/s.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+ada.run.n,,Ada,run,n,Heroes/ada/n.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+ada.run.ne,,Ada,run,ne,Heroes/ada/ne.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+ada.run.nw,,Ada,run,nw,Heroes/ada/nw.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+ada.run.e,,Ada,run,e,Heroes/ada/e.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+ada.run.w,,Ada,run,w,Heroes/ada/w.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+ada.strike.se,ada.attack.se,Ada,attack,se,Heroes/ada/se.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+ada.strike.sw,ada.attack.sw,Ada,attack,sw,Heroes/ada/sw.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+ada.strike.s,ada.attack.s,Ada,attack,s,Heroes/ada/s.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+ada.strike.n,ada.attack.n,Ada,attack,n,Heroes/ada/n.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+ada.strike.ne,ada.attack.ne,Ada,attack,ne,Heroes/ada/ne.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+ada.strike.nw,ada.attack.nw,Ada,attack,nw,Heroes/ada/nw.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+ada.strike.e,ada.attack.e,Ada,attack,e,Heroes/ada/e.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+ada.strike.w,ada.attack.w,Ada,attack,w,Heroes/ada/w.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+ada.brace.se,ada.technique.se,Ada,technique,se,Heroes/ada/se.png,3,0,6,45 50 85 260 100 60,600,false,activate,0,64,108,128
+ada.brace.sw,ada.technique.sw,Ada,technique,sw,Heroes/ada/sw.png,3,0,6,45 50 85 260 100 60,600,false,activate,0,64,108,128
+ada.brace.s,ada.technique.s,Ada,technique,s,Heroes/ada/s.png,3,0,6,45 50 85 260 100 60,600,false,activate,0,64,108,128
+ada.brace.n,ada.technique.n,Ada,technique,n,Heroes/ada/n.png,3,0,6,45 50 85 260 100 60,600,false,activate,0,64,108,128
+ada.brace.ne,ada.technique.ne,Ada,technique,ne,Heroes/ada/ne.png,3,0,6,45 50 85 260 100 60,600,false,activate,0,64,108,128
+ada.brace.nw,ada.technique.nw,Ada,technique,nw,Heroes/ada/nw.png,3,0,6,45 50 85 260 100 60,600,false,activate,0,64,108,128
+ada.brace.e,ada.technique.e,Ada,technique,e,Heroes/ada/e.png,3,0,6,45 50 85 260 100 60,600,false,activate,0,64,108,128
+ada.brace.w,ada.technique.w,Ada,technique,w,Heroes/ada/w.png,3,0,6,45 50 85 260 100 60,600,false,activate,0,64,108,128
+ada.peal.se,ada.finisher.se,Ada,finisher,se,Heroes/ada/se.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+ada.peal.sw,ada.finisher.sw,Ada,finisher,sw,Heroes/ada/sw.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+ada.peal.s,ada.finisher.s,Ada,finisher,s,Heroes/ada/s.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+ada.peal.n,ada.finisher.n,Ada,finisher,n,Heroes/ada/n.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+ada.peal.ne,ada.finisher.ne,Ada,finisher,ne,Heroes/ada/ne.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+ada.peal.nw,ada.finisher.nw,Ada,finisher,nw,Heroes/ada/nw.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+ada.peal.e,ada.finisher.e,Ada,finisher,e,Heroes/ada/e.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+ada.peal.w,ada.finisher.w,Ada,finisher,w,Heroes/ada/w.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+ada.dodge.se,,Ada,dodge,se,Heroes/ada/se.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+ada.dodge.sw,,Ada,dodge,sw,Heroes/ada/sw.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+ada.dodge.s,,Ada,dodge,s,Heroes/ada/s.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+ada.dodge.n,,Ada,dodge,n,Heroes/ada/n.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+ada.dodge.ne,,Ada,dodge,ne,Heroes/ada/ne.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+ada.dodge.nw,,Ada,dodge,nw,Heroes/ada/nw.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+ada.dodge.e,,Ada,dodge,e,Heroes/ada/e.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+ada.dodge.w,,Ada,dodge,w,Heroes/ada/w.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+ada.hurt.se,,Ada,hurt,se,Heroes/ada/se.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+ada.hurt.sw,,Ada,hurt,sw,Heroes/ada/sw.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+ada.hurt.s,,Ada,hurt,s,Heroes/ada/s.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+ada.hurt.n,,Ada,hurt,n,Heroes/ada/n.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+ada.hurt.ne,,Ada,hurt,ne,Heroes/ada/ne.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+ada.hurt.nw,,Ada,hurt,nw,Heroes/ada/nw.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+ada.hurt.e,,Ada,hurt,e,Heroes/ada/e.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+ada.hurt.w,,Ada,hurt,w,Heroes/ada/w.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+ada.defeat.se,,Ada,defeat,se,Heroes/ada/se.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+ada.defeat.sw,,Ada,defeat,sw,Heroes/ada/sw.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+ada.defeat.s,,Ada,defeat,s,Heroes/ada/s.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+ada.defeat.n,,Ada,defeat,n,Heroes/ada/n.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+ada.defeat.ne,,Ada,defeat,ne,Heroes/ada/ne.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+ada.defeat.nw,,Ada,defeat,nw,Heroes/ada/nw.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+ada.defeat.e,,Ada,defeat,e,Heroes/ada/e.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+ada.defeat.w,,Ada,defeat,w,Heroes/ada/w.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+kit.idle.se,,Kit,idle,se,Heroes/kit/se.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+kit.idle.sw,,Kit,idle,sw,Heroes/kit/sw.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+kit.idle.s,,Kit,idle,s,Heroes/kit/s.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+kit.idle.n,,Kit,idle,n,Heroes/kit/n.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+kit.idle.ne,,Kit,idle,ne,Heroes/kit/ne.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+kit.idle.nw,,Kit,idle,nw,Heroes/kit/nw.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+kit.idle.e,,Kit,idle,e,Heroes/kit/e.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+kit.idle.w,,Kit,idle,w,Heroes/kit/w.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+kit.run.se,,Kit,run,se,Heroes/kit/se.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+kit.run.sw,,Kit,run,sw,Heroes/kit/sw.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+kit.run.s,,Kit,run,s,Heroes/kit/s.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+kit.run.n,,Kit,run,n,Heroes/kit/n.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+kit.run.ne,,Kit,run,ne,Heroes/kit/ne.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+kit.run.nw,,Kit,run,nw,Heroes/kit/nw.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+kit.run.e,,Kit,run,e,Heroes/kit/e.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+kit.run.w,,Kit,run,w,Heroes/kit/w.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+kit.shoot.se,kit.attack.se,Kit,attack,se,Heroes/kit/se.png,2,0,6,65 95 90 65 105 130,550,false,contact,315,64,108,128
+kit.shoot.sw,kit.attack.sw,Kit,attack,sw,Heroes/kit/sw.png,2,0,6,65 95 90 65 105 130,550,false,contact,315,64,108,128
+kit.shoot.s,kit.attack.s,Kit,attack,s,Heroes/kit/s.png,2,0,6,65 95 90 65 105 130,550,false,contact,315,64,108,128
+kit.shoot.n,kit.attack.n,Kit,attack,n,Heroes/kit/n.png,2,0,6,65 95 90 65 105 130,550,false,contact,315,64,108,128
+kit.shoot.ne,kit.attack.ne,Kit,attack,ne,Heroes/kit/ne.png,2,0,6,65 95 90 65 105 130,550,false,contact,315,64,108,128
+kit.shoot.nw,kit.attack.nw,Kit,attack,nw,Heroes/kit/nw.png,2,0,6,65 95 90 65 105 130,550,false,contact,315,64,108,128
+kit.shoot.e,kit.attack.e,Kit,attack,e,Heroes/kit/e.png,2,0,6,65 95 90 65 105 130,550,false,contact,315,64,108,128
+kit.shoot.w,kit.attack.w,Kit,attack,w,Heroes/kit/w.png,2,0,6,65 95 90 65 105 130,550,false,contact,315,64,108,128
+kit.snare.se,kit.technique.se,Kit,technique,se,Heroes/kit/se.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+kit.snare.sw,kit.technique.sw,Kit,technique,sw,Heroes/kit/sw.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+kit.snare.s,kit.technique.s,Kit,technique,s,Heroes/kit/s.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+kit.snare.n,kit.technique.n,Kit,technique,n,Heroes/kit/n.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+kit.snare.ne,kit.technique.ne,Kit,technique,ne,Heroes/kit/ne.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+kit.snare.nw,kit.technique.nw,Kit,technique,nw,Heroes/kit/nw.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+kit.snare.e,kit.technique.e,Kit,technique,e,Heroes/kit/e.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+kit.snare.w,kit.technique.w,Kit,technique,w,Heroes/kit/w.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+kit.volley.se,kit.finisher.se,Kit,finisher,se,Heroes/kit/se.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+kit.volley.sw,kit.finisher.sw,Kit,finisher,sw,Heroes/kit/sw.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+kit.volley.s,kit.finisher.s,Kit,finisher,s,Heroes/kit/s.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+kit.volley.n,kit.finisher.n,Kit,finisher,n,Heroes/kit/n.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+kit.volley.ne,kit.finisher.ne,Kit,finisher,ne,Heroes/kit/ne.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+kit.volley.nw,kit.finisher.nw,Kit,finisher,nw,Heroes/kit/nw.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+kit.volley.e,kit.finisher.e,Kit,finisher,e,Heroes/kit/e.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+kit.volley.w,kit.finisher.w,Kit,finisher,w,Heroes/kit/w.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+kit.dodge.se,,Kit,dodge,se,Heroes/kit/se.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+kit.dodge.sw,,Kit,dodge,sw,Heroes/kit/sw.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+kit.dodge.s,,Kit,dodge,s,Heroes/kit/s.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+kit.dodge.n,,Kit,dodge,n,Heroes/kit/n.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+kit.dodge.ne,,Kit,dodge,ne,Heroes/kit/ne.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+kit.dodge.nw,,Kit,dodge,nw,Heroes/kit/nw.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+kit.dodge.e,,Kit,dodge,e,Heroes/kit/e.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+kit.dodge.w,,Kit,dodge,w,Heroes/kit/w.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+kit.hurt.se,,Kit,hurt,se,Heroes/kit/se.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+kit.hurt.sw,,Kit,hurt,sw,Heroes/kit/sw.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+kit.hurt.s,,Kit,hurt,s,Heroes/kit/s.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+kit.hurt.n,,Kit,hurt,n,Heroes/kit/n.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+kit.hurt.ne,,Kit,hurt,ne,Heroes/kit/ne.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+kit.hurt.nw,,Kit,hurt,nw,Heroes/kit/nw.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+kit.hurt.e,,Kit,hurt,e,Heroes/kit/e.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+kit.hurt.w,,Kit,hurt,w,Heroes/kit/w.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+kit.defeat.se,,Kit,defeat,se,Heroes/kit/se.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+kit.defeat.sw,,Kit,defeat,sw,Heroes/kit/sw.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+kit.defeat.s,,Kit,defeat,s,Heroes/kit/s.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+kit.defeat.n,,Kit,defeat,n,Heroes/kit/n.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+kit.defeat.ne,,Kit,defeat,ne,Heroes/kit/ne.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+kit.defeat.nw,,Kit,defeat,nw,Heroes/kit/nw.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+kit.defeat.e,,Kit,defeat,e,Heroes/kit/e.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+kit.defeat.w,,Kit,defeat,w,Heroes/kit/w.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+sera.idle.se,,Sera,idle,se,Heroes/sera/se.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+sera.idle.sw,,Sera,idle,sw,Heroes/sera/sw.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+sera.idle.s,,Sera,idle,s,Heroes/sera/s.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+sera.idle.n,,Sera,idle,n,Heroes/sera/n.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+sera.idle.ne,,Sera,idle,ne,Heroes/sera/ne.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+sera.idle.nw,,Sera,idle,nw,Heroes/sera/nw.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+sera.idle.e,,Sera,idle,e,Heroes/sera/e.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+sera.idle.w,,Sera,idle,w,Heroes/sera/w.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+sera.run.se,,Sera,run,se,Heroes/sera/se.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+sera.run.sw,,Sera,run,sw,Heroes/sera/sw.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+sera.run.s,,Sera,run,s,Heroes/sera/s.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+sera.run.n,,Sera,run,n,Heroes/sera/n.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+sera.run.ne,,Sera,run,ne,Heroes/sera/ne.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+sera.run.nw,,Sera,run,nw,Heroes/sera/nw.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+sera.run.e,,Sera,run,e,Heroes/sera/e.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+sera.run.w,,Sera,run,w,Heroes/sera/w.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+sera.spark.se,sera.attack.se,Sera,attack,se,Heroes/sera/se.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+sera.spark.sw,sera.attack.sw,Sera,attack,sw,Heroes/sera/sw.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+sera.spark.s,sera.attack.s,Sera,attack,s,Heroes/sera/s.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+sera.spark.n,sera.attack.n,Sera,attack,n,Heroes/sera/n.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+sera.spark.ne,sera.attack.ne,Sera,attack,ne,Heroes/sera/ne.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+sera.spark.nw,sera.attack.nw,Sera,attack,nw,Heroes/sera/nw.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+sera.spark.e,sera.attack.e,Sera,attack,e,Heroes/sera/e.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+sera.spark.w,sera.attack.w,Sera,attack,w,Heroes/sera/w.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+sera.pool.se,sera.technique.se,Sera,technique,se,Heroes/sera/se.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+sera.pool.sw,sera.technique.sw,Sera,technique,sw,Heroes/sera/sw.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+sera.pool.s,sera.technique.s,Sera,technique,s,Heroes/sera/s.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+sera.pool.n,sera.technique.n,Sera,technique,n,Heroes/sera/n.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+sera.pool.ne,sera.technique.ne,Sera,technique,ne,Heroes/sera/ne.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+sera.pool.nw,sera.technique.nw,Sera,technique,nw,Heroes/sera/nw.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+sera.pool.e,sera.technique.e,Sera,technique,e,Heroes/sera/e.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+sera.pool.w,sera.technique.w,Sera,technique,w,Heroes/sera/w.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+sera.flare.se,sera.finisher.se,Sera,finisher,se,Heroes/sera/se.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+sera.flare.sw,sera.finisher.sw,Sera,finisher,sw,Heroes/sera/sw.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+sera.flare.s,sera.finisher.s,Sera,finisher,s,Heroes/sera/s.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+sera.flare.n,sera.finisher.n,Sera,finisher,n,Heroes/sera/n.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+sera.flare.ne,sera.finisher.ne,Sera,finisher,ne,Heroes/sera/ne.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+sera.flare.nw,sera.finisher.nw,Sera,finisher,nw,Heroes/sera/nw.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+sera.flare.e,sera.finisher.e,Sera,finisher,e,Heroes/sera/e.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+sera.flare.w,sera.finisher.w,Sera,finisher,w,Heroes/sera/w.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+sera.dodge.se,,Sera,dodge,se,Heroes/sera/se.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+sera.dodge.sw,,Sera,dodge,sw,Heroes/sera/sw.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+sera.dodge.s,,Sera,dodge,s,Heroes/sera/s.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+sera.dodge.n,,Sera,dodge,n,Heroes/sera/n.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+sera.dodge.ne,,Sera,dodge,ne,Heroes/sera/ne.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+sera.dodge.nw,,Sera,dodge,nw,Heroes/sera/nw.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+sera.dodge.e,,Sera,dodge,e,Heroes/sera/e.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+sera.dodge.w,,Sera,dodge,w,Heroes/sera/w.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+sera.hurt.se,,Sera,hurt,se,Heroes/sera/se.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+sera.hurt.sw,,Sera,hurt,sw,Heroes/sera/sw.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+sera.hurt.s,,Sera,hurt,s,Heroes/sera/s.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+sera.hurt.n,,Sera,hurt,n,Heroes/sera/n.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+sera.hurt.ne,,Sera,hurt,ne,Heroes/sera/ne.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+sera.hurt.nw,,Sera,hurt,nw,Heroes/sera/nw.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+sera.hurt.e,,Sera,hurt,e,Heroes/sera/e.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+sera.hurt.w,,Sera,hurt,w,Heroes/sera/w.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+sera.defeat.se,,Sera,defeat,se,Heroes/sera/se.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+sera.defeat.sw,,Sera,defeat,sw,Heroes/sera/sw.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+sera.defeat.s,,Sera,defeat,s,Heroes/sera/s.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+sera.defeat.n,,Sera,defeat,n,Heroes/sera/n.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+sera.defeat.ne,,Sera,defeat,ne,Heroes/sera/ne.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+sera.defeat.nw,,Sera,defeat,nw,Heroes/sera/nw.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+sera.defeat.e,,Sera,defeat,e,Heroes/sera/e.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+sera.defeat.w,,Sera,defeat,w,Heroes/sera/w.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+ren.idle.se,,Ren,idle,se,Heroes/ren/se.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+ren.idle.sw,,Ren,idle,sw,Heroes/ren/sw.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+ren.idle.s,,Ren,idle,s,Heroes/ren/s.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+ren.idle.n,,Ren,idle,n,Heroes/ren/n.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+ren.idle.ne,,Ren,idle,ne,Heroes/ren/ne.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+ren.idle.nw,,Ren,idle,nw,Heroes/ren/nw.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+ren.idle.e,,Ren,idle,e,Heroes/ren/e.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+ren.idle.w,,Ren,idle,w,Heroes/ren/w.png,0,0,6,180 180 180 180 180 180,1080,true,,,64,108,128
+ren.run.se,,Ren,run,se,Heroes/ren/se.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+ren.run.sw,,Ren,run,sw,Heroes/ren/sw.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+ren.run.s,,Ren,run,s,Heroes/ren/s.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+ren.run.n,,Ren,run,n,Heroes/ren/n.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+ren.run.ne,,Ren,run,ne,Heroes/ren/ne.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+ren.run.nw,,Ren,run,nw,Heroes/ren/nw.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+ren.run.e,,Ren,run,e,Heroes/ren/e.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+ren.run.w,,Ren,run,w,Heroes/ren/w.png,1,0,6,72 72 72 72 72 72,432,true,,,64,108,128
+ren.cut.se,ren.attack.se,Ren,attack,se,Heroes/ren/se.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+ren.cut.sw,ren.attack.sw,Ren,attack,sw,Heroes/ren/sw.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+ren.cut.s,ren.attack.s,Ren,attack,s,Heroes/ren/s.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+ren.cut.n,ren.attack.n,Ren,attack,n,Heroes/ren/n.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+ren.cut.ne,ren.attack.ne,Ren,attack,ne,Heroes/ren/ne.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+ren.cut.nw,ren.attack.nw,Ren,attack,nw,Heroes/ren/nw.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+ren.cut.e,ren.attack.e,Ren,attack,e,Heroes/ren/e.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+ren.cut.w,ren.attack.w,Ren,attack,w,Heroes/ren/w.png,2,0,6,65 95 90 65 105 130,550,false,contact,250,64,108,128
+ren.slip.se,ren.technique.se,Ren,technique,se,Heroes/ren/se.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+ren.slip.sw,ren.technique.sw,Ren,technique,sw,Heroes/ren/sw.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+ren.slip.s,ren.technique.s,Ren,technique,s,Heroes/ren/s.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+ren.slip.n,ren.technique.n,Ren,technique,n,Heroes/ren/n.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+ren.slip.ne,ren.technique.ne,Ren,technique,ne,Heroes/ren/ne.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+ren.slip.nw,ren.technique.nw,Ren,technique,nw,Heroes/ren/nw.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+ren.slip.e,ren.technique.e,Ren,technique,e,Heroes/ren/e.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+ren.slip.w,ren.technique.w,Ren,technique,w,Heroes/ren/w.png,3,0,6,75 95 120 95 115 100,600,false,activate,290,64,108,128
+ren.reap.se,ren.finisher.se,Ren,finisher,se,Heroes/ren/se.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+ren.reap.sw,ren.finisher.sw,Ren,finisher,sw,Heroes/ren/sw.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+ren.reap.s,ren.finisher.s,Ren,finisher,s,Heroes/ren/s.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+ren.reap.n,ren.finisher.n,Ren,finisher,n,Heroes/ren/n.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+ren.reap.ne,ren.finisher.ne,Ren,finisher,ne,Heroes/ren/ne.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+ren.reap.nw,ren.finisher.nw,Ren,finisher,nw,Heroes/ren/nw.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+ren.reap.e,ren.finisher.e,Ren,finisher,e,Heroes/ren/e.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+ren.reap.w,ren.finisher.w,Ren,finisher,w,Heroes/ren/w.png,4,0,6,90 120 170 85 145 170,780,false,release,380,64,108,128
+ren.dodge.se,,Ren,dodge,se,Heroes/ren/se.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+ren.dodge.sw,,Ren,dodge,sw,Heroes/ren/sw.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+ren.dodge.s,,Ren,dodge,s,Heroes/ren/s.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+ren.dodge.n,,Ren,dodge,n,Heroes/ren/n.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+ren.dodge.ne,,Ren,dodge,ne,Heroes/ren/ne.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+ren.dodge.nw,,Ren,dodge,nw,Heroes/ren/nw.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+ren.dodge.e,,Ren,dodge,e,Heroes/ren/e.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+ren.dodge.w,,Ren,dodge,w,Heroes/ren/w.png,5,0,6,35 40 50 55 40 65,285,false,land,180,64,108,128
+ren.hurt.se,,Ren,hurt,se,Heroes/ren/se.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+ren.hurt.sw,,Ren,hurt,sw,Heroes/ren/sw.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+ren.hurt.s,,Ren,hurt,s,Heroes/ren/s.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+ren.hurt.n,,Ren,hurt,n,Heroes/ren/n.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+ren.hurt.ne,,Ren,hurt,ne,Heroes/ren/ne.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+ren.hurt.nw,,Ren,hurt,nw,Heroes/ren/nw.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+ren.hurt.e,,Ren,hurt,e,Heroes/ren/e.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+ren.hurt.w,,Ren,hurt,w,Heroes/ren/w.png,6,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+ren.defeat.se,,Ren,defeat,se,Heroes/ren/se.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+ren.defeat.sw,,Ren,defeat,sw,Heroes/ren/sw.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+ren.defeat.s,,Ren,defeat,s,Heroes/ren/s.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+ren.defeat.n,,Ren,defeat,n,Heroes/ren/n.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+ren.defeat.ne,,Ren,defeat,ne,Heroes/ren/ne.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+ren.defeat.nw,,Ren,defeat,nw,Heroes/ren/nw.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+ren.defeat.e,,Ren,defeat,e,Heroes/ren/e.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+ren.defeat.w,,Ren,defeat,w,Heroes/ren/w.png,7,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+grey.idle.se,,Grey Hood Picker,idle,se,Orchard/grey/combat-se.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+grey.idle.sw,,Grey Hood Picker,idle,sw,Orchard/grey/combat-sw.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+grey.idle.s,,Grey Hood Picker,idle,s,Orchard/grey/idle.png,0,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+grey.idle.w,,Grey Hood Picker,idle,w,Orchard/grey/idle.png,1,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+grey.idle.nw,,Grey Hood Picker,idle,nw,Orchard/grey/idle.png,2,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+grey.idle.n,,Grey Hood Picker,idle,n,Orchard/grey/idle.png,3,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+grey.idle.ne,,Grey Hood Picker,idle,ne,Orchard/grey/idle.png,4,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+grey.idle.e,,Grey Hood Picker,idle,e,Orchard/grey/idle.png,5,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+grey.walk.se,,Grey Hood Picker,walk,se,Orchard/grey/combat-se.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+grey.walk.sw,,Grey Hood Picker,walk,sw,Orchard/grey/combat-sw.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+grey.walk.s,,Grey Hood Picker,walk,s,Orchard/grey/walk.png,0,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+grey.walk.w,,Grey Hood Picker,walk,w,Orchard/grey/walk.png,1,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+grey.walk.nw,,Grey Hood Picker,walk,nw,Orchard/grey/walk.png,2,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+grey.walk.n,,Grey Hood Picker,walk,n,Orchard/grey/walk.png,3,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+grey.walk.ne,,Grey Hood Picker,walk,ne,Orchard/grey/walk.png,4,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+grey.walk.e,,Grey Hood Picker,walk,e,Orchard/grey/walk.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+grey.windup.se,,Grey Hood Picker,windup,se,Orchard/grey/combat-se.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+grey.windup.sw,,Grey Hood Picker,windup,sw,Orchard/grey/combat-sw.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+grey.strike.se,,Grey Hood Picker,strike,se,Orchard/grey/combat-se.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+grey.strike.sw,,Grey Hood Picker,strike,sw,Orchard/grey/combat-sw.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+grey.hurt.se,,Grey Hood Picker,hurt,se,Orchard/grey/combat-se.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+grey.hurt.sw,,Grey Hood Picker,hurt,sw,Orchard/grey/combat-sw.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+grey.defeat.se,,Grey Hood Picker,defeat,se,Orchard/grey/combat-se.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+grey.defeat.sw,,Grey Hood Picker,defeat,sw,Orchard/grey/combat-sw.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+grey.stagger.se,,Grey Hood Picker,stagger,se,Orchard/grey/combat-se.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+grey.stagger.sw,,Grey Hood Picker,stagger,sw,Orchard/grey/combat-sw.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+straw.idle.se,,Straw Hat Picker,idle,se,Orchard/straw/combat-se.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+straw.idle.sw,,Straw Hat Picker,idle,sw,Orchard/straw/combat-sw.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+straw.idle.s,,Straw Hat Picker,idle,s,Orchard/straw/idle.png,0,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+straw.idle.w,,Straw Hat Picker,idle,w,Orchard/straw/idle.png,1,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+straw.idle.nw,,Straw Hat Picker,idle,nw,Orchard/straw/idle.png,2,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+straw.idle.n,,Straw Hat Picker,idle,n,Orchard/straw/idle.png,3,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+straw.idle.ne,,Straw Hat Picker,idle,ne,Orchard/straw/idle.png,4,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+straw.idle.e,,Straw Hat Picker,idle,e,Orchard/straw/idle.png,5,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+straw.walk.se,,Straw Hat Picker,walk,se,Orchard/straw/combat-se.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+straw.walk.sw,,Straw Hat Picker,walk,sw,Orchard/straw/combat-sw.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+straw.walk.s,,Straw Hat Picker,walk,s,Orchard/straw/walk.png,0,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+straw.walk.w,,Straw Hat Picker,walk,w,Orchard/straw/walk.png,1,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+straw.walk.nw,,Straw Hat Picker,walk,nw,Orchard/straw/walk.png,2,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+straw.walk.n,,Straw Hat Picker,walk,n,Orchard/straw/walk.png,3,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+straw.walk.ne,,Straw Hat Picker,walk,ne,Orchard/straw/walk.png,4,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+straw.walk.e,,Straw Hat Picker,walk,e,Orchard/straw/walk.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+straw.windup.se,,Straw Hat Picker,windup,se,Orchard/straw/combat-se.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+straw.windup.sw,,Straw Hat Picker,windup,sw,Orchard/straw/combat-sw.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+straw.strike.se,,Straw Hat Picker,strike,se,Orchard/straw/combat-se.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+straw.strike.sw,,Straw Hat Picker,strike,sw,Orchard/straw/combat-sw.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+straw.hurt.se,,Straw Hat Picker,hurt,se,Orchard/straw/combat-se.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+straw.hurt.sw,,Straw Hat Picker,hurt,sw,Orchard/straw/combat-sw.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+straw.defeat.se,,Straw Hat Picker,defeat,se,Orchard/straw/combat-se.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+straw.defeat.sw,,Straw Hat Picker,defeat,sw,Orchard/straw/combat-sw.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+straw.stagger.se,,Straw Hat Picker,stagger,se,Orchard/straw/combat-se.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+straw.stagger.sw,,Straw Hat Picker,stagger,sw,Orchard/straw/combat-sw.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+red.idle.se,,Red Hood Picker,idle,se,Orchard/red/combat-se.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+red.idle.sw,,Red Hood Picker,idle,sw,Orchard/red/combat-sw.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+red.idle.s,,Red Hood Picker,idle,s,Orchard/red/idle.png,0,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+red.idle.w,,Red Hood Picker,idle,w,Orchard/red/idle.png,1,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+red.idle.nw,,Red Hood Picker,idle,nw,Orchard/red/idle.png,2,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+red.idle.n,,Red Hood Picker,idle,n,Orchard/red/idle.png,3,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+red.idle.ne,,Red Hood Picker,idle,ne,Orchard/red/idle.png,4,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+red.idle.e,,Red Hood Picker,idle,e,Orchard/red/idle.png,5,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+red.walk.se,,Red Hood Picker,walk,se,Orchard/red/combat-se.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+red.walk.sw,,Red Hood Picker,walk,sw,Orchard/red/combat-sw.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+red.walk.s,,Red Hood Picker,walk,s,Orchard/red/walk.png,0,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+red.walk.w,,Red Hood Picker,walk,w,Orchard/red/walk.png,1,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+red.walk.nw,,Red Hood Picker,walk,nw,Orchard/red/walk.png,2,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+red.walk.n,,Red Hood Picker,walk,n,Orchard/red/walk.png,3,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+red.walk.ne,,Red Hood Picker,walk,ne,Orchard/red/walk.png,4,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+red.walk.e,,Red Hood Picker,walk,e,Orchard/red/walk.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+red.windup.se,,Red Hood Picker,windup,se,Orchard/red/combat-se.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+red.windup.sw,,Red Hood Picker,windup,sw,Orchard/red/combat-sw.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+red.strike.se,,Red Hood Picker,strike,se,Orchard/red/combat-se.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+red.strike.sw,,Red Hood Picker,strike,sw,Orchard/red/combat-sw.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+red.hurt.se,,Red Hood Picker,hurt,se,Orchard/red/combat-se.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+red.hurt.sw,,Red Hood Picker,hurt,sw,Orchard/red/combat-sw.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+red.defeat.se,,Red Hood Picker,defeat,se,Orchard/red/combat-se.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+red.defeat.sw,,Red Hood Picker,defeat,sw,Orchard/red/combat-sw.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+red.stagger.se,,Red Hood Picker,stagger,se,Orchard/red/combat-se.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+red.stagger.sw,,Red Hood Picker,stagger,sw,Orchard/red/combat-sw.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+warden.idle.se,,Row Warden,idle,se,Orchard/warden/combat-se.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+warden.idle.sw,,Row Warden,idle,sw,Orchard/warden/combat-sw.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+warden.idle.s,,Row Warden,idle,s,Orchard/warden/idle.png,0,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+warden.idle.w,,Row Warden,idle,w,Orchard/warden/idle.png,1,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+warden.idle.nw,,Row Warden,idle,nw,Orchard/warden/idle.png,2,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+warden.idle.n,,Row Warden,idle,n,Orchard/warden/idle.png,3,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+warden.idle.ne,,Row Warden,idle,ne,Orchard/warden/idle.png,4,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+warden.idle.e,,Row Warden,idle,e,Orchard/warden/idle.png,5,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+warden.walk.se,,Row Warden,walk,se,Orchard/warden/combat-se.png,5,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+warden.walk.sw,,Row Warden,walk,sw,Orchard/warden/combat-sw.png,5,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+warden.walk.s,,Row Warden,walk,s,Orchard/warden/walk.png,0,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+warden.walk.w,,Row Warden,walk,w,Orchard/warden/walk.png,1,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+warden.walk.nw,,Row Warden,walk,nw,Orchard/warden/walk.png,2,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+warden.walk.n,,Row Warden,walk,n,Orchard/warden/walk.png,3,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+warden.walk.ne,,Row Warden,walk,ne,Orchard/warden/walk.png,4,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+warden.walk.e,,Row Warden,walk,e,Orchard/warden/walk.png,5,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+warden.windup.se,,Row Warden,windup,se,Orchard/warden/combat-se.png,0,0,6,85 85 100 110 140 280,800,false,tell,520,64,119,128
+warden.windup.sw,,Row Warden,windup,sw,Orchard/warden/combat-sw.png,0,0,6,85 85 100 110 140 280,800,false,tell,520,64,119,128
+warden.strike.se,,Row Warden,strike,se,Orchard/warden/combat-se.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,119,128
+warden.strike.sw,,Row Warden,strike,sw,Orchard/warden/combat-sw.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,119,128
+warden.hurt.se,,Row Warden,hurt,se,Orchard/warden/combat-se.png,2,0,6,40 55 65 40 42 48,290,false,,,64,119,128
+warden.hurt.sw,,Row Warden,hurt,sw,Orchard/warden/combat-sw.png,2,0,6,40 55 65 40 42 48,290,false,,,64,119,128
+warden.defeat.se,,Row Warden,defeat,se,Orchard/warden/combat-se.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,119,128
+warden.defeat.sw,,Row Warden,defeat,sw,Orchard/warden/combat-sw.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,119,128
+warden.stagger.se,,Row Warden,stagger,se,Orchard/warden/combat-se.png,4,0,6,118 118 118 118 118 118,708,true,,,64,119,128
+warden.stagger.sw,,Row Warden,stagger,sw,Orchard/warden/combat-sw.png,4,0,6,118 118 118 118 118 118,708,true,,,64,119,128
+hart.idle.se,,The Hollow Hart,idle,se,Orchard/hart/combat-se.png,6,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+hart.idle.sw,,The Hollow Hart,idle,sw,Orchard/hart/combat-sw.png,6,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+hart.idle.s,,The Hollow Hart,idle,s,Orchard/hart/idle.png,0,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+hart.idle.w,,The Hollow Hart,idle,w,Orchard/hart/idle.png,1,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+hart.idle.nw,,The Hollow Hart,idle,nw,Orchard/hart/idle.png,2,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+hart.idle.n,,The Hollow Hart,idle,n,Orchard/hart/idle.png,3,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+hart.idle.ne,,The Hollow Hart,idle,ne,Orchard/hart/idle.png,4,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+hart.idle.e,,The Hollow Hart,idle,e,Orchard/hart/idle.png,5,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+hart.walk.se,,The Hollow Hart,walk,se,Orchard/hart/combat-se.png,5,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+hart.walk.sw,,The Hollow Hart,walk,sw,Orchard/hart/combat-sw.png,5,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+hart.walk.s,,The Hollow Hart,walk,s,Orchard/hart/walk.png,0,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+hart.walk.w,,The Hollow Hart,walk,w,Orchard/hart/walk.png,1,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+hart.walk.nw,,The Hollow Hart,walk,nw,Orchard/hart/walk.png,2,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+hart.walk.n,,The Hollow Hart,walk,n,Orchard/hart/walk.png,3,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+hart.walk.ne,,The Hollow Hart,walk,ne,Orchard/hart/walk.png,4,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+hart.walk.e,,The Hollow Hart,walk,e,Orchard/hart/walk.png,5,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+hart.windup.se,,The Hollow Hart,windup,se,Orchard/hart/combat-se.png,0,0,6,75 95 115 135 150 330,900,false,tell,570,128,216,256
+hart.windup.sw,,The Hollow Hart,windup,sw,Orchard/hart/combat-sw.png,0,0,6,75 95 115 135 150 330,900,false,tell,570,128,216,256
+hart.strike.se,,The Hollow Hart,strike,se,Orchard/hart/combat-se.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,128,216,256
+hart.strike.sw,,The Hollow Hart,strike,sw,Orchard/hart/combat-sw.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,128,216,256
+hart.hurt.se,,The Hollow Hart,hurt,se,Orchard/hart/combat-se.png,2,0,6,40 55 65 40 42 48,290,false,,,128,216,256
+hart.hurt.sw,,The Hollow Hart,hurt,sw,Orchard/hart/combat-sw.png,2,0,6,40 55 65 40 42 48,290,false,,,128,216,256
+hart.defeat.se,,The Hollow Hart,defeat,se,Orchard/hart/combat-se.png,3,0,6,70 85 110 115 105 220,705,false,down,485,128,216,256
+hart.defeat.sw,,The Hollow Hart,defeat,sw,Orchard/hart/combat-sw.png,3,0,6,70 85 110 115 105 220,705,false,down,485,128,216,256
+hart.stagger.se,,The Hollow Hart,stagger,se,Orchard/hart/combat-se.png,4,0,6,118 118 118 118 118 118,708,true,,,128,216,256
+hart.stagger.sw,,The Hollow Hart,stagger,sw,Orchard/hart/combat-sw.png,4,0,6,118 118 118 118 118 118,708,true,,,128,216,256
+mara.idle.s,,Mara,idle,s,Town/mara/idle.png,0,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+mara.idle.sw,,Mara,idle,sw,Town/mara/idle.png,1,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+mara.idle.w,,Mara,idle,w,Town/mara/idle.png,2,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+mara.idle.nw,,Mara,idle,nw,Town/mara/idle.png,3,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+mara.idle.n,,Mara,idle,n,Town/mara/idle.png,4,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+mara.idle.ne,,Mara,idle,ne,Town/mara/idle.png,5,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+mara.idle.e,,Mara,idle,e,Town/mara/idle.png,6,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+mara.idle.se,,Mara,idle,se,Town/mara/idle.png,7,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+mara.walk.s,,Mara,walk,s,Town/mara/walk.png,0,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+mara.walk.sw,,Mara,walk,sw,Town/mara/walk.png,1,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+mara.walk.w,,Mara,walk,w,Town/mara/walk.png,2,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+mara.walk.nw,,Mara,walk,nw,Town/mara/walk.png,3,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+mara.walk.n,,Mara,walk,n,Town/mara/walk.png,4,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+mara.walk.ne,,Mara,walk,ne,Town/mara/walk.png,5,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+mara.walk.e,,Mara,walk,e,Town/mara/walk.png,6,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+mara.walk.se,,Mara,walk,se,Town/mara/walk.png,7,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+mara.talk.s,,Mara,talk,s,Town/mara/talk.png,0,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+mara.talk.sw,,Mara,talk,sw,Town/mara/talk.png,1,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+mara.talk.w,,Mara,talk,w,Town/mara/talk.png,2,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+mara.talk.nw,,Mara,talk,nw,Town/mara/talk.png,3,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+mara.talk.n,,Mara,talk,n,Town/mara/talk.png,4,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+mara.talk.ne,,Mara,talk,ne,Town/mara/talk.png,5,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+mara.talk.e,,Mara,talk,e,Town/mara/talk.png,6,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+mara.talk.se,,Mara,talk,se,Town/mara/talk.png,7,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+oren.idle.s,,Oren,idle,s,Town/oren/idle.png,0,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+oren.idle.sw,,Oren,idle,sw,Town/oren/idle.png,1,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+oren.idle.w,,Oren,idle,w,Town/oren/idle.png,2,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+oren.idle.nw,,Oren,idle,nw,Town/oren/idle.png,3,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+oren.idle.n,,Oren,idle,n,Town/oren/idle.png,4,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+oren.idle.ne,,Oren,idle,ne,Town/oren/idle.png,5,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+oren.idle.e,,Oren,idle,e,Town/oren/idle.png,6,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+oren.idle.se,,Oren,idle,se,Town/oren/idle.png,7,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+oren.walk.s,,Oren,walk,s,Town/oren/walk.png,0,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+oren.walk.sw,,Oren,walk,sw,Town/oren/walk.png,1,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+oren.walk.w,,Oren,walk,w,Town/oren/walk.png,2,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+oren.walk.nw,,Oren,walk,nw,Town/oren/walk.png,3,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+oren.walk.n,,Oren,walk,n,Town/oren/walk.png,4,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+oren.walk.ne,,Oren,walk,ne,Town/oren/walk.png,5,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+oren.walk.e,,Oren,walk,e,Town/oren/walk.png,6,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+oren.walk.se,,Oren,walk,se,Town/oren/walk.png,7,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+oren.talk.s,,Oren,talk,s,Town/oren/talk.png,0,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+oren.talk.sw,,Oren,talk,sw,Town/oren/talk.png,1,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+oren.talk.w,,Oren,talk,w,Town/oren/talk.png,2,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+oren.talk.nw,,Oren,talk,nw,Town/oren/talk.png,3,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+oren.talk.n,,Oren,talk,n,Town/oren/talk.png,4,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+oren.talk.ne,,Oren,talk,ne,Town/oren/talk.png,5,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+oren.talk.e,,Oren,talk,e,Town/oren/talk.png,6,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+oren.talk.se,,Oren,talk,se,Town/oren/talk.png,7,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+vale.idle.s,,Keeper Vale,idle,s,Town/vale/idle.png,0,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+vale.idle.sw,,Keeper Vale,idle,sw,Town/vale/idle.png,1,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+vale.idle.w,,Keeper Vale,idle,w,Town/vale/idle.png,2,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+vale.idle.nw,,Keeper Vale,idle,nw,Town/vale/idle.png,3,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+vale.idle.n,,Keeper Vale,idle,n,Town/vale/idle.png,4,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+vale.idle.ne,,Keeper Vale,idle,ne,Town/vale/idle.png,5,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+vale.idle.e,,Keeper Vale,idle,e,Town/vale/idle.png,6,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+vale.idle.se,,Keeper Vale,idle,se,Town/vale/idle.png,7,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+vale.walk.s,,Keeper Vale,walk,s,Town/vale/walk.png,0,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+vale.walk.sw,,Keeper Vale,walk,sw,Town/vale/walk.png,1,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+vale.walk.w,,Keeper Vale,walk,w,Town/vale/walk.png,2,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+vale.walk.nw,,Keeper Vale,walk,nw,Town/vale/walk.png,3,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+vale.walk.n,,Keeper Vale,walk,n,Town/vale/walk.png,4,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+vale.walk.ne,,Keeper Vale,walk,ne,Town/vale/walk.png,5,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+vale.walk.e,,Keeper Vale,walk,e,Town/vale/walk.png,6,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+vale.walk.se,,Keeper Vale,walk,se,Town/vale/walk.png,7,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+vale.talk.s,,Keeper Vale,talk,s,Town/vale/talk.png,0,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+vale.talk.sw,,Keeper Vale,talk,sw,Town/vale/talk.png,1,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+vale.talk.w,,Keeper Vale,talk,w,Town/vale/talk.png,2,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+vale.talk.nw,,Keeper Vale,talk,nw,Town/vale/talk.png,3,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+vale.talk.n,,Keeper Vale,talk,n,Town/vale/talk.png,4,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+vale.talk.ne,,Keeper Vale,talk,ne,Town/vale/talk.png,5,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+vale.talk.e,,Keeper Vale,talk,e,Town/vale/talk.png,6,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+vale.talk.se,,Keeper Vale,talk,se,Town/vale/talk.png,7,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+nell.idle.s,,Nell,idle,s,Town/nell/idle.png,0,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+nell.idle.sw,,Nell,idle,sw,Town/nell/idle.png,1,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+nell.idle.w,,Nell,idle,w,Town/nell/idle.png,2,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+nell.idle.nw,,Nell,idle,nw,Town/nell/idle.png,3,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+nell.idle.n,,Nell,idle,n,Town/nell/idle.png,4,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+nell.idle.ne,,Nell,idle,ne,Town/nell/idle.png,5,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+nell.idle.e,,Nell,idle,e,Town/nell/idle.png,6,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+nell.idle.se,,Nell,idle,se,Town/nell/idle.png,7,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+nell.walk.s,,Nell,walk,s,Town/nell/walk.png,0,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+nell.walk.sw,,Nell,walk,sw,Town/nell/walk.png,1,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+nell.walk.w,,Nell,walk,w,Town/nell/walk.png,2,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+nell.walk.nw,,Nell,walk,nw,Town/nell/walk.png,3,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+nell.walk.n,,Nell,walk,n,Town/nell/walk.png,4,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+nell.walk.ne,,Nell,walk,ne,Town/nell/walk.png,5,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+nell.walk.e,,Nell,walk,e,Town/nell/walk.png,6,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+nell.walk.se,,Nell,walk,se,Town/nell/walk.png,7,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+nell.talk.s,,Nell,talk,s,Town/nell/talk.png,0,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+nell.talk.sw,,Nell,talk,sw,Town/nell/talk.png,1,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+nell.talk.w,,Nell,talk,w,Town/nell/talk.png,2,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+nell.talk.nw,,Nell,talk,nw,Town/nell/talk.png,3,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+nell.talk.n,,Nell,talk,n,Town/nell/talk.png,4,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+nell.talk.ne,,Nell,talk,ne,Town/nell/talk.png,5,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+nell.talk.e,,Nell,talk,e,Town/nell/talk.png,6,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+nell.talk.se,,Nell,talk,se,Town/nell/talk.png,7,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+lio.idle.s,,Lio,idle,s,Town/lio/idle.png,0,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+lio.idle.sw,,Lio,idle,sw,Town/lio/idle.png,1,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+lio.idle.w,,Lio,idle,w,Town/lio/idle.png,2,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+lio.idle.nw,,Lio,idle,nw,Town/lio/idle.png,3,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+lio.idle.n,,Lio,idle,n,Town/lio/idle.png,4,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+lio.idle.ne,,Lio,idle,ne,Town/lio/idle.png,5,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+lio.idle.e,,Lio,idle,e,Town/lio/idle.png,6,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+lio.idle.se,,Lio,idle,se,Town/lio/idle.png,7,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+lio.walk.s,,Lio,walk,s,Town/lio/walk.png,0,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+lio.walk.sw,,Lio,walk,sw,Town/lio/walk.png,1,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+lio.walk.w,,Lio,walk,w,Town/lio/walk.png,2,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+lio.walk.nw,,Lio,walk,nw,Town/lio/walk.png,3,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+lio.walk.n,,Lio,walk,n,Town/lio/walk.png,4,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+lio.walk.ne,,Lio,walk,ne,Town/lio/walk.png,5,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+lio.walk.e,,Lio,walk,e,Town/lio/walk.png,6,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+lio.walk.se,,Lio,walk,se,Town/lio/walk.png,7,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+lio.talk.s,,Lio,talk,s,Town/lio/talk.png,0,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+lio.talk.sw,,Lio,talk,sw,Town/lio/talk.png,1,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+lio.talk.w,,Lio,talk,w,Town/lio/talk.png,2,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+lio.talk.nw,,Lio,talk,nw,Town/lio/talk.png,3,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+lio.talk.n,,Lio,talk,n,Town/lio/talk.png,4,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+lio.talk.ne,,Lio,talk,ne,Town/lio/talk.png,5,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+lio.talk.e,,Lio,talk,e,Town/lio/talk.png,6,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+lio.talk.se,,Lio,talk,se,Town/lio/talk.png,7,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+wenna.idle.s,,Wenna,idle,s,Town/wenna/idle.png,0,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+wenna.idle.sw,,Wenna,idle,sw,Town/wenna/idle.png,1,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+wenna.idle.w,,Wenna,idle,w,Town/wenna/idle.png,2,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+wenna.idle.nw,,Wenna,idle,nw,Town/wenna/idle.png,3,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+wenna.idle.n,,Wenna,idle,n,Town/wenna/idle.png,4,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+wenna.idle.ne,,Wenna,idle,ne,Town/wenna/idle.png,5,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+wenna.idle.e,,Wenna,idle,e,Town/wenna/idle.png,6,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+wenna.idle.se,,Wenna,idle,se,Town/wenna/idle.png,7,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+wenna.walk.s,,Wenna,walk,s,Town/wenna/walk.png,0,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+wenna.walk.sw,,Wenna,walk,sw,Town/wenna/walk.png,1,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+wenna.walk.w,,Wenna,walk,w,Town/wenna/walk.png,2,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+wenna.walk.nw,,Wenna,walk,nw,Town/wenna/walk.png,3,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+wenna.walk.n,,Wenna,walk,n,Town/wenna/walk.png,4,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+wenna.walk.ne,,Wenna,walk,ne,Town/wenna/walk.png,5,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+wenna.walk.e,,Wenna,walk,e,Town/wenna/walk.png,6,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+wenna.walk.se,,Wenna,walk,se,Town/wenna/walk.png,7,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+wenna.talk.s,,Wenna,talk,s,Town/wenna/talk.png,0,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+wenna.talk.sw,,Wenna,talk,sw,Town/wenna/talk.png,1,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+wenna.talk.w,,Wenna,talk,w,Town/wenna/talk.png,2,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+wenna.talk.nw,,Wenna,talk,nw,Town/wenna/talk.png,3,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+wenna.talk.n,,Wenna,talk,n,Town/wenna/talk.png,4,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+wenna.talk.ne,,Wenna,talk,ne,Town/wenna/talk.png,5,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+wenna.talk.e,,Wenna,talk,e,Town/wenna/talk.png,6,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+wenna.talk.se,,Wenna,talk,se,Town/wenna/talk.png,7,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+harl.idle.s,,Harl,idle,s,Town/harl/idle.png,0,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+harl.idle.sw,,Harl,idle,sw,Town/harl/idle.png,1,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+harl.idle.w,,Harl,idle,w,Town/harl/idle.png,2,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+harl.idle.nw,,Harl,idle,nw,Town/harl/idle.png,3,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+harl.idle.n,,Harl,idle,n,Town/harl/idle.png,4,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+harl.idle.ne,,Harl,idle,ne,Town/harl/idle.png,5,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+harl.idle.e,,Harl,idle,e,Town/harl/idle.png,6,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+harl.idle.se,,Harl,idle,se,Town/harl/idle.png,7,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+harl.walk.s,,Harl,walk,s,Town/harl/walk.png,0,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+harl.walk.sw,,Harl,walk,sw,Town/harl/walk.png,1,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+harl.walk.w,,Harl,walk,w,Town/harl/walk.png,2,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+harl.walk.nw,,Harl,walk,nw,Town/harl/walk.png,3,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+harl.walk.n,,Harl,walk,n,Town/harl/walk.png,4,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+harl.walk.ne,,Harl,walk,ne,Town/harl/walk.png,5,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+harl.walk.e,,Harl,walk,e,Town/harl/walk.png,6,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+harl.walk.se,,Harl,walk,se,Town/harl/walk.png,7,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+harl.talk.s,,Harl,talk,s,Town/harl/talk.png,0,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+harl.talk.sw,,Harl,talk,sw,Town/harl/talk.png,1,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+harl.talk.w,,Harl,talk,w,Town/harl/talk.png,2,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+harl.talk.nw,,Harl,talk,nw,Town/harl/talk.png,3,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+harl.talk.n,,Harl,talk,n,Town/harl/talk.png,4,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+harl.talk.ne,,Harl,talk,ne,Town/harl/talk.png,5,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+harl.talk.e,,Harl,talk,e,Town/harl/talk.png,6,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+harl.talk.se,,Harl,talk,se,Town/harl/talk.png,7,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+tobin.idle.s,,Tobin,idle,s,Town/tobin/idle.png,0,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+tobin.idle.sw,,Tobin,idle,sw,Town/tobin/idle.png,1,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+tobin.idle.w,,Tobin,idle,w,Town/tobin/idle.png,2,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+tobin.idle.nw,,Tobin,idle,nw,Town/tobin/idle.png,3,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+tobin.idle.n,,Tobin,idle,n,Town/tobin/idle.png,4,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+tobin.idle.ne,,Tobin,idle,ne,Town/tobin/idle.png,5,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+tobin.idle.e,,Tobin,idle,e,Town/tobin/idle.png,6,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+tobin.idle.se,,Tobin,idle,se,Town/tobin/idle.png,7,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+tobin.walk.s,,Tobin,walk,s,Town/tobin/walk.png,0,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+tobin.walk.sw,,Tobin,walk,sw,Town/tobin/walk.png,1,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+tobin.walk.w,,Tobin,walk,w,Town/tobin/walk.png,2,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+tobin.walk.nw,,Tobin,walk,nw,Town/tobin/walk.png,3,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+tobin.walk.n,,Tobin,walk,n,Town/tobin/walk.png,4,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+tobin.walk.ne,,Tobin,walk,ne,Town/tobin/walk.png,5,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+tobin.walk.e,,Tobin,walk,e,Town/tobin/walk.png,6,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+tobin.walk.se,,Tobin,walk,se,Town/tobin/walk.png,7,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+tobin.talk.s,,Tobin,talk,s,Town/tobin/talk.png,0,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+tobin.talk.sw,,Tobin,talk,sw,Town/tobin/talk.png,1,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+tobin.talk.w,,Tobin,talk,w,Town/tobin/talk.png,2,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+tobin.talk.nw,,Tobin,talk,nw,Town/tobin/talk.png,3,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+tobin.talk.n,,Tobin,talk,n,Town/tobin/talk.png,4,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+tobin.talk.ne,,Tobin,talk,ne,Town/tobin/talk.png,5,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+tobin.talk.e,,Tobin,talk,e,Town/tobin/talk.png,6,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+tobin.talk.se,,Tobin,talk,se,Town/tobin/talk.png,7,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+pell.idle.s,,Pell,idle,s,Town/pell/idle.png,0,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+pell.idle.sw,,Pell,idle,sw,Town/pell/idle.png,1,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+pell.idle.w,,Pell,idle,w,Town/pell/idle.png,2,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+pell.idle.nw,,Pell,idle,nw,Town/pell/idle.png,3,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+pell.idle.n,,Pell,idle,n,Town/pell/idle.png,4,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+pell.idle.ne,,Pell,idle,ne,Town/pell/idle.png,5,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+pell.idle.e,,Pell,idle,e,Town/pell/idle.png,6,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+pell.idle.se,,Pell,idle,se,Town/pell/idle.png,7,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+pell.walk.s,,Pell,walk,s,Town/pell/walk.png,0,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+pell.walk.sw,,Pell,walk,sw,Town/pell/walk.png,1,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+pell.walk.w,,Pell,walk,w,Town/pell/walk.png,2,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+pell.walk.nw,,Pell,walk,nw,Town/pell/walk.png,3,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+pell.walk.n,,Pell,walk,n,Town/pell/walk.png,4,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+pell.walk.ne,,Pell,walk,ne,Town/pell/walk.png,5,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+pell.walk.e,,Pell,walk,e,Town/pell/walk.png,6,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+pell.walk.se,,Pell,walk,se,Town/pell/walk.png,7,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+pell.talk.s,,Pell,talk,s,Town/pell/talk.png,0,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+pell.talk.sw,,Pell,talk,sw,Town/pell/talk.png,1,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+pell.talk.w,,Pell,talk,w,Town/pell/talk.png,2,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+pell.talk.nw,,Pell,talk,nw,Town/pell/talk.png,3,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+pell.talk.n,,Pell,talk,n,Town/pell/talk.png,4,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+pell.talk.ne,,Pell,talk,ne,Town/pell/talk.png,5,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+pell.talk.e,,Pell,talk,e,Town/pell/talk.png,6,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+pell.talk.se,,Pell,talk,se,Town/pell/talk.png,7,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+minnow.idle.s,,Minnow,idle,s,Town/minnow/idle.png,0,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+minnow.idle.sw,,Minnow,idle,sw,Town/minnow/idle.png,1,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+minnow.idle.w,,Minnow,idle,w,Town/minnow/idle.png,2,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+minnow.idle.nw,,Minnow,idle,nw,Town/minnow/idle.png,3,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+minnow.idle.n,,Minnow,idle,n,Town/minnow/idle.png,4,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+minnow.idle.ne,,Minnow,idle,ne,Town/minnow/idle.png,5,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+minnow.idle.e,,Minnow,idle,e,Town/minnow/idle.png,6,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+minnow.idle.se,,Minnow,idle,se,Town/minnow/idle.png,7,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+minnow.walk.s,,Minnow,walk,s,Town/minnow/walk.png,0,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+minnow.walk.sw,,Minnow,walk,sw,Town/minnow/walk.png,1,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+minnow.walk.w,,Minnow,walk,w,Town/minnow/walk.png,2,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+minnow.walk.nw,,Minnow,walk,nw,Town/minnow/walk.png,3,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+minnow.walk.n,,Minnow,walk,n,Town/minnow/walk.png,4,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+minnow.walk.ne,,Minnow,walk,ne,Town/minnow/walk.png,5,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+minnow.walk.e,,Minnow,walk,e,Town/minnow/walk.png,6,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+minnow.walk.se,,Minnow,walk,se,Town/minnow/walk.png,7,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+minnow.talk.s,,Minnow,talk,s,Town/minnow/talk.png,0,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+minnow.talk.sw,,Minnow,talk,sw,Town/minnow/talk.png,1,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+minnow.talk.w,,Minnow,talk,w,Town/minnow/talk.png,2,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+minnow.talk.nw,,Minnow,talk,nw,Town/minnow/talk.png,3,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+minnow.talk.n,,Minnow,talk,n,Town/minnow/talk.png,4,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+minnow.talk.ne,,Minnow,talk,ne,Town/minnow/talk.png,5,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+minnow.talk.e,,Minnow,talk,e,Town/minnow/talk.png,6,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+minnow.talk.se,,Minnow,talk,se,Town/minnow/talk.png,7,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+townswoman.idle.s,,Townswoman,idle,s,Town/townswoman/idle.png,0,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+townswoman.idle.sw,,Townswoman,idle,sw,Town/townswoman/idle.png,1,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+townswoman.idle.w,,Townswoman,idle,w,Town/townswoman/idle.png,2,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+townswoman.idle.nw,,Townswoman,idle,nw,Town/townswoman/idle.png,3,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+townswoman.idle.n,,Townswoman,idle,n,Town/townswoman/idle.png,4,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+townswoman.idle.ne,,Townswoman,idle,ne,Town/townswoman/idle.png,5,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+townswoman.idle.e,,Townswoman,idle,e,Town/townswoman/idle.png,6,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+townswoman.idle.se,,Townswoman,idle,se,Town/townswoman/idle.png,7,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+townswoman.walk.s,,Townswoman,walk,s,Town/townswoman/walk.png,0,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+townswoman.walk.sw,,Townswoman,walk,sw,Town/townswoman/walk.png,1,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+townswoman.walk.w,,Townswoman,walk,w,Town/townswoman/walk.png,2,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+townswoman.walk.nw,,Townswoman,walk,nw,Town/townswoman/walk.png,3,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+townswoman.walk.n,,Townswoman,walk,n,Town/townswoman/walk.png,4,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+townswoman.walk.ne,,Townswoman,walk,ne,Town/townswoman/walk.png,5,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+townswoman.walk.e,,Townswoman,walk,e,Town/townswoman/walk.png,6,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+townswoman.walk.se,,Townswoman,walk,se,Town/townswoman/walk.png,7,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+townswoman.talk.s,,Townswoman,talk,s,Town/townswoman/talk.png,0,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+townswoman.talk.sw,,Townswoman,talk,sw,Town/townswoman/talk.png,1,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+townswoman.talk.w,,Townswoman,talk,w,Town/townswoman/talk.png,2,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+townswoman.talk.nw,,Townswoman,talk,nw,Town/townswoman/talk.png,3,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+townswoman.talk.n,,Townswoman,talk,n,Town/townswoman/talk.png,4,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+townswoman.talk.ne,,Townswoman,talk,ne,Town/townswoman/talk.png,5,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+townswoman.talk.e,,Townswoman,talk,e,Town/townswoman/talk.png,6,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+townswoman.talk.se,,Townswoman,talk,se,Town/townswoman/talk.png,7,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+townsman.idle.s,,Townsman,idle,s,Town/townsman/idle.png,0,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+townsman.idle.sw,,Townsman,idle,sw,Town/townsman/idle.png,1,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+townsman.idle.w,,Townsman,idle,w,Town/townsman/idle.png,2,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+townsman.idle.nw,,Townsman,idle,nw,Town/townsman/idle.png,3,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+townsman.idle.n,,Townsman,idle,n,Town/townsman/idle.png,4,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+townsman.idle.ne,,Townsman,idle,ne,Town/townsman/idle.png,5,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+townsman.idle.e,,Townsman,idle,e,Town/townsman/idle.png,6,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+townsman.idle.se,,Townsman,idle,se,Town/townsman/idle.png,7,0,8,175 175 175 175 175 175 175 175,1400,true,,,64,108,128
+townsman.walk.s,,Townsman,walk,s,Town/townsman/walk.png,0,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+townsman.walk.sw,,Townsman,walk,sw,Town/townsman/walk.png,1,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+townsman.walk.w,,Townsman,walk,w,Town/townsman/walk.png,2,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+townsman.walk.nw,,Townsman,walk,nw,Town/townsman/walk.png,3,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+townsman.walk.n,,Townsman,walk,n,Town/townsman/walk.png,4,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+townsman.walk.ne,,Townsman,walk,ne,Town/townsman/walk.png,5,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+townsman.walk.e,,Townsman,walk,e,Town/townsman/walk.png,6,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+townsman.walk.se,,Townsman,walk,se,Town/townsman/walk.png,7,0,8,106 106 106 106 106 106 106 106,848,true,,,64,108,128
+townsman.talk.s,,Townsman,talk,s,Town/townsman/talk.png,0,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+townsman.talk.sw,,Townsman,talk,sw,Town/townsman/talk.png,1,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+townsman.talk.w,,Townsman,talk,w,Town/townsman/talk.png,2,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+townsman.talk.nw,,Townsman,talk,nw,Town/townsman/talk.png,3,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+townsman.talk.n,,Townsman,talk,n,Town/townsman/talk.png,4,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+townsman.talk.ne,,Townsman,talk,ne,Town/townsman/talk.png,5,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+townsman.talk.e,,Townsman,talk,e,Town/townsman/talk.png,6,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+townsman.talk.se,,Townsman,talk,se,Town/townsman/talk.png,7,0,8,100 80 105 110 135 90 85 150,855,true,,,64,108,128
+bellhand.idle.se,,Bellhand,idle,se,Foundry/bellhand/combat-se.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+bellhand.idle.sw,,Bellhand,idle,sw,Foundry/bellhand/combat-sw.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+bellhand.idle.s,,Bellhand,idle,s,Foundry/bellhand/idle.png,0,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+bellhand.idle.w,,Bellhand,idle,w,Foundry/bellhand/idle.png,1,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+bellhand.idle.nw,,Bellhand,idle,nw,Foundry/bellhand/idle.png,2,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+bellhand.idle.n,,Bellhand,idle,n,Foundry/bellhand/idle.png,3,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+bellhand.idle.ne,,Bellhand,idle,ne,Foundry/bellhand/idle.png,4,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+bellhand.idle.e,,Bellhand,idle,e,Foundry/bellhand/idle.png,5,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+bellhand.walk.se,,Bellhand,walk,se,Foundry/bellhand/combat-se.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+bellhand.walk.sw,,Bellhand,walk,sw,Foundry/bellhand/combat-sw.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+bellhand.walk.s,,Bellhand,walk,s,Foundry/bellhand/walk.png,0,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+bellhand.walk.w,,Bellhand,walk,w,Foundry/bellhand/walk.png,1,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+bellhand.walk.nw,,Bellhand,walk,nw,Foundry/bellhand/walk.png,2,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+bellhand.walk.n,,Bellhand,walk,n,Foundry/bellhand/walk.png,3,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+bellhand.walk.ne,,Bellhand,walk,ne,Foundry/bellhand/walk.png,4,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+bellhand.walk.e,,Bellhand,walk,e,Foundry/bellhand/walk.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+bellhand.windup.se,,Bellhand,windup,se,Foundry/bellhand/combat-se.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+bellhand.windup.sw,,Bellhand,windup,sw,Foundry/bellhand/combat-sw.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+bellhand.strike.se,,Bellhand,strike,se,Foundry/bellhand/combat-se.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+bellhand.strike.sw,,Bellhand,strike,sw,Foundry/bellhand/combat-sw.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+bellhand.hurt.se,,Bellhand,hurt,se,Foundry/bellhand/combat-se.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+bellhand.hurt.sw,,Bellhand,hurt,sw,Foundry/bellhand/combat-sw.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+bellhand.defeat.se,,Bellhand,defeat,se,Foundry/bellhand/combat-se.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+bellhand.defeat.sw,,Bellhand,defeat,sw,Foundry/bellhand/combat-sw.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+bellhand.stagger.se,,Bellhand,stagger,se,Foundry/bellhand/combat-se.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+bellhand.stagger.sw,,Bellhand,stagger,sw,Foundry/bellhand/combat-sw.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+stoker.idle.se,,Stoker,idle,se,Foundry/stoker/combat-se.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+stoker.idle.sw,,Stoker,idle,sw,Foundry/stoker/combat-sw.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+stoker.idle.s,,Stoker,idle,s,Foundry/stoker/idle.png,0,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+stoker.idle.w,,Stoker,idle,w,Foundry/stoker/idle.png,1,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+stoker.idle.nw,,Stoker,idle,nw,Foundry/stoker/idle.png,2,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+stoker.idle.n,,Stoker,idle,n,Foundry/stoker/idle.png,3,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+stoker.idle.ne,,Stoker,idle,ne,Foundry/stoker/idle.png,4,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+stoker.idle.e,,Stoker,idle,e,Foundry/stoker/idle.png,5,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+stoker.walk.se,,Stoker,walk,se,Foundry/stoker/combat-se.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+stoker.walk.sw,,Stoker,walk,sw,Foundry/stoker/combat-sw.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+stoker.walk.s,,Stoker,walk,s,Foundry/stoker/walk.png,0,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+stoker.walk.w,,Stoker,walk,w,Foundry/stoker/walk.png,1,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+stoker.walk.nw,,Stoker,walk,nw,Foundry/stoker/walk.png,2,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+stoker.walk.n,,Stoker,walk,n,Foundry/stoker/walk.png,3,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+stoker.walk.ne,,Stoker,walk,ne,Foundry/stoker/walk.png,4,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+stoker.walk.e,,Stoker,walk,e,Foundry/stoker/walk.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+stoker.windup.se,,Stoker,windup,se,Foundry/stoker/combat-se.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+stoker.windup.sw,,Stoker,windup,sw,Foundry/stoker/combat-sw.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+stoker.strike.se,,Stoker,strike,se,Foundry/stoker/combat-se.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+stoker.strike.sw,,Stoker,strike,sw,Foundry/stoker/combat-sw.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+stoker.hurt.se,,Stoker,hurt,se,Foundry/stoker/combat-se.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+stoker.hurt.sw,,Stoker,hurt,sw,Foundry/stoker/combat-sw.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+stoker.defeat.se,,Stoker,defeat,se,Foundry/stoker/combat-se.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+stoker.defeat.sw,,Stoker,defeat,sw,Foundry/stoker/combat-sw.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+stoker.stagger.se,,Stoker,stagger,se,Foundry/stoker/combat-se.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+stoker.stagger.sw,,Stoker,stagger,sw,Foundry/stoker/combat-sw.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+knight.idle.se,,Casting Knight,idle,se,Foundry/knight/combat-se.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+knight.idle.sw,,Casting Knight,idle,sw,Foundry/knight/combat-sw.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+knight.idle.s,,Casting Knight,idle,s,Foundry/knight/idle.png,0,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+knight.idle.w,,Casting Knight,idle,w,Foundry/knight/idle.png,1,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+knight.idle.nw,,Casting Knight,idle,nw,Foundry/knight/idle.png,2,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+knight.idle.n,,Casting Knight,idle,n,Foundry/knight/idle.png,3,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+knight.idle.ne,,Casting Knight,idle,ne,Foundry/knight/idle.png,4,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+knight.idle.e,,Casting Knight,idle,e,Foundry/knight/idle.png,5,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+knight.walk.se,,Casting Knight,walk,se,Foundry/knight/combat-se.png,5,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+knight.walk.sw,,Casting Knight,walk,sw,Foundry/knight/combat-sw.png,5,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+knight.walk.s,,Casting Knight,walk,s,Foundry/knight/walk.png,0,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+knight.walk.w,,Casting Knight,walk,w,Foundry/knight/walk.png,1,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+knight.walk.nw,,Casting Knight,walk,nw,Foundry/knight/walk.png,2,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+knight.walk.n,,Casting Knight,walk,n,Foundry/knight/walk.png,3,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+knight.walk.ne,,Casting Knight,walk,ne,Foundry/knight/walk.png,4,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+knight.walk.e,,Casting Knight,walk,e,Foundry/knight/walk.png,5,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+knight.windup.se,,Casting Knight,windup,se,Foundry/knight/combat-se.png,0,0,6,85 85 100 110 140 280,800,false,tell,520,64,119,128
+knight.windup.sw,,Casting Knight,windup,sw,Foundry/knight/combat-sw.png,0,0,6,85 85 100 110 140 280,800,false,tell,520,64,119,128
+knight.strike.se,,Casting Knight,strike,se,Foundry/knight/combat-se.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,119,128
+knight.strike.sw,,Casting Knight,strike,sw,Foundry/knight/combat-sw.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,119,128
+knight.hurt.se,,Casting Knight,hurt,se,Foundry/knight/combat-se.png,2,0,6,40 55 65 40 42 48,290,false,,,64,119,128
+knight.hurt.sw,,Casting Knight,hurt,sw,Foundry/knight/combat-sw.png,2,0,6,40 55 65 40 42 48,290,false,,,64,119,128
+knight.defeat.se,,Casting Knight,defeat,se,Foundry/knight/combat-se.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,119,128
+knight.defeat.sw,,Casting Knight,defeat,sw,Foundry/knight/combat-sw.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,119,128
+knight.stagger.se,,Casting Knight,stagger,se,Foundry/knight/combat-se.png,4,0,6,118 118 118 118 118 118,708,true,,,64,119,128
+knight.stagger.sw,,Casting Knight,stagger,sw,Foundry/knight/combat-sw.png,4,0,6,118 118 118 118 118 118,708,true,,,64,119,128
+foreman.idle.se,,Brass Foreman,idle,se,Foundry/foreman/combat-se.png,6,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+foreman.idle.sw,,Brass Foreman,idle,sw,Foundry/foreman/combat-sw.png,6,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+foreman.idle.s,,Brass Foreman,idle,s,Foundry/foreman/idle.png,0,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+foreman.idle.w,,Brass Foreman,idle,w,Foundry/foreman/idle.png,1,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+foreman.idle.nw,,Brass Foreman,idle,nw,Foundry/foreman/idle.png,2,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+foreman.idle.n,,Brass Foreman,idle,n,Foundry/foreman/idle.png,3,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+foreman.idle.ne,,Brass Foreman,idle,ne,Foundry/foreman/idle.png,4,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+foreman.idle.e,,Brass Foreman,idle,e,Foundry/foreman/idle.png,5,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+foreman.walk.se,,Brass Foreman,walk,se,Foundry/foreman/combat-se.png,5,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+foreman.walk.sw,,Brass Foreman,walk,sw,Foundry/foreman/combat-sw.png,5,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+foreman.walk.s,,Brass Foreman,walk,s,Foundry/foreman/walk.png,0,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+foreman.walk.w,,Brass Foreman,walk,w,Foundry/foreman/walk.png,1,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+foreman.walk.nw,,Brass Foreman,walk,nw,Foundry/foreman/walk.png,2,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+foreman.walk.n,,Brass Foreman,walk,n,Foundry/foreman/walk.png,3,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+foreman.walk.ne,,Brass Foreman,walk,ne,Foundry/foreman/walk.png,4,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+foreman.walk.e,,Brass Foreman,walk,e,Foundry/foreman/walk.png,5,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+foreman.windup.se,,Brass Foreman,windup,se,Foundry/foreman/combat-se.png,0,0,6,95 100 130 155 170 350,1000,false,tell,650,128,216,256
+foreman.windup.sw,,Brass Foreman,windup,sw,Foundry/foreman/combat-sw.png,0,0,6,95 100 130 155 170 350,1000,false,tell,650,128,216,256
+foreman.strike.se,,Brass Foreman,strike,se,Foundry/foreman/combat-se.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,128,216,256
+foreman.strike.sw,,Brass Foreman,strike,sw,Foundry/foreman/combat-sw.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,128,216,256
+foreman.hurt.se,,Brass Foreman,hurt,se,Foundry/foreman/combat-se.png,2,0,6,40 55 65 40 42 48,290,false,,,128,216,256
+foreman.hurt.sw,,Brass Foreman,hurt,sw,Foundry/foreman/combat-sw.png,2,0,6,40 55 65 40 42 48,290,false,,,128,216,256
+foreman.defeat.se,,Brass Foreman,defeat,se,Foundry/foreman/combat-se.png,3,0,6,70 85 110 115 105 220,705,false,down,485,128,216,256
+foreman.defeat.sw,,Brass Foreman,defeat,sw,Foundry/foreman/combat-sw.png,3,0,6,70 85 110 115 105 220,705,false,down,485,128,216,256
+foreman.stagger.se,,Brass Foreman,stagger,se,Foundry/foreman/combat-se.png,4,0,6,118 118 118 118 118 118,708,true,,,128,216,256
+foreman.stagger.sw,,Brass Foreman,stagger,sw,Foundry/foreman/combat-sw.png,4,0,6,118 118 118 118 118 118,708,true,,,128,216,256
+scribe.idle.se,,Scribe,idle,se,Archive/scribe/combat-se.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+scribe.idle.sw,,Scribe,idle,sw,Archive/scribe/combat-sw.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+scribe.idle.s,,Scribe,idle,s,Archive/scribe/idle.png,0,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+scribe.idle.w,,Scribe,idle,w,Archive/scribe/idle.png,1,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+scribe.idle.nw,,Scribe,idle,nw,Archive/scribe/idle.png,2,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+scribe.idle.n,,Scribe,idle,n,Archive/scribe/idle.png,3,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+scribe.idle.ne,,Scribe,idle,ne,Archive/scribe/idle.png,4,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+scribe.idle.e,,Scribe,idle,e,Archive/scribe/idle.png,5,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+scribe.walk.se,,Scribe,walk,se,Archive/scribe/combat-se.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+scribe.walk.sw,,Scribe,walk,sw,Archive/scribe/combat-sw.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+scribe.walk.s,,Scribe,walk,s,Archive/scribe/walk.png,0,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+scribe.walk.w,,Scribe,walk,w,Archive/scribe/walk.png,1,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+scribe.walk.nw,,Scribe,walk,nw,Archive/scribe/walk.png,2,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+scribe.walk.n,,Scribe,walk,n,Archive/scribe/walk.png,3,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+scribe.walk.ne,,Scribe,walk,ne,Archive/scribe/walk.png,4,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+scribe.walk.e,,Scribe,walk,e,Archive/scribe/walk.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+scribe.windup.se,,Scribe,windup,se,Archive/scribe/combat-se.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+scribe.windup.sw,,Scribe,windup,sw,Archive/scribe/combat-sw.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+scribe.strike.se,,Scribe,strike,se,Archive/scribe/combat-se.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+scribe.strike.sw,,Scribe,strike,sw,Archive/scribe/combat-sw.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+scribe.hurt.se,,Scribe,hurt,se,Archive/scribe/combat-se.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+scribe.hurt.sw,,Scribe,hurt,sw,Archive/scribe/combat-sw.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+scribe.defeat.se,,Scribe,defeat,se,Archive/scribe/combat-se.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+scribe.defeat.sw,,Scribe,defeat,sw,Archive/scribe/combat-sw.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+scribe.stagger.se,,Scribe,stagger,se,Archive/scribe/combat-se.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+scribe.stagger.sw,,Scribe,stagger,sw,Archive/scribe/combat-sw.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+clerk.idle.se,,Clerk,idle,se,Archive/clerk/combat-se.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+clerk.idle.sw,,Clerk,idle,sw,Archive/clerk/combat-sw.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+clerk.idle.s,,Clerk,idle,s,Archive/clerk/idle.png,0,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+clerk.idle.w,,Clerk,idle,w,Archive/clerk/idle.png,1,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+clerk.idle.nw,,Clerk,idle,nw,Archive/clerk/idle.png,2,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+clerk.idle.n,,Clerk,idle,n,Archive/clerk/idle.png,3,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+clerk.idle.ne,,Clerk,idle,ne,Archive/clerk/idle.png,4,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+clerk.idle.e,,Clerk,idle,e,Archive/clerk/idle.png,5,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+clerk.walk.se,,Clerk,walk,se,Archive/clerk/combat-se.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+clerk.walk.sw,,Clerk,walk,sw,Archive/clerk/combat-sw.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+clerk.walk.s,,Clerk,walk,s,Archive/clerk/walk.png,0,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+clerk.walk.w,,Clerk,walk,w,Archive/clerk/walk.png,1,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+clerk.walk.nw,,Clerk,walk,nw,Archive/clerk/walk.png,2,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+clerk.walk.n,,Clerk,walk,n,Archive/clerk/walk.png,3,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+clerk.walk.ne,,Clerk,walk,ne,Archive/clerk/walk.png,4,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+clerk.walk.e,,Clerk,walk,e,Archive/clerk/walk.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+clerk.windup.se,,Clerk,windup,se,Archive/clerk/combat-se.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+clerk.windup.sw,,Clerk,windup,sw,Archive/clerk/combat-sw.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+clerk.strike.se,,Clerk,strike,se,Archive/clerk/combat-se.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+clerk.strike.sw,,Clerk,strike,sw,Archive/clerk/combat-sw.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+clerk.hurt.se,,Clerk,hurt,se,Archive/clerk/combat-se.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+clerk.hurt.sw,,Clerk,hurt,sw,Archive/clerk/combat-sw.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+clerk.defeat.se,,Clerk,defeat,se,Archive/clerk/combat-se.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+clerk.defeat.sw,,Clerk,defeat,sw,Archive/clerk/combat-sw.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+clerk.stagger.se,,Clerk,stagger,se,Archive/clerk/combat-se.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+clerk.stagger.sw,,Clerk,stagger,sw,Archive/clerk/combat-sw.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+proofreader.idle.se,,Proofreader,idle,se,Archive/proofreader/combat-se.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+proofreader.idle.sw,,Proofreader,idle,sw,Archive/proofreader/combat-sw.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+proofreader.idle.s,,Proofreader,idle,s,Archive/proofreader/idle.png,0,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+proofreader.idle.w,,Proofreader,idle,w,Archive/proofreader/idle.png,1,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+proofreader.idle.nw,,Proofreader,idle,nw,Archive/proofreader/idle.png,2,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+proofreader.idle.n,,Proofreader,idle,n,Archive/proofreader/idle.png,3,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+proofreader.idle.ne,,Proofreader,idle,ne,Archive/proofreader/idle.png,4,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+proofreader.idle.e,,Proofreader,idle,e,Archive/proofreader/idle.png,5,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+proofreader.walk.se,,Proofreader,walk,se,Archive/proofreader/combat-se.png,5,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+proofreader.walk.sw,,Proofreader,walk,sw,Archive/proofreader/combat-sw.png,5,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+proofreader.walk.s,,Proofreader,walk,s,Archive/proofreader/walk.png,0,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+proofreader.walk.w,,Proofreader,walk,w,Archive/proofreader/walk.png,1,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+proofreader.walk.nw,,Proofreader,walk,nw,Archive/proofreader/walk.png,2,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+proofreader.walk.n,,Proofreader,walk,n,Archive/proofreader/walk.png,3,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+proofreader.walk.ne,,Proofreader,walk,ne,Archive/proofreader/walk.png,4,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+proofreader.walk.e,,Proofreader,walk,e,Archive/proofreader/walk.png,5,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+proofreader.windup.se,,Proofreader,windup,se,Archive/proofreader/combat-se.png,0,0,6,85 85 100 110 140 280,800,false,tell,520,64,119,128
+proofreader.windup.sw,,Proofreader,windup,sw,Archive/proofreader/combat-sw.png,0,0,6,85 85 100 110 140 280,800,false,tell,520,64,119,128
+proofreader.strike.se,,Proofreader,strike,se,Archive/proofreader/combat-se.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,119,128
+proofreader.strike.sw,,Proofreader,strike,sw,Archive/proofreader/combat-sw.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,119,128
+proofreader.hurt.se,,Proofreader,hurt,se,Archive/proofreader/combat-se.png,2,0,6,40 55 65 40 42 48,290,false,,,64,119,128
+proofreader.hurt.sw,,Proofreader,hurt,sw,Archive/proofreader/combat-sw.png,2,0,6,40 55 65 40 42 48,290,false,,,64,119,128
+proofreader.defeat.se,,Proofreader,defeat,se,Archive/proofreader/combat-se.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,119,128
+proofreader.defeat.sw,,Proofreader,defeat,sw,Archive/proofreader/combat-sw.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,119,128
+proofreader.stagger.se,,Proofreader,stagger,se,Archive/proofreader/combat-se.png,4,0,6,118 118 118 118 118 118,708,true,,,64,119,128
+proofreader.stagger.sw,,Proofreader,stagger,sw,Archive/proofreader/combat-sw.png,4,0,6,118 118 118 118 118 118,708,true,,,64,119,128
+index.idle.se,,The Index,idle,se,Archive/index/combat-se.png,6,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+index.idle.sw,,The Index,idle,sw,Archive/index/combat-sw.png,6,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+index.idle.s,,The Index,idle,s,Archive/index/idle.png,0,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+index.idle.w,,The Index,idle,w,Archive/index/idle.png,1,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+index.idle.nw,,The Index,idle,nw,Archive/index/idle.png,2,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+index.idle.n,,The Index,idle,n,Archive/index/idle.png,3,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+index.idle.ne,,The Index,idle,ne,Archive/index/idle.png,4,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+index.idle.e,,The Index,idle,e,Archive/index/idle.png,5,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+index.walk.se,,The Index,walk,se,Archive/index/combat-se.png,5,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+index.walk.sw,,The Index,walk,sw,Archive/index/combat-sw.png,5,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+index.walk.s,,The Index,walk,s,Archive/index/walk.png,0,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+index.walk.w,,The Index,walk,w,Archive/index/walk.png,1,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+index.walk.nw,,The Index,walk,nw,Archive/index/walk.png,2,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+index.walk.n,,The Index,walk,n,Archive/index/walk.png,3,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+index.walk.ne,,The Index,walk,ne,Archive/index/walk.png,4,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+index.walk.e,,The Index,walk,e,Archive/index/walk.png,5,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+index.windup.se,,The Index,windup,se,Archive/index/combat-se.png,0,0,6,95 100 130 155 170 350,1000,false,tell,650,128,216,256
+index.windup.sw,,The Index,windup,sw,Archive/index/combat-sw.png,0,0,6,95 100 130 155 170 350,1000,false,tell,650,128,216,256
+index.strike.se,,The Index,strike,se,Archive/index/combat-se.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,128,216,256
+index.strike.sw,,The Index,strike,sw,Archive/index/combat-sw.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,128,216,256
+index.hurt.se,,The Index,hurt,se,Archive/index/combat-se.png,2,0,6,40 55 65 40 42 48,290,false,,,128,216,256
+index.hurt.sw,,The Index,hurt,sw,Archive/index/combat-sw.png,2,0,6,40 55 65 40 42 48,290,false,,,128,216,256
+index.defeat.se,,The Index,defeat,se,Archive/index/combat-se.png,3,0,6,70 85 110 115 105 220,705,false,down,485,128,216,256
+index.defeat.sw,,The Index,defeat,sw,Archive/index/combat-sw.png,3,0,6,70 85 110 115 105 220,705,false,down,485,128,216,256
+index.stagger.se,,The Index,stagger,se,Archive/index/combat-se.png,4,0,6,118 118 118 118 118 118,708,true,,,128,216,256
+index.stagger.sw,,The Index,stagger,sw,Archive/index/combat-sw.png,4,0,6,118 118 118 118 118 118,708,true,,,128,216,256
+toller.idle.se,,Toller,idle,se,Tower/toller/combat-se.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+toller.idle.sw,,Toller,idle,sw,Tower/toller/combat-sw.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+toller.idle.s,,Toller,idle,s,Tower/toller/idle.png,0,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+toller.idle.w,,Toller,idle,w,Tower/toller/idle.png,1,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+toller.idle.nw,,Toller,idle,nw,Tower/toller/idle.png,2,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+toller.idle.n,,Toller,idle,n,Tower/toller/idle.png,3,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+toller.idle.ne,,Toller,idle,ne,Tower/toller/idle.png,4,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+toller.idle.e,,Toller,idle,e,Tower/toller/idle.png,5,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+toller.walk.se,,Toller,walk,se,Tower/toller/combat-se.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+toller.walk.sw,,Toller,walk,sw,Tower/toller/combat-sw.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+toller.walk.s,,Toller,walk,s,Tower/toller/walk.png,0,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+toller.walk.w,,Toller,walk,w,Tower/toller/walk.png,1,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+toller.walk.nw,,Toller,walk,nw,Tower/toller/walk.png,2,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+toller.walk.n,,Toller,walk,n,Tower/toller/walk.png,3,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+toller.walk.ne,,Toller,walk,ne,Tower/toller/walk.png,4,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+toller.walk.e,,Toller,walk,e,Tower/toller/walk.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+toller.windup.se,,Toller,windup,se,Tower/toller/combat-se.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+toller.windup.sw,,Toller,windup,sw,Tower/toller/combat-sw.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+toller.strike.se,,Toller,strike,se,Tower/toller/combat-se.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+toller.strike.sw,,Toller,strike,sw,Tower/toller/combat-sw.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+toller.hurt.se,,Toller,hurt,se,Tower/toller/combat-se.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+toller.hurt.sw,,Toller,hurt,sw,Tower/toller/combat-sw.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+toller.defeat.se,,Toller,defeat,se,Tower/toller/combat-se.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+toller.defeat.sw,,Toller,defeat,sw,Tower/toller/combat-sw.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+toller.stagger.se,,Toller,stagger,se,Tower/toller/combat-se.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+toller.stagger.sw,,Toller,stagger,sw,Tower/toller/combat-sw.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+roper.idle.se,,Roper,idle,se,Tower/roper/combat-se.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+roper.idle.sw,,Roper,idle,sw,Tower/roper/combat-sw.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+roper.idle.s,,Roper,idle,s,Tower/roper/idle.png,0,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+roper.idle.w,,Roper,idle,w,Tower/roper/idle.png,1,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+roper.idle.nw,,Roper,idle,nw,Tower/roper/idle.png,2,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+roper.idle.n,,Roper,idle,n,Tower/roper/idle.png,3,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+roper.idle.ne,,Roper,idle,ne,Tower/roper/idle.png,4,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+roper.idle.e,,Roper,idle,e,Tower/roper/idle.png,5,0,6,200 200 200 200 200 200,1200,true,,,64,108,128
+roper.walk.se,,Roper,walk,se,Tower/roper/combat-se.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+roper.walk.sw,,Roper,walk,sw,Tower/roper/combat-sw.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+roper.walk.s,,Roper,walk,s,Tower/roper/walk.png,0,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+roper.walk.w,,Roper,walk,w,Tower/roper/walk.png,1,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+roper.walk.nw,,Roper,walk,nw,Tower/roper/walk.png,2,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+roper.walk.n,,Roper,walk,n,Tower/roper/walk.png,3,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+roper.walk.ne,,Roper,walk,ne,Tower/roper/walk.png,4,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+roper.walk.e,,Roper,walk,e,Tower/roper/walk.png,5,0,6,108 108 108 108 108 108,648,true,,,64,108,128
+roper.windup.se,,Roper,windup,se,Tower/roper/combat-se.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+roper.windup.sw,,Roper,windup,sw,Tower/roper/combat-sw.png,0,0,6,60 75 85 95 115 270,700,false,tell,430,64,108,128
+roper.strike.se,,Roper,strike,se,Tower/roper/combat-se.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+roper.strike.sw,,Roper,strike,sw,Tower/roper/combat-sw.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,108,128
+roper.hurt.se,,Roper,hurt,se,Tower/roper/combat-se.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+roper.hurt.sw,,Roper,hurt,sw,Tower/roper/combat-sw.png,2,0,6,40 55 65 40 42 48,290,false,,,64,108,128
+roper.defeat.se,,Roper,defeat,se,Tower/roper/combat-se.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+roper.defeat.sw,,Roper,defeat,sw,Tower/roper/combat-sw.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,108,128
+roper.stagger.se,,Roper,stagger,se,Tower/roper/combat-se.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+roper.stagger.sw,,Roper,stagger,sw,Tower/roper/combat-sw.png,4,0,6,118 118 118 118 118 118,708,true,,,64,108,128
+sexton.idle.se,,Sexton,idle,se,Tower/sexton/combat-se.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+sexton.idle.sw,,Sexton,idle,sw,Tower/sexton/combat-sw.png,6,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+sexton.idle.s,,Sexton,idle,s,Tower/sexton/idle.png,0,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+sexton.idle.w,,Sexton,idle,w,Tower/sexton/idle.png,1,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+sexton.idle.nw,,Sexton,idle,nw,Tower/sexton/idle.png,2,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+sexton.idle.n,,Sexton,idle,n,Tower/sexton/idle.png,3,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+sexton.idle.ne,,Sexton,idle,ne,Tower/sexton/idle.png,4,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+sexton.idle.e,,Sexton,idle,e,Tower/sexton/idle.png,5,0,6,200 200 200 200 200 200,1200,true,,,64,119,128
+sexton.walk.se,,Sexton,walk,se,Tower/sexton/combat-se.png,5,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+sexton.walk.sw,,Sexton,walk,sw,Tower/sexton/combat-sw.png,5,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+sexton.walk.s,,Sexton,walk,s,Tower/sexton/walk.png,0,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+sexton.walk.w,,Sexton,walk,w,Tower/sexton/walk.png,1,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+sexton.walk.nw,,Sexton,walk,nw,Tower/sexton/walk.png,2,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+sexton.walk.n,,Sexton,walk,n,Tower/sexton/walk.png,3,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+sexton.walk.ne,,Sexton,walk,ne,Tower/sexton/walk.png,4,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+sexton.walk.e,,Sexton,walk,e,Tower/sexton/walk.png,5,0,6,108 108 108 108 108 108,648,true,,,64,119,128
+sexton.windup.se,,Sexton,windup,se,Tower/sexton/combat-se.png,0,0,6,85 85 100 110 140 280,800,false,tell,520,64,119,128
+sexton.windup.sw,,Sexton,windup,sw,Tower/sexton/combat-sw.png,0,0,6,85 85 100 110 140 280,800,false,tell,520,64,119,128
+sexton.strike.se,,Sexton,strike,se,Tower/sexton/combat-se.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,119,128
+sexton.strike.sw,,Sexton,strike,sw,Tower/sexton/combat-sw.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,64,119,128
+sexton.hurt.se,,Sexton,hurt,se,Tower/sexton/combat-se.png,2,0,6,40 55 65 40 42 48,290,false,,,64,119,128
+sexton.hurt.sw,,Sexton,hurt,sw,Tower/sexton/combat-sw.png,2,0,6,40 55 65 40 42 48,290,false,,,64,119,128
+sexton.defeat.se,,Sexton,defeat,se,Tower/sexton/combat-se.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,119,128
+sexton.defeat.sw,,Sexton,defeat,sw,Tower/sexton/combat-sw.png,3,0,6,70 85 110 115 105 220,705,false,down,485,64,119,128
+sexton.stagger.se,,Sexton,stagger,se,Tower/sexton/combat-se.png,4,0,6,118 118 118 118 118 118,708,true,,,64,119,128
+sexton.stagger.sw,,Sexton,stagger,sw,Tower/sexton/combat-sw.png,4,0,6,118 118 118 118 118 118,708,true,,,64,119,128
+toll.idle.se,,The Thirteenth Toll,idle,se,Tower/toll/combat-se.png,6,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+toll.idle.sw,,The Thirteenth Toll,idle,sw,Tower/toll/combat-sw.png,6,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+toll.idle.s,,The Thirteenth Toll,idle,s,Tower/toll/idle.png,0,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+toll.idle.w,,The Thirteenth Toll,idle,w,Tower/toll/idle.png,1,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+toll.idle.nw,,The Thirteenth Toll,idle,nw,Tower/toll/idle.png,2,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+toll.idle.n,,The Thirteenth Toll,idle,n,Tower/toll/idle.png,3,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+toll.idle.ne,,The Thirteenth Toll,idle,ne,Tower/toll/idle.png,4,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+toll.idle.e,,The Thirteenth Toll,idle,e,Tower/toll/idle.png,5,0,6,200 200 200 200 200 200,1200,true,,,128,216,256
+toll.walk.se,,The Thirteenth Toll,walk,se,Tower/toll/combat-se.png,5,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+toll.walk.sw,,The Thirteenth Toll,walk,sw,Tower/toll/combat-sw.png,5,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+toll.walk.s,,The Thirteenth Toll,walk,s,Tower/toll/walk.png,0,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+toll.walk.w,,The Thirteenth Toll,walk,w,Tower/toll/walk.png,1,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+toll.walk.nw,,The Thirteenth Toll,walk,nw,Tower/toll/walk.png,2,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+toll.walk.n,,The Thirteenth Toll,walk,n,Tower/toll/walk.png,3,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+toll.walk.ne,,The Thirteenth Toll,walk,ne,Tower/toll/walk.png,4,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+toll.walk.e,,The Thirteenth Toll,walk,e,Tower/toll/walk.png,5,0,6,142 142 142 142 142 142,852,true,,,128,216,256
+toll.windup.se,,The Thirteenth Toll,windup,se,Tower/toll/combat-se.png,0,0,6,95 100 130 155 170 350,1000,false,tell,650,128,216,256
+toll.windup.sw,,The Thirteenth Toll,windup,sw,Tower/toll/combat-sw.png,0,0,6,95 100 130 155 170 350,1000,false,tell,650,128,216,256
+toll.strike.se,,The Thirteenth Toll,strike,se,Tower/toll/combat-se.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,128,216,256
+toll.strike.sw,,The Thirteenth Toll,strike,sw,Tower/toll/combat-sw.png,1,0,6,50 60 65 80 110 150,515,false,contact,110,128,216,256
+toll.hurt.se,,The Thirteenth Toll,hurt,se,Tower/toll/combat-se.png,2,0,6,40 55 65 40 42 48,290,false,,,128,216,256
+toll.hurt.sw,,The Thirteenth Toll,hurt,sw,Tower/toll/combat-sw.png,2,0,6,40 55 65 40 42 48,290,false,,,128,216,256
+toll.defeat.se,,The Thirteenth Toll,defeat,se,Tower/toll/combat-se.png,3,0,6,70 85 110 115 105 220,705,false,down,485,128,216,256
+toll.defeat.sw,,The Thirteenth Toll,defeat,sw,Tower/toll/combat-sw.png,3,0,6,70 85 110 115 105 220,705,false,down,485,128,216,256
+toll.stagger.se,,The Thirteenth Toll,stagger,se,Tower/toll/combat-se.png,4,0,6,118 118 118 118 118 118,708,true,,,128,216,256
+toll.stagger.sw,,The Thirteenth Toll,stagger,sw,Tower/toll/combat-sw.png,4,0,6,118 118 118 118 118 118,708,true,,,128,216,256
+pip.idle.se,,Pip,idle,se,Companion/pip/se.png,0,0,6,170 160 180 220 140 155,1025,true,,,32,52,64
+pip.idle.sw,,Pip,idle,sw,Companion/pip/sw.png,0,0,6,170 160 180 220 140 155,1025,true,,,32,52,64
+pip.run.se,,Pip,run,se,Companion/pip/se.png,1,0,6,70 70 70 70 70 70,420,true,,,32,52,64
+pip.run.sw,,Pip,run,sw,Companion/pip/sw.png,1,0,6,70 70 70 70 70 70,420,true,,,32,52,64
+pip.bite.se,,Pip,bite,se,Companion/pip/se.png,2,0,6,50 75 65 65 75 100,430,false,contact,190,32,52,64
+pip.bite.sw,,Pip,bite,sw,Companion/pip/sw.png,2,0,6,50 75 65 65 75 100,430,false,contact,190,32,52,64
+pip.sleep.se,,Pip,sleep,se,Companion/pip/se.png,3,0,6,110 140 140 140 160 240,930,false,,,32,52,64
+pip.sleep.sw,,Pip,sleep,sw,Companion/pip/sw.png,3,0,6,110 140 140 140 160 240,930,false,,,32,52,64
