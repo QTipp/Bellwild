@@ -1,28 +1,31 @@
-// Progression, equipment, loot, shop and quest transactions. Pure functions over a Profile: no DOM, no clock.
+// Progression, tempering, keepsakes, finds and quest transactions. Pure functions over a Profile: no DOM, no clock.
 import T from '../data/tuning.json' with { type: 'json' };
 import H from '../data/heroes.json' with { type: 'json' };
 import IT from '../data/items.json' with { type: 'json' };
 import { Rng, hashStr } from '../core/util.ts';
-import { SLOTS, type HeroId, type HeroStats, type Item, type MemoryId, type Mod, type ModKind, type Profile, type Rank, type Slot, type StockItem } from './types.ts';
+import { TRACKS, type Find, type HeroId, type HeroStats, type MemoryId, type Profile, type Rank, type Track } from './types.ts';
 
 export const TUNING = T; export const HERO = H as unknown as Record<HeroId, HeroDef>; export const ITEMS = IT;
 export interface TalentDef { id: string; name: string; text: string }
 export interface SkillDef { name: string; icon: string; text: string; range?: number; half?: number; cooldown?: number; aim?: 'none' | 'dir' | 'point'; reach?: number; radius?: number }
 export interface HeroDef { name: string; trade: string; short: string; colour: string; line: string; about: string; job: string; basic: SkillDef; tech: SkillDef; fin: SkillDef; talents: TalentDef[][] }
-export const GRADES = IT.grades; export const VERSION = 1;
+export interface TrackDef { name: string; unit: string; steps: number[]; price: number; text: string }
+export interface KeepDef { name: string; text: string; hero?: HeroId }
+export interface FindDef { name: string; act: number; grade: number; text: string }
+export const TEMPER = IT.temper as Record<Track, TrackDef>, KEEPS = IT.keepsakes as Record<string, KeepDef>, FINDS = IT.finds as Record<string, FindDef>, GRADES = IT.grades, BAGS = IT.bags, WORN = IT.worn, STEPS = IT.crowns.length; export const VERSION = 2;
 export type Result<X = object> = ({ ok: true } & X) | { ok: false; why: string };
 const no = (why: string): { ok: false; why: string } => ({ ok: false, why });
 
 // ---------------------------------------------------------------- new game
 export function newProfile(hero: HeroId, slot = 0, seed = 1): Profile {
-  const p: Profile = { v: VERSION, slot, seq: 0, hero, level: 1, xp: 0, crowns: T.start.crowns, hp: T.growth.startHp, pack: [], loft: [], equip: {}, buyback: [], talents: [], stock: [], stockGen: 0, restockDue: true,
-    rng: { loot: (seed ^ 0x51ed) >>> 0, shop: (seed ^ 0xa11ce) >>> 0 }, uid: 1, dry: 0, quests: {}, flags: {}, memories: { breakfast: 'none', blueprint: 'none', testlog: 'none', seed: 'none' },
-    safeRoom: 'quay', room: 'quay', run: null, runs: 0, objective: '', deaths: 0, time: 0, endings: [], journal: [], kills: 0 };
-  p.equip.weapon = makeItem(p, 'weapon', T.start.weaponLevel, 0, [], 0); p.hp = stats(p).maxHp; return p;
+  const p: Profile = { v: VERSION, slot, seq: 0, hero, level: 1, xp: 0, crowns: T.start.crowns, hp: T.growth.startHp, temper: { strike: 0, guard: 0, heart: 0, stride: 0 }, brass: T.start.brass, bag: [], sack: 0, keeps: [], worn: [], talents: [],
+    rng: { loot: (seed ^ 0x51ed) >>> 0 }, uid: 1, dry: 0, quests: {}, flags: {}, memories: { breakfast: 'none', blueprint: 'none', testlog: 'none', seed: 'none' },
+    safeRoom: 'quay', room: 'quay', run: null, runs: 0, objective: '', deaths: 0, time: 0, endings: [], journal: [], kills: 0, met: {}, side: {}, pin: '' };
+  p.hp = stats(p).maxHp; return p;
 }
 
 // ---------------------------------------------------------------- levels
-export const xpToNext = (level: number) => T.growth.xpBase + T.growth.xpStep * (level - 1);
+export const xpToNext = (level: number) => T.growth.xp[Math.min(level, T.growth.xp.length) - 1];
 export const pointsEarned = (level: number) => T.growth.talentLevels.filter(l => level >= l).length;
 export const pointsFree = (p: Profile) => pointsEarned(p.level) - p.talents.length;
 /** Adds XP, carrying any excess. Returns the number of levels gained. Level 20 ends XP gain. */
@@ -33,78 +36,47 @@ export function addXp(p: Profile, xp: number): number {
 }
 
 // ---------------------------------------------------------------- stats
-const sum = (items: Item[], k: ModKind) => items.reduce((t, i) => t + i.mods.reduce((s, m) => s + (m.k === k ? m.v : 0), 0), 0);
-export const baseOf = (i: Item): { power: number; armour: number; hp: number } => ({ power: i.slot === 'weapon' ? 8 + 2 * i.level : 0, armour: i.slot === 'coat' ? 2 + 2 * i.level : i.slot === 'boots' || i.slot === 'gloves' ? 1 + i.level : 0, hp: i.slot === 'charm' ? 4 * i.level : 0 });
-export function stats(p: Profile, swap?: Item): HeroStats {
-  const eq: Partial<Record<Slot, Item>> = { ...p.equip }; if (swap) eq[swap.slot] = swap; const all = SLOTS.map(s => eq[s]).filter(Boolean) as Item[];
-  const power = all.reduce((t, i) => t + baseOf(i).power, 0) + sum(all, 'power');
-  return { hero: p.hero, level: p.level, power, mult: 1 + T.growth.powerPerLevel * (p.level - 1), maxHp: T.growth.startHp + T.growth.hpPerLevel * (p.level - 1) + all.reduce((t, i) => t + baseOf(i).hp, 0) + sum(all, 'hp'),
-    armour: all.reduce((t, i) => t + baseOf(i).armour, 0) + sum(all, 'armour'), speed: sum(all, 'speed'), talents: new Set(p.talents), relics: new Set(all.map(i => i.relic).filter(Boolean) as string[]),
+export const worthOf = (t: Track, step: number) => TEMPER[t].steps[Math.min(STEPS, step)];
+export function stats(p: Profile, more?: Track): HeroStats {
+  const at = (t: Track) => worthOf(t, p.temper[t] + (t === more ? 1 : 0)); return { hero: p.hero, level: p.level, power: at('strike'), mult: 1 + T.growth.powerPerLevel * (p.level - 1), maxHp: T.growth.startHp + T.growth.hpPerLevel * (p.level - 1) + at('heart'), armour: at('guard') + T.start.armour[p.hero], speed: at('stride'), talents: new Set(p.talents), worn: new Set(p.worn),
     memory: (Object.entries(p.memories).find(([, s]) => s === 'active')?.[0] as MemoryId) ?? null, loaf: p.memories.breakfast === 'returned' };
 }
 
-// ---------------------------------------------------------------- items
-const MODS: ModKind[] = ['power', 'hp', 'armour', 'speed'];
-export function itemName(p: { hero: HeroId }, slot: Slot, level: number, relicName?: string, hero: HeroId = p.hero) {
-  if (relicName) return relicName; const n = Math.max(0, Math.min(9, Math.floor((level - 1) / 2) + (level >= 3 ? 1 : 0) + (level === 2 ? 1 : 0)));
-  if (slot === 'weapon') { const w = IT.weapons[hero]; return `${w.first[n]} ${w.noun}`; } return IT.wearables[slot][n];
+// ---------------------------------------------------------------- tempering
+/** How far into the story she is: the further she has been, the hotter Oren's fire burns. */
+export const actOf = (p: Profile) => 1 + (p.quests.orens_map === 'done' ? 1 : 0) + (p.quests.foundry === 'done' ? 1 : 0) + (p.quests.register === 'done' ? 1 : 0);
+export const capOf = (p: Profile) => IT.caps[Math.min(4, actOf(p)) - 1];
+/** What the next step of something costs. */
+export const temperCost = (t: Track, step: number) => ({ crowns: Math.round(IT.crowns[step] * TEMPER[t].price / 5) * 5, brass: IT.brass[step] });
+export function temperCheck(p: Profile, t: Track): { ok: boolean; why: string; crowns: number; brass: number; done?: boolean; cold?: boolean } {
+  const n = p.temper[t]; if (n >= STEPS) return { ok: false, why: 'It won’t take any more', crowns: 0, brass: 0, done: true }; const c = temperCost(t, n); if (n >= capOf(p)) return { ok: false, why: 'Oren’s fire isn’t hot enough yet', ...c, cold: true };
+  if (p.crowns < c.crowns) return { ok: false, why: `${c.crowns - p.crowns} crowns short`, ...c }; if (p.brass < c.brass) return { ok: false, why: `${c.brass - p.brass} bell brass short`, ...c }; return { ok: true, why: '', ...c };
 }
-export function makeItem(p: Profile, slot: Slot, level: number, grade: 0 | 1 | 2 | 3, mods: Mod[], relicRoll = 0, name?: string): Item {
-  let relic: { id: string; name: string } | undefined; if (grade === 3) { const pool = IT.relics[slot === 'weapon' ? p.hero : slot] as { id: string; name: string }[]; relic = pool[Math.min(pool.length - 1, Math.floor(relicRoll * pool.length))]; }
-  const it: Item = { uid: `i${p.uid++}`, slot, level, grade, mods, name: name ?? itemName(p, slot, level, relic?.name) }; if (slot === 'weapon') it.hero = p.hero; if (relic) it.relic = relic.id; return it;
-}
-export const relicText = (id?: string) => { for (const l of Object.values(IT.relics)) for (const r of l as { id: string; text: string }[]) if (r.id === id) return r.text; return ''; };
-function rollMods(r: Rng, n: number): Mod[] { const pool = MODS.slice(), out: Mod[] = []; for (let i = 0; i < n; i++) { const k = pool.splice(r.int(pool.length), 1)[0]; out.push({ k, v: T.mods[k] }); } return out; }
-export const modsFor = (grade: number) => (grade === 0 ? 0 : grade === 1 ? 1 : 2);
-export function pickGrade(x: number, table: number[]): 0 | 1 | 2 | 3 { let t = 0; for (let i = 0; i < 4; i++) { t += table[i]; if (x < t) return i as 0; } return (table[3] > 0 ? 3 : 2) as 3; }
-export function pickSlot(x: number): Slot { if (x < T.loot.weaponChance) return 'weapon'; const w: Slot[] = ['coat', 'boots', 'gloves', 'charm']; return w[Math.min(3, Math.floor((x - T.loot.weaponChance) / (1 - T.loot.weaponChance) * 4))]; }
-export const dropLevel = (p: Profile, act: number) => Math.max(1, Math.min(p.level, T.actCap[Math.min(4, Math.max(1, act)) - 1]));
-/** One roll of the drop table. Order of draws is fixed so tests can script it: slot, grade, relic, mods. */
-export function rollItem(p: Profile, act: number, table = T.loot.grades, r = new Rng(p.rng.loot)): Item { const slot = pickSlot(r.next()), grade = pickGrade(r.next(), table), rel = r.next(), it = makeItem(p, slot, dropLevel(p, act), grade, rollMods(r, modsFor(grade)), rel); it.fresh = true; p.rng.loot = r.s; return it; }
-/** Rolls loot for one kill. Nine dry kills force gear on the tenth. */
-export function rollKill(p: Profile, rank: Rank, act: number, hard = false): Item[] {
-  if (rank === 'object') return [];
-  if (rank === 'boss') { p.dry = 0; const out = [rollItem(p, act, T.loot.bossGrades), rollItem(p, act)]; if (hard) out.push(rollItem(p, act, [0, 0, 1, 0])); return out; }
-  const r = new Rng(p.rng.loot), x = r.next(); p.rng.loot = r.s; const hit = x < T.rewards[rank].drop || p.dry >= T.loot.dryLimit; if (!hit) { p.dry++; return []; } p.dry = 0; return [rollItem(p, act)];
-}
-export const packFull = (p: Profile) => p.pack.length >= T.pack;
-/** Puts an item in the pack, or the loft chest when all 24 slots are full. */
-export function stow(p: Profile, it: Item): 'pack' | 'loft' { if (packFull(p)) { p.loft.push(it); return 'loft'; } p.pack.push(it); return 'pack'; }
+export function temper(p: Profile, t: Track, free = false): Result<{ step: number }> { const c = temperCheck(p, t); if (!c.ok && !(free && !c.done)) return no(c.why); if (!free) { p.crowns -= c.crowns; p.brass -= c.brass; } const b = stats(p).maxHp; p.temper[t]++; p.hp += stats(p).maxHp - b; return { ok: true, step: p.temper[t] }; }
 
-// ---------------------------------------------------------------- equip
-export function equip(p: Profile, uid: string): Result<{ old?: Item }> {
-  const i = p.pack.findIndex(x => x.uid === uid); if (i < 0) return no('That item is no longer in your pack.'); const it = p.pack[i]; if (it.slot === 'weapon' && it.hero && it.hero !== p.hero) return no('Another trade’s weapon.');
-  const old = p.equip[it.slot]; p.pack.splice(i, 1); if (old) p.pack.splice(i, 0, old); p.equip[it.slot] = it; it.fresh = false; p.hp = Math.min(p.hp, stats(p).maxHp); return { ok: true, old };
-}
-export const compare = (p: Profile, it: Item) => { const a = stats(p), b = stats(p, it); return { before: a, after: b, d: { power: b.power - a.power, maxHp: b.maxHp - a.maxHp, armour: b.armour - a.armour, speed: b.speed - a.speed } }; };
+// ---------------------------------------------------------------- keepsakes
+/** Everything this hero could find. */
+export const keepsFor = (hero: HeroId) => Object.keys(KEEPS).filter(k => !KEEPS[k].hero || KEEPS[k].hero === hero);
+/** Gives her one she hasn't got, and puts it in an empty pocket. Nothing when she has them all. */
+export function gainKeep(p: Profile, id?: string): string | null { const left = keepsFor(p.hero).filter(k => !p.keeps.includes(k)); if (!left.length) return null; const r = new Rng(p.rng.loot), k = id && left.includes(id) ? id : left[r.int(left.length)]; p.rng.loot = r.s; p.keeps.push(k); if (p.worn.length < WORN) p.worn.push(k); return k; }
+export function wear(p: Profile, id: string): Result { if (!p.keeps.includes(id)) return no('You haven’t found that one.'); if (p.worn.includes(id)) return no('You’re carrying it.'); if (p.worn.length >= WORN) return no(`You can carry ${WORN}. Put one back first.`); p.worn.push(id); return { ok: true }; }
+export function putBack(p: Profile, id: string): Result { const i = p.worn.indexOf(id); if (i < 0) return no('It’s already on the shelf.'); p.worn.splice(i, 1); return { ok: true }; }
 
-// ---------------------------------------------------------------- shop
-export const listPrice = (i: Item) => Math.max(1, Math.round((T.prices[i.slot] as number) * (i.level / T.prices.atLevel) * T.prices.grade[i.grade]));
-export const sellPrice = (i: Item) => Math.floor(listPrice(i) * T.sellRate);
-/** Oren restocks after a boss: a weapon and coat at Fine or Rare, and Plain boots. */
-export function restock(p: Profile, act: number) {
-  const r = new Rng(p.rng.shop), L = dropLevel(p, act), out: StockItem[] = [], add = (it: Item) => out.push({ item: it, price: listPrice(it) }); const mk = (s: Slot, g: 0 | 1 | 2, m: Mod[]) => makeItem(p, s, L, g, m);
-  if (p.stockGen <= 1) { add(mk('weapon', 1, [{ k: 'power', v: 2 }])); add(mk('coat', 1, [{ k: 'hp', v: 12 }])); add(mk('boots', 0, [])); }
-  else { const g1 = r.next() < 0.3 ? 2 : 1, g2 = r.next() < 0.3 ? 2 : 1; add(mk('weapon', g1, rollMods(r, g1))); add(mk('coat', g2, rollMods(r, g2))); const g3 = r.next() < 0.4 ? 1 : 0; add(mk('boots', g3, rollMods(r, g3))); }
-  p.rng.shop = r.s; p.stock = out; p.stockGen++; p.restockDue = false;
-}
-export function buy(p: Profile, uid: string, wear = false): Result<{ item: Item; old?: Item }> {
-  const i = p.stock.findIndex(s => s.item.uid === uid); if (i < 0) return no('Already sold.'); const s = p.stock[i]; if (p.crowns < s.price) return no(`You need ${s.price - p.crowns} more crowns.`);
-  const frees = wear && !p.equip[s.item.slot]; if (packFull(p) && !frees) return no('Your pack is full.');
-  p.stock.splice(i, 1); p.crowns -= s.price; p.pack.push(s.item); s.item.fresh = !wear; let old: Item | undefined; if (wear) { const e = equip(p, s.item.uid); if (e.ok) old = e.old; } return { ok: true, item: s.item, old };
-}
-export const protectedWhy = (p: Profile, it: Item) => (SLOTS.some(s => p.equip[s]?.uid === it.uid) ? 'Equipped' : it.quest ? 'Quest item' : it.locked ? 'Locked' : '');
-export function sell(p: Profile, uid: string): Result<{ paid: number }> {
-  if (SLOTS.some(s => p.equip[s]?.uid === uid)) return no('You’re wearing that.'); const i = p.pack.findIndex(x => x.uid === uid); if (i < 0) return no('Already sold.'); const it = p.pack[i]; if (it.quest) return no('Quest items can’t be sold.'); if (it.locked) return no('Unlock it first.');
-  const paid = sellPrice(it); p.pack.splice(i, 1); p.crowns += paid; p.buyback.unshift({ item: it, paid }); p.buyback.length = Math.min(p.buyback.length, T.buyback); return { ok: true, paid };
-}
-export function buyBack(p: Profile, uid: string): Result<{ item: Item }> {
-  const i = p.buyback.findIndex(b => b.item.uid === uid); if (i < 0) return no('Oren has already melted that down.'); const b = p.buyback[i]; if (p.crowns < b.paid) return no(`You need ${b.paid - p.crowns} more crowns.`); if (packFull(p)) return no('Your pack is full.');
-  p.buyback.splice(i, 1); p.crowns -= b.paid; p.pack.push(b.item); return { ok: true, item: b.item };
-}
-export function toLoft(p: Profile, uid: string): Result { const i = p.pack.findIndex(x => x.uid === uid); if (i < 0) return no('Not in your pack.'); p.loft.push(p.pack.splice(i, 1)[0]); return { ok: true }; }
-export function fromLoft(p: Profile, uid: string): Result { if (packFull(p)) return no('Your pack is full.'); const i = p.loft.findIndex(x => x.uid === uid); if (i < 0) return no('Not in the loft.'); p.pack.push(p.loft.splice(i, 1)[0]); return { ok: true }; }
-export function toggleLock(p: Profile, uid: string): Result<{ locked: boolean }> { const it = p.pack.find(x => x.uid === uid) ?? SLOTS.map(s => p.equip[s]).find(x => x?.uid === uid); if (!it) return no('Not found.'); it.locked = !it.locked; return { ok: true, locked: !!it.locked }; }
+// ---------------------------------------------------------------- finds and the bag
+export const slotsOf = (p: Profile) => BAGS[p.sack].slots; export const bagFull = (p: Profile) => p.bag.length >= slotsOf(p); export const nextBag = (p: Profile) => BAGS[p.sack + 1] as (typeof BAGS)[number] | undefined;
+export const priceOf = (k: string) => Math.round(IT.worth.base[FINDS[k].act - 1] * IT.worth.grade[FINDS[k].grade]);
+/** Something from this part of the city. `good` is the chance of each grade. */
+export function rollFind(p: Profile, act: number, good = T.finds.grades): string { const r = new Rng(p.rng.loot), x = r.next(), grade = x < good[0] ? 0 : x < good[0] + good[1] ? 1 : 2, pool = Object.keys(FINDS).filter(k => FINDS[k].act === act && FINDS[k].grade === grade), k = pool[r.int(pool.length)]; p.rng.loot = r.s; return k; }
+export function stow(p: Profile, k: string): Find | null { if (bagFull(p)) return null; const f: Find = { uid: `f${p.uid++}`, k, fresh: true }; p.bag.push(f); return f; }
+export function sell(p: Profile, uid: string): Result<{ paid: number }> { const i = p.bag.findIndex(f => f.uid === uid); if (i < 0) return no('Already sold.'); if (p.bag[i].keep) return no('You put that one by.'); const paid = priceOf(p.bag[i].k); p.bag.splice(i, 1); p.crowns += paid; return { ok: true, paid }; }
+export const sellable = (p: Profile) => p.bag.filter(f => !f.keep); export const takings = (p: Profile) => sellable(p).reduce((n, f) => n + priceOf(f.k), 0);
+export function sellAll(p: Profile): Result<{ paid: number; n: number }> { const l = sellable(p), paid = takings(p); if (!l.length) return no('Nothing to sell.'); p.bag = p.bag.filter(f => f.keep); p.crowns += paid; return { ok: true, paid, n: l.length }; }
+export function leaveBehind(p: Profile, uid: string): Result<{ k: string }> { const i = p.bag.findIndex(f => f.uid === uid); if (i < 0) return no('It isn’t in your bag.'); return { ok: true, k: p.bag.splice(i, 1)[0].k }; }
+export function putBy(p: Profile, uid: string): Result<{ keep: boolean }> { const f = p.bag.find(f => f.uid === uid); if (!f) return no('It isn’t in your bag.'); f.keep = !f.keep; return { ok: true, keep: f.keep }; }
+export function buyBag(p: Profile): Result<{ slots: number }> { const b = nextBag(p); if (!b) return no('There isn’t a bigger one.'); if (p.crowns < b.price) return no(`${b.price - p.crowns} crowns short`); p.crowns -= b.price; p.sack++; return { ok: true, slots: b.slots }; }
+
+/** Whether a visit to Oren would do her some good: a step she could pay for once her finds are sold, or a bag with no room left. */
+export const worthAVisit = (p: Profile) => bagFull(p) || TRACKS.some(t => temperCheck({ ...p, crowns: p.crowns + takings(p) }, t).ok);
 
 // ---------------------------------------------------------------- talents
 export type NodeState = 'learnt' | 'available' | 'locked';
@@ -126,14 +98,29 @@ export function respec(p: Profile): Result<{ refunded: number }> { const n = p.t
 export function gainMemory(p: Profile, m: MemoryId): boolean { if (p.memories[m] !== 'none') return false; p.memories[m] = Object.values(p.memories).includes('active') ? 'held' : 'active'; return true; }
 export function setMemory(p: Profile, m: MemoryId, to: 'active' | 'held' | 'loft'): Result { const s = p.memories[m]; if (s === 'none' || s === 'returned') return no('You don’t have that memory.'); if (to === 'active') for (const k of Object.keys(p.memories) as MemoryId[]) if (p.memories[k] === 'active') p.memories[k] = 'held'; p.memories[m] = to; return { ok: true }; }
 export function returnMemory(p: Profile, m: MemoryId): Result { const s = p.memories[m]; if (s === 'none') return no('You don’t have that memory.'); if (s === 'returned') return no('Already returned.'); p.memories[m] = 'returned'; return { ok: true }; }
-export const canOpenGates = (p: Profile) => p.memories.breakfast === 'returned' && p.memories.blueprint === 'returned' && p.memories.testlog === 'returned';
+/** The three who have to have their memories back before the gates can be opened. */
+export const WITNESSES: MemoryId[] = ['breakfast', 'blueprint', 'testlog'], canOpenGates = (p: Profile) => WITNESSES.every(m => p.memories[m] === 'returned');
 
 // ---------------------------------------------------------------- quests and rewards
-export interface Reward { xp?: number; crowns?: number }
+export interface Reward { xp?: number; crowns?: number; brass?: number }
 /** Pays a quest once. A second call for the same quest does nothing. */
-export function payQuest(p: Profile, q: string, r: Reward): { paid: boolean; levels: number } { if (p.quests[q] === 'done') return { paid: false, levels: 0 }; p.quests[q] = 'done'; p.crowns += r.crowns ?? 0; return { paid: true, levels: r.xp ? addXp(p, r.xp) : 0 }; }
-export function claimKill(p: Profile, uid: string, rank: Rank, act: number): { paid: boolean; xp: number; crowns: number; levels: number; items: Item[] } {
-  const none = { paid: false, xp: 0, crowns: 0, levels: 0, items: [] }; if (rank === 'object' || !p.run) return none; if (p.run.claimed.includes(uid)) return none; p.run.claimed.push(uid); p.kills++;
-  const rw = T.rewards[rank], xp = rw.xp * act, items = rollKill(p, rank, act, p.run.hard); p.crowns += rw.crowns; const levels = addXp(p, xp); if (rank === 'boss') p.restockDue = true; return { paid: true, xp, crowns: rw.crowns, levels, items };
+export function payQuest(p: Profile, q: string, r: Reward): { paid: boolean; levels: number } { if (p.quests[q] === 'done') return { paid: false, levels: 0 }; p.quests[q] = 'done'; p.crowns += r.crowns ?? 0; p.brass += r.brass ?? 0; return { paid: true, levels: r.xp ? addXp(p, r.xp) : 0 }; }
+export interface Spoils { paid: boolean; xp: number; crowns: number; brass: number; hearts: number; levels: number; finds: string[]; keep: string | null }
+const nothing = (): Spoils => ({ paid: false, xp: 0, crowns: 0, brass: 0, hearts: 0, levels: 0, finds: [], keep: null }), once = (p: Profile, uid: string) => { if (!p.run || p.run.claimed.includes(uid)) return false; p.run.claimed.push(uid); return true; };
+/** Crowns, brass, finds and keepsakes for a kill, once a run. Small things that come in heaps pay less each, and whoever led a pack pays more. */
+export function claimKill(p: Profile, uid: string, rank: Rank, act: number, o: { xp?: number; crowns?: number; lead?: boolean; /** a chief: the one that leads a neighbourhood has a keepsake, the others something from the better end of the pile */ role?: string } = {}): Spoils {
+  const out = nothing(); if (rank === 'object' || !once(p, uid)) return out; p.kills++; out.paid = true; const w = T.rewards[rank], small = o.xp !== undefined && rank === 'regular', hard = p.run!.hard ? 1.5 : 1, r = new Rng(p.rng.loot), x = [r.next(), r.next(), r.next(), r.next()]; p.rng.loot = r.s;
+  /* there are fewer of them early on, and each is worth more */ const pay = rank === 'regular' || rank === 'elite' ? T.pay[act - 1] : 1; out.xp = Math.round((o.xp ?? w.xp) * act * pay * (o.lead ? 3 : 1) * hard); out.crowns = Math.max(1, Math.round((o.crowns ?? w.crowns) * T.finds.act[act - 1] * pay * (o.lead ? 4 : 1) * hard * (p.worn.includes('magpie') ? 1.25 : 1) * (0.85 + x[0] * 0.3)));
+  if (rank === 'boss') { out.brass = w.brass; out.finds = [rollFind(p, act, T.finds.boss), rollFind(p, act, T.finds.chest)]; out.keep = gainKeep(p); p.dry = 0; }
+  else if (rank === 'chief') { const main = o.role === 'main'; out.brass = main ? 2 : 1; out.finds = [rollFind(p, act, T.finds.chest), ...(o.role === 'secret' ? [rollFind(p, act, T.finds.boss)] : [])]; if (main) out.keep = gainKeep(p); p.dry = 0; }
+  else { const k = (small ? 0.3 : 1) * pay; if (o.lead || x[1] < w.brass * k) out.brass = o.lead ? 2 : 1; if (o.lead || x[2] < w.find * k || p.dry >= T.finds.dry / pay) { out.finds = [rollFind(p, act, o.lead ? T.finds.chest : T.finds.grades)]; p.dry = 0; } else p.dry++; if (x[3] < (o.lead ? T.finds.keepLead : rank === 'elite' ? T.finds.keepElite : 0) * pay) out.keep = gainKeep(p); }
+  p.crowns += out.crowns; p.brass += out.brass; out.levels = addXp(p, out.xp); return out;
+}
+/** What falls out of something broken: usually nothing, sometimes a coin or two or a little health, now and then a find, and plenty from a chest. Once a run, like a kill. */
+export function claimBreak(p: Profile, uid: string, kind: string, act: number): Spoils {
+  const out = nothing(); if (!once(p, uid)) return out; out.paid = true; const B = T.breaks, r = new Rng(p.rng.loot), x = r.next(), y = r.next(), z = r.next(), k = p.worn.includes('loosethread') ? 2 : 1, f = T.finds.act[act - 1]; p.rng.loot = r.s;
+  if (kind === 'chest') { out.crowns = Math.round(B.chest * f * (0.8 + y * 0.4)); out.hearts = 1; out.brass = 1 + Math.floor(z * 2); out.finds = [rollFind(p, act, T.finds.chest)]; if (x < T.finds.keepChest) out.keep = gainKeep(p); }
+  else if (x < B.coin * k) out.crowns = 1 + Math.floor(y * 2 * f); else if (x < (B.coin + B.heart) * k) out.hearts = 1; else if (x < (B.coin + B.heart) * k + B.find) out.finds = [rollFind(p, act)];
+  p.crowns += out.crowns; p.brass += out.brass; return out;
 }
 export const runSeed = (p: Profile, room: string) => (hashStr(room, (p.run?.seed ?? 7) >>> 0) >>> 0);

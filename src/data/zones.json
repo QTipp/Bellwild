@@ -1,0 +1,66 @@
+[
+  { "id": "orchard", "name": "Orchard Causeway", "act": 1, "k": 1.6,
+    "areas": [
+      {"id": "orchard1"},
+      {"id": "orchard2", "after": "orchard1", "by": [0, -42]},
+      {"id": "wayside", "after": "orchard2", "by": [6, -26]},
+      {"id": "court", "after": "wayside", "by": [25, -13], "ring": [1.6, 22.0, 7.0, 27.4], "move": {"boat_z": [2.9, 19.4]}, "pin": [3.7, 25.2]},
+      {"id": "sidepath", "after": "wayside", "by": [-14.5, -30]}
+    ],
+    "ways": [
+      {"from": "orchard1", "to": "orchard2", "floor": [{"r": [11, -3, 15, 2], "t": "planks"}], "gate": [11, 1.3, 15, 1.3]},
+      {"from": "orchard2", "to": "wayside", "floor": [{"r": [16.5, -2, 20, 3], "t": "planks"}], "gate": [16.5, 2.2, 20, 2.2]},
+      {"from": "wayside", "to": "court", "floor": [{"r": [24, 10.5, 29.5, 14], "t": "cobble"}]},
+      {"from": "wayside", "to": "sidepath", "floor": [{"r": [5, -2.5, 8, 3], "t": "cobblemoss"}]}
+    ] },
+  { "id": "foundry", "name": "The Foundry", "act": 2, "k": 1.6,
+    "areas": [
+      {"id": "sluice1"},
+      {"id": "sluice2", "after": "sluice1", "by": [30, -10]},
+      {"id": "casting1", "after": "sluice2", "by": [25, -26], "move": {"quay/gondola": [5.4, 33.6]}, "exit": [6.6, 30]},
+      {"id": "casting2", "after": "casting1", "by": [31, -18]},
+      {"id": "mould1", "after": "casting2", "by": [24, -25], "move": {"quay/gondola": [7.2, 31]}, "exit": [8.2, 26.9]},
+      {"id": "foreman", "after": "mould1", "by": [32, -12], "ring": [2.0, 21.4, 7.8, 27.2], "pin": [4.2, 24.5]}
+    ],
+    "ways": [
+      {"from": "sluice1", "to": "sluice2", "floor": [{"r": [29, 8, 34, 12], "t": "planks"}], "gate": [29.6, 8, 29.6, 12]},
+      {"from": "sluice2", "to": "casting1", "floor": [{"r": [28, 11, 33, 14.5], "t": "planks"}, {"r": [33, 9, 39, 15], "t": "foundry"}, {"r": [33.9, 5, 36.8, 9], "t": "planks"}], "gate": [28.6, 11, 28.6, 14.5], "rest": [37.7, 11.2], "props": [["lantern_iron", 33.7, 14.3], ["lantern_iron", 38.3, 14.3]]},
+      {"from": "casting1", "to": "casting2", "floor": [{"r": [33, 7, 41, 10.3], "t": "planks"}, {"r": [37.5, 5, 41, 7], "t": "planks"}], "gate": [33.6, 7, 33.6, 10.3], "props": [["bollard", 40.5, 9.8]]},
+      {"from": "casting2", "to": "mould1", "floor": [{"r": [29, 8.6, 34, 12], "t": "planks"}, {"r": [34, 7, 40, 13], "t": "foundry"}, {"r": [35.2, 3, 38.2, 7], "t": "planks"}], "gate": [29.6, 8.6, 29.6, 12], "rest": [38.9, 9], "props": [["lantern_iron", 34.7, 12.3], ["lantern_iron", 39.3, 12.3]]},
+      {"from": "mould1", "to": "foreman", "floor": [{"r": [31, 10.75, 36.5, 14.25], "t": "foundry"}], "gate": [31.6, 10.75, 31.6, 14.25]}
+    ] },
+  { "id": "archive", "name": "The Flooded Archive", "act": 3, "k": 1.6,
+    "areas": [
+      {"id": "stacks1"},
+      {"id": "stacks2", "after": "stacks1", "by": [27, -21], "move": {"divingbell": [31.5, 14.5]}},
+      {"id": "script1", "after": "stacks2", "by": [25, -24], "move": {"divingbell": [6.4, 29.4]}, "exit": [7.6, 26.3]},
+      {"id": "script2", "after": "script1", "by": [28, -22], "move": {"divingbell": [32.3, 14.7]}},
+      {"id": "index1", "after": "script2", "by": [28, -20], "move": {"divingbell": [4.8, 24.4]}, "exit": [6.8, 20.9]},
+      {"id": "index", "after": "index1", "by": [38, -12], "ring": [2.0, 21.4, 7.8, 27.2], "pin": [4.2, 24.5]}
+    ],
+    "ways": [
+      {"from": "stacks1", "to": "stacks2", "floor": [{"r": [31, 7.4, 38.5, 10.6], "t": "archive"}, {"r": [35, 4, 38.5, 7.4], "t": "archive"}], "gate": [31.6, 7.4, 31.6, 10.6], "props": [["candles_tall", 38, 10.1]]},
+      {"from": "stacks2", "to": "script1", "floor": [{"r": [29.5, 8.9, 33.5, 11.9], "t": "archive"}, {"r": [33.5, 7.5, 39.5, 13.5], "t": "archive"}, {"r": [33.9, 3, 36.6, 7.5], "t": "archive"}], "gate": [30.1, 8.9, 30.1, 11.9], "rest": [38.3, 9.6], "props": [["lamp_brass", 34.2, 12.8], ["lamp_brass", 38.8, 12.8]]},
+      {"from": "script1", "to": "script2", "floor": [{"r": [31.5, 9.3, 39.5, 12.5], "t": "archive"}, {"r": [36, 4, 39.5, 9.3], "t": "archive"}], "gate": [32.1, 9.3, 32.1, 12.5], "props": [["candles_tall", 39, 12]]},
+      {"from": "script2", "to": "index1", "floor": [{"r": [30.5, 8.6, 35, 11.8], "t": "archive"}, {"r": [35, 6.5, 41, 12.5], "t": "archive"}, {"r": [35.9, 2, 38.6, 6.5], "t": "archive"}], "gate": [31.1, 8.6, 31.1, 11.8], "rest": [39.8, 8.6], "props": [["lamp_brass", 35.7, 11.8], ["lamp_brass", 40.3, 11.8]]},
+      {"from": "index1", "to": "index", "floor": [{"r": [37, 10.6, 42.5, 14.1], "t": "archive"}], "gate": [37.6, 10.6, 37.6, 14.1]}
+    ] },
+  { "id": "tower", "name": "The Bell Tower", "act": 4, "k": 1.6,
+    "areas": [
+      {"id": "dawn3a"},
+      {"id": "dawn3b", "after": "dawn3a", "by": [27, -21]},
+      {"id": "dawn2a", "after": "dawn3b", "by": [25, -28]},
+      {"id": "dawn2b", "after": "dawn2a", "by": [27, -21]},
+      {"id": "dawn1a", "after": "dawn2b", "by": [25, -24]},
+      {"id": "belfry", "after": "dawn1a", "by": [34, -12], "ring": [2.0, 21.4, 7.8, 27.2], "pin": [4.2, 24.5]},
+      {"id": "hatch", "after": "belfry", "by": [22, -15], "with": "belfry"}
+    ],
+    "ways": [
+      {"from": "dawn3a", "to": "dawn3b", "floor": [{"r": [29, 10, 38.6, 13.6], "t": "tower"}, {"r": [35, 5, 38.6, 10], "t": "tower"}], "gate": [29.6, 10, 29.6, 13.6], "props": [["lantern_tassel", 38, 13]]},
+      {"from": "dawn3b", "to": "dawn2a", "floor": [{"r": [28, 10.5, 32.5, 14], "t": "tower"}, {"r": [32.5, 9.5, 38.5, 15.5], "t": "tower"}, {"r": [34.2, 6, 37.8, 9.5], "t": "tower"}], "gate": [28.6, 10.5, 28.6, 14], "rest": [37.3, 11.6], "props": [["lantern_tassel", 33.3, 14.7], ["lantern_tassel", 37.8, 14.7]]},
+      {"from": "dawn2a", "to": "dawn2b", "floor": [{"r": [29, 10, 38.6, 13.6], "t": "tower"}, {"r": [35, 5, 38.6, 10], "t": "tower"}], "gate": [29.6, 10, 29.6, 13.6], "props": [["lantern_tassel", 38, 13]]},
+      {"from": "dawn2b", "to": "dawn1a", "floor": [{"r": [28, 10.5, 32.5, 14], "t": "tower"}, {"r": [32.5, 9.5, 38.5, 15.5], "t": "tower"}, {"r": [34, 6, 37.6, 9.5], "t": "tower"}], "gate": [28.6, 10.5, 28.6, 14], "rest": [37.3, 11.6], "props": [["lantern_tassel", 33.3, 14.7], ["lantern_tassel", 37.8, 14.7]]},
+      {"from": "dawn1a", "to": "belfry", "floor": [{"r": [33, 10.4, 38.5, 13.9], "t": "tower"}], "gate": [33.6, 10.4, 33.6, 13.9]},
+      {"from": "belfry", "to": "hatch", "floor": [{"r": [27, 7.6, 32.9, 10.8], "t": "tower"}, {"r": [29.8, 5, 32.9, 7.6], "t": "tower"}], "gate": [27.5, 7.6, 27.5, 10.8]}
+    ] }
+]

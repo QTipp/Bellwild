@@ -1,25 +1,71 @@
 {
-  "grades": ["Plain", "Fine", "Rare", "Relic"],
-  "weapons": {
-    "ada": { "noun": "hammer", "first": ["Quay", "Ferry", "Foundry", "Sluice", "Buoy", "Anchor", "Gatehouse", "Register", "Belfry", "Crown"] },
-    "kit": { "noun": "bow", "first": ["Reed", "Ferry", "Foundry", "Heron", "Alder", "Withy", "Causeway", "Margin", "Rookery", "Crown"] },
-    "sera": { "noun": "lamp", "first": ["Tallow", "Ferry", "Foundry", "Harbour", "Salt", "Vigil", "Undertow", "Index", "Matins", "Crown"] },
-    "ren": { "noun": "sickles", "first": ["Smuggler’s", "Ferry", "Foundry", "Eelgrass", "Moorline", "Night", "Lockgate", "Paperknife", "Bellrope", "Crown"] }
+  "_note": "What strength comes from. Nothing here changes how a hero looks: Oren works bell brass into what they already carry, and keepsakes go in a pocket.",
+  "temper": {
+    "strike": { "name": "Power", "unit": "", "steps": [10, 12, 15, 18, 22, 26, 31, 36, 42, 48], "price": 1, "text": "Bell brass folded into the {tool}. Everything you do hits harder." },
+    "guard": { "name": "Armour", "unit": "", "steps": [0, 9, 18, 27, 37, 47, 58, 69, 82, 95], "price": 0.8, "text": "Thin plates sewn under the coat. Every blow does less." },
+    "heart": { "name": "Health", "unit": "", "steps": [0, 14, 28, 42, 56, 70, 84, 98, 112, 126], "price": 0.8, "text": "A splinter of the old bell, worn against the ribs. You last longer." },
+    "stride": { "name": "Pace", "unit": "%", "steps": [0, 2, 4, 6, 8, 10, 12, 14, 16, 18], "price": 0.7, "text": "Brass nails in the heels. You cover more ground." }
   },
-  "wearables": {
-    "coat": ["Oilcloth coat", "Hearth coat", "Quay plate", "Smock of nails", "Slag apron", "Brasswater mail", "Diver’s jacket", "Vellum coat", "Lampblack coat", "Keeper’s mantle"],
-    "boots": ["Towpath boots", "Mudlark boots", "Reed boots", "Clinker boots", "Hobnail boots", "Cinder boots", "Stackwalkers", "Tidemark boots", "Stair boots", "Dawn boots"],
-    "gloves": ["Baker’s mitts", "Rope gloves", "Net gloves", "Tong gloves", "Rivet gloves", "Bellfounder’s cuffs", "Binder’s gloves", "Ink sleeves", "Ringer’s gloves", "Crown gloves"],
-    "charm": ["Apple pip", "Bread token", "Ferry penny", "Brass washer", "Valve wheel", "Lucky rivet", "Pearl button", "Bookmark ribbon", "Spare clapper", "First light"]
+  "crowns": [30, 55, 90, 140, 210, 300, 420, 570, 760],
+  "brass": [0, 1, 1, 2, 3, 4, 5, 6, 7],
+  "caps": [2, 4, 7, 9],
+  "tools": { "ada": "hammer", "kit": "bow", "sera": "lamp", "ren": "sickles" },
+  "bags": [
+    { "slots": 10, "price": 0, "name": "Bread sack" },
+    { "slots": 15, "price": 90, "name": "Net bag" },
+    { "slots": 20, "price": 260, "name": "Foundry satchel" },
+    { "slots": 25, "price": 600, "name": "Diver’s grip" },
+    { "slots": 30, "price": 1200, "name": "Keeper’s trunk" }
+  ],
+  "worn": 3,
+  "keepsakes": {
+    "warmhands": { "name": "Warm Hands", "text": "Begin each stretch with one pip." },
+    "seconddoor": { "name": "The Second Door", "text": "The first hit in each stretch does half damage." },
+    "wetfooted": { "name": "Wetfooted", "text": "Dodge is ready 0.3 s sooner." },
+    "endpiece": { "name": "The End Piece", "text": "Finishers heal 4% of your health." },
+    "magpie": { "name": "Magpie’s Eye", "text": "Enemies drop a quarter more crowns." },
+    "coldiron": { "name": "Cold Iron", "text": "Leaders, elites and bosses take 15% more damage." },
+    "tallystick": { "name": "Tally Stick", "text": "Every tenth enemy you put to rest fills two pips." },
+    "bellwire": { "name": "Bell Wire", "text": "Anything your finisher puts to rest bursts, and hurts whatever stands near it." },
+    "runningstitch": { "name": "Running Stitch", "text": "Put an enemy to rest and run 20% faster for 3 s." },
+    "nightlight": { "name": "Night Light", "text": "Below two fifths of your health, take 20% less damage." },
+    "breadcrust": { "name": "Crust for Later", "text": "Health you pick up heals twice as much." },
+    "loosethread": { "name": "Loose Thread", "text": "Things you break give up crowns and health twice as often." },
+    "bellfounder": { "name": "The Bellfounder", "hero": "ada", "text": "Repeats Peal once at half power." },
+    "loudhailer": { "name": "The Long Answer", "hero": "ada", "text": "A perfect Brace also fills two pips." },
+    "secondthought": { "name": "Second Thought", "hero": "kit", "text": "Volley fires again at half power after 0.5 s." },
+    "pipsribbon": { "name": "Pip’s Ribbon", "hero": "kit", "text": "Pip’s bite also slows by 30% for 2 s." },
+    "borrowedlight": { "name": "Borrowed Light", "hero": "sera", "text": "Flare leaves a small Pool for 2 s." },
+    "smallvoices": { "name": "Small Voices", "hero": "sera", "text": "Every fourth Spark fills an extra pip." },
+    "lastboat": { "name": "The Last Boat", "hero": "ren", "text": "Reap heals 3% of your health for every stack it uses." },
+    "twotides": { "name": "Two Tides", "hero": "ren", "text": "Slip can be used twice before it recharges." }
   },
-  "relics": {
-    "ada": [ { "id": "bellfounder", "name": "The Bellfounder", "text": "Repeats Peal once at half power." }, { "id": "loudhailer", "name": "The Long Answer", "text": "A perfect Brace also fills two pips." } ],
-    "kit": [ { "id": "secondthought", "name": "Second Thought", "text": "Volley fires again at half power after 0.5 s." }, { "id": "pipsribbon", "name": "Pip’s Ribbon", "text": "Pip’s bite also slows by 30% for 2 s." } ],
-    "sera": [ { "id": "borrowedlight", "name": "Borrowed Light", "text": "Flare leaves a small Pool for 2 s." }, { "id": "smallvoices", "name": "Small Voices", "text": "Every fourth Spark fills an extra pip." } ],
-    "ren": [ { "id": "lastboat", "name": "The Last Boat", "text": "Reap heals 3% HP per stack consumed." }, { "id": "twotides", "name": "Two Tides", "text": "Slip can be used twice before it recharges." } ],
-    "coat": [ { "id": "seconddoor", "name": "The Second Door", "text": "The first hit in each room deals half damage." } ],
-    "boots": [ { "id": "wetfooted", "name": "Wetfooted", "text": "Dodge recharges 0.3 s sooner." } ],
-    "gloves": [ { "id": "warmhands", "name": "Warm Hands", "text": "Start each room with one pip." } ],
-    "charm": [ { "id": "endpiece", "name": "The End Piece", "text": "Finishers heal 4% HP." } ]
+  "grades": ["Odd", "Good", "Dear"],
+  "worth": { "base": [6, 10, 16, 24], "grade": [1, 2.5, 6] },
+  "finds": {
+    "spoon": { "name": "Bent spoon", "act": 1, "grade": 0, "text": "Somebody stirred their tea with this until the handle gave." },
+    "mitten": { "name": "Child’s mitten", "act": 1, "grade": 0, "text": "One of a pair. The other is still being worn." },
+    "corks": { "name": "String of corks", "act": 1, "grade": 0, "text": "A net float, or a necklace. It depends who made it." },
+    "whistle": { "name": "Apple-wood whistle", "act": 1, "grade": 1, "text": "Three notes. The fourth hole was never finished." },
+    "honeypot": { "name": "Sealed honey pot", "act": 1, "grade": 1, "text": "The label says for Aunt Brill, and not before the fair." },
+    "rosette": { "name": "First prize", "act": 1, "grade": 2, "text": "Summer fair, best in show. The name on the back has run." },
+    "rivets": { "name": "Tin of rivets", "act": 2, "grade": 0, "text": "Counted twice, and still one short." },
+    "tally": { "name": "Notched stick", "act": 2, "grade": 0, "text": "Forty-one notches. Nobody says of what." },
+    "lunchtin": { "name": "Lunch tin", "act": 2, "grade": 0, "text": "The bread has gone. The note is still in the lid." },
+    "collar": { "name": "Dog’s collar", "act": 2, "grade": 1, "text": "No name on it. The third hole is worn the widest." },
+    "gauge": { "name": "Furnace gauge", "act": 2, "grade": 1, "text": "The needle shakes if you count to twelve." },
+    "thumbbell": { "name": "Thumb bell", "act": 2, "grade": 2, "text": "Cast for practice. It rings the right note." },
+    "nibs": { "name": "Box of nibs", "act": 3, "grade": 0, "text": "All worn on the left side. A careful hand." },
+    "bookmark": { "name": "Bookmark", "act": 3, "grade": 0, "text": "Somebody stopped at page twelve." },
+    "primer": { "name": "School primer", "act": 3, "grade": 0, "text": "There’s a duck in the corner of every page." },
+    "seal": { "name": "Registrar’s seal", "act": 3, "grade": 1, "text": "It stamps a name you can nearly read." },
+    "spectacles": { "name": "Folded spectacles", "act": 3, "grade": 1, "text": "Strong lenses. They make the small names large." },
+    "almanac": { "name": "This year’s almanac", "act": 3, "grade": 2, "text": "Printed with thirteen months." },
+    "candle": { "name": "Watch candle", "act": 4, "grade": 0, "text": "Marked in hours. It burned down to four." },
+    "ropeend": { "name": "Bell-rope end", "act": 4, "grade": 0, "text": "Red wool, worn smooth by two hands." },
+    "tinguard": { "name": "Tin guard", "act": 4, "grade": 0, "text": "He fell off the clock. Nell had a name for him." },
+    "rattle": { "name": "Silver rattle", "act": 4, "grade": 1, "text": "It makes no sound at all." },
+    "stairkey": { "name": "Stair key", "act": 4, "grade": 1, "text": "For a door on a floor that isn’t there yet." },
+    "glassstar": { "name": "Glass star", "act": 4, "grade": 2, "text": "From the old window. It holds a little of yesterday’s light." }
   }
 }

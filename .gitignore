@@ -2,3 +2,5 @@ node_modules/
 .DS_Store
 Thumbs.db
 *.log
+# The one-file game is 198 MB, over GitHub's limit of 100 MB for one file. `npm run build` makes it
+dist/bellwild-offline.html

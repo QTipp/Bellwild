@@ -46,7 +46,7 @@
     "line": "Fast and exposed. Stack bleeds with both sickles, then cash them in.",
     "about": "Ren used to smuggle people past the tide gates. He knows exactly how many will fit in the last boat.",
     "job": "boat mender",
-    "basic": { "name": "Cut", "icon": "sickles", "text": "Strikes with both sickles for 100% power and adds one bleed stack, up to five. Each deals 10% power per second for 4 s.", "range": 1.75, "half": 68 },
+    "basic": { "name": "Cut", "icon": "sickles", "text": "Two sickles, 100% power. Each hit adds a bleed, up to five, of 10% a second for 4 s.", "range": 1.75, "half": 68 },
     "tech": { "name": "Slip", "icon": "slip", "cooldown": 4, "aim": "dir", "reach": 4, "text": "Crosses a target." },
     "fin": { "name": "Reap", "icon": "reap", "aim": "none", "text": "Consumes stacks for 140% plus 45% per stack." },
     "talents": [

@@ -1,7 +1,6 @@
 // The round arena floors and the page marks, plus a plain fallback for each foundry, archive and tower piece.
 // The supplied pack replaces every fallback by name (see scenery.ts), so none of them is in the game today.
 import { type Frame, type V, type M, Img, add, mm, rx, ry, rz, mat, rng, fbm, mix } from './core.ts';
-import { rosette, R } from './tiles.ts';
 import { make, type PropCel } from './props.ts';
 const n = (k: number, a: number, s = 1) => (u: number, v: number, w: number) => ({ t: (fbm(u * k + 9 * s, v * k + w * k * 0.7 + 5, s, 3) - 0.5) * a }), T: any = { noShadow: true }, C = Math.cos, Sn = Math.sin;
 const bell = (f: Frame, c: V, r: number, h: number, m = 'bronze', R: M = ry(0), crack = false) => { f.group(c, R, () => { f.cyl([0, h * 0.42, 0], [r * 0.8, h * 0.36, r * 0.8], m, { taper: [1.06, 0.72], round: r * 0.08, pat: (u, v, w) => (Math.abs(v - 0.6) < 0.07 || Math.abs(v + 0.74) < 0.06 ? { t: 0.16 } : Math.abs(v) < 0.34 && Math.abs(Sn(Math.atan2(u, w) * 4)) > 0.88 ? { t: 0.12 } : crack && Math.abs(u - 0.1 - Sn(v * 9) * 0.09) < 0.06 && w > 0 ? { m: mat('ink') } : null) }); f.ell([0, h * 0.78, 0], [r * 0.6, h * 0.2, r * 0.6], m); f.cyl([0, h * 0.07, 0], [r, h * 0.08, r], m, { taper: [1, 0.86], t: 0.05 }); f.tor([0, h * 1.0, 0], r * 0.18, r * 0.07, m, { R: rx(1.57) }); }); };
@@ -72,8 +71,5 @@ function marks(): Record<string, PropCel> {
     mark2: glyph(30, 30, (x, y) => { const u = (x - 15) / 1.42 + (y - 15) / 1.42, v = (x - 15) / 1.42 - (y - 15) / 1.42, a = Math.hypot(u, v * 0 + 0), leaf = Math.hypot(u, (Math.abs(v) + 7)) < 16 && Math.abs(u) < 14; void a; const L = Math.hypot(v * 1, Math.abs(u) + 6) < 15; void leaf; return L ? sh2(0x7fe0b0, lit(x, y, 30, 30) * (Math.abs(u) < 1.1 ? 0.62 : 1)) : x > 3 && x < 8 && Math.abs(x + y - 30) < 2.4 ? 0x5fb48c : null; }),
     page_hand: glyph(38, 46, (x, y) => { if (x + (45 - y) * 0 > 37 || (x > 28 && y < x - 28)) return null; const e = x < 2 || y < 2 || x > 35 || y > 43; return sh2(0xf0dcb0, (e ? 0.82 : 1.02) - y * 0.003); }) };
 }
-const floorArt = (r: number, rp: number[], rings: number[], seed: number, trim: number[], grout?: number[]): PropCel => { const im = rosette(r, rp, rings, seed, true, trim, grout); return { img: im, px: im.w >> 1, py: im.h >> 1 }; };
-/** The round arena floors. `own` is a set of shades taken from the region's supplied floor, dark to light, so the two match. */
-export const REGION_FLOORS: Record<number, (own?: number[]) => Record<string, PropCel>> = { 2: own => ({ ros_foundry: floorArt(8.9, own ?? R.cobbleCool, [2.1, 3, 4, 5, 6.2, 7.5], 15, R.brass, own?.slice(0, 2)) }), 3: own => ({ ros_archive: floorArt(8.9, own ?? R.slate, [1.2, 2.2, 3.3, 4.4, 5.6, 7], 25, R.braid, own?.slice(0, 2)) }), 4: own => ({ ros_tower: floorArt(8.9, own ?? R.tower, [2.4, 3.3, 4.4, 5.4, 6.6, 7.8], 35, R.braid, own?.slice(0, 2)) }) };
 export const REGION_MARKS = marks;
 export const REGION_PROPS: Record<number, () => Record<string, PropCel>> = { 2: foundry, 3: archive, 4: tower };

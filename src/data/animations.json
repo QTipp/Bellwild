@@ -9,6 +9,6 @@
     "sera": { "attack": 0.18, "technique": 0.18, "finisher": 0.315 },
     "ren": { "attack": 0.18, "technique": 0.05, "finisher": 0.23 }
   },
-  "_pip": "bite: seconds from the leap to the bite landing. naps: quiet seconds before he curls up. bound: metres one bound covers.",
-  "pip": { "bite": 0.26, "naps": 9, "bound": 2.6 }
+  "_pip": "bite: seconds from the leap to the bite landing. naps: quiet seconds before he curls up. bound: metres one bound covers. beside: how close, in metres, his target has to be for a scratch.",
+  "pip": { "bite": 0.26, "naps": 9, "bound": 2.6, "beside": 0.9 }
 }

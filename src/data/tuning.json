@@ -1,23 +1,24 @@
 {
   "_note": "Starting values from the design brief, pages 10, 13 and 24. Edit and rebuild.",
-  "growth": { "startHp": 120, "hpPerLevel": 10, "powerPerLevel": 0.02, "cap": 20, "xpBase": 100, "xpStep": 20, "talentLevels": [2, 4, 7, 10, 14, 18], "tradeLevel": 10 },
-  "start": { "crowns": 45, "weaponLevel": 1 },
+  "growth": { "startHp": 120, "hpPerLevel": 10, "powerPerLevel": 0.02, "cap": 20, "xp": [200, 320, 520, 700, 850, 950, 1000, 1050, 1080, 1100, 1120, 1140, 1150, 1160, 1170, 1180, 1190, 1200, 1210], "talentLevels": [2, 4, 7, 10, 14, 18], "tradeLevel": 10 },
+  "start": { "crowns": 45, "brass": 0, "armour": { "ada": 18, "kit": 0, "sera": 0, "ren": 6 } },
   "pips": { "max": 5, "finisher": 3 },
   "basicInterval": 0.55,
-  "move": { "speed": 4.3, "attackMul": 0.42, "aimMul": 0.7, "radius": 0.34 },
+  "move": { "speed": 4.3, "even": 0.6, "attackMul": 0.42, "aimMul": 0.7, "radius": 0.34 },
   "dodge": { "cooldown": 1.2, "invuln": 0.22, "time": 0.3, "distance": 3.1 },
   "armourK": 100,
   "rewards": {
-    "regular": { "xp": 10, "crowns": 6, "drop": 0.12 },
-    "elite": { "xp": 30, "crowns": 8, "drop": 0.5 },
-    "boss": { "xp": 60, "crowns": 25, "pieces": 2 }
+    "regular": { "xp": 10, "crowns": 3, "find": 0.08, "brass": 0.03 },
+    "elite": { "xp": 30, "crowns": 10, "find": 0.5, "brass": 0.5 },
+    "chief": { "xp": 40, "crowns": 26, "find": 1, "brass": 1 },
+    "boss": { "xp": 60, "crowns": 45, "find": 1, "brass": 5 }
   },
-  "loot": { "weaponChance": 0.4, "grades": [0.55, 0.3, 0.13, 0.02], "bossGrades": [0, 0, 0.9, 0.1], "dryLimit": 9 },
-  "pack": 24,
-  "buyback": 5,
-  "sellRate": 0.25,
-  "prices": { "atLevel": 3, "weapon": 120, "coat": 90, "boots": 60, "gloves": 60, "charm": 75, "grade": [0.75, 1, 1.5, 3] },
-  "mods": { "power": 2, "hp": 12, "armour": 4, "speed": 5 },
-  "actCap": [3, 8, 14, 20],
-  "attackers": 2
+  "finds": { "act": [1, 1.5, 2.2, 3], "grades": [0.72, 0.24, 0.04], "chest": [0.35, 0.5, 0.15], "boss": [0, 0, 1], "dry": 14, "keepLead": 0.16, "keepElite": 0.07, "keepChest": 0.2 },
+  "roll": 0.2,
+  "heart": 0.06,
+  "breaks": { "coin": 0.3, "heart": 0.045, "find": 0.03, "chest": 14 },
+  "attackers": [2, 3, 3, 3],
+  "crowd": [6, 10, 13, 14],
+  "pay": [1.8, 1.2, 1, 1],
+  "surge": { "gather": 0.36, "r": 7, "time": 0.4, "pct": 2.6, "knock": 20, "stagger": 1, "heal": 0.25 }
 }

@@ -1,11 +1,8 @@
-import R1 from '../data/rooms1.json' with { type: 'json' };
-import R2 from '../data/rooms2.json' with { type: 'json' };
-import R3 from '../data/rooms3.json' with { type: 'json' };
-import R4 from '../data/rooms4.json' with { type: 'json' };
-import type { RoomDef } from './level.ts';
+import { ROOMS } from './rooms.ts';
+import { zoneOf } from './zones.ts';
 import type { Profile } from './types.ts';
 
-export const ROOMS: Record<string, RoomDef> = Object.fromEntries(([...R1, ...R2, ...R3, ...R4] as unknown as RoomDef[]).map(r => [r.id, r]));
+export { ROOMS };
 export interface Route { id: string; act: number; name: string; rooms: string[]; blurb: string; open: (p: Profile) => boolean; supper: string }
 const done = (p: Profile, r: string) => !!p.flags[`done_${r}`];
 export const ROUTES: Route[] = [
@@ -22,3 +19,5 @@ export const ROUTES: Route[] = [
   { id: 'hatch', act: 4, name: 'The Hatch', rooms: ['hatch'], blurb: 'Nell is waiting', open: p => done(p, 'dawn1'), supper: '' },
 ];
 export const routeOf = (room: string) => ROUTES.find(r => r.rooms.includes(room));
+/** The stretch before this one on the same map: what she has already walked through to get here. */
+export const before = (r: Route): string[] => { const z = zoneOf(r.rooms[0]), i = ROUTES.indexOf(r); return z ? ROUTES.slice(0, i).filter(q => zoneOf(q.rooms[0]) === z).flatMap(q => q.rooms) : []; };

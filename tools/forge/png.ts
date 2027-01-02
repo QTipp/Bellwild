@@ -38,10 +38,10 @@ export const loadPNG = (path: string) => decodePNG(readFileSync(path));
 
 export interface Cel { name: string; img: Img; px: number; py: number } // pivot inside img
 export interface AtlasFrame { x: number; y: number; w: number; h: number; px: number; py: number }
-/** Trims, de-duplicates and shelf-packs frames. Pivots are kept relative to the trimmed frame. */
-export function pack(cels: Cel[], width: number): { img: Img; frames: Record<string, AtlasFrame> } {
+/** Trims, de-duplicates and shelf-packs frames. Pivots are kept relative to the trimmed frame. `pad` leaves clear pixels round a frame that will be read past its own edge. */
+export function pack(cels: Cel[], width: number, pad: (name: string) => number = () => 0): { img: Img; frames: Record<string, AtlasFrame> } {
   const seen = new Map<string, number>(), uniq: { img: Img; px: number; py: number; x: number; y: number }[] = [], ref: number[] = [];
-  for (const c of cels) { const b = c.img.bounds(), im = c.img.crop(b.x, b.y, b.w, b.h), key = b.w + 'x' + b.h + ':' + Buffer.from(im.d.buffer).toString('latin1'); let i = seen.get(key + (c.px - b.x) + ',' + (c.py - b.y)); if (i === undefined) { i = uniq.length; uniq.push({ img: im, px: c.px - b.x, py: c.py - b.y, x: 0, y: 0 }); seen.set(key + (c.px - b.x) + ',' + (c.py - b.y), i); } ref.push(i); }
+  for (const c of cels) { const b = c.img.bounds(), m = pad(c.name); if (m) { b.x -= m; b.y -= m; b.w += m * 2; b.h += m * 2; } const im = c.img.crop(b.x, b.y, b.w, b.h), key = b.w + 'x' + b.h + ':' + Buffer.from(im.d.buffer).toString('latin1'); let i = seen.get(key + (c.px - b.x) + ',' + (c.py - b.y)); if (i === undefined) { i = uniq.length; uniq.push({ img: im, px: c.px - b.x, py: c.py - b.y, x: 0, y: 0 }); seen.set(key + (c.px - b.x) + ',' + (c.py - b.y), i); } ref.push(i); }
   const order = uniq.map((_, i) => i).sort((a, b) => uniq[b].img.h - uniq[a].img.h || uniq[b].img.w - uniq[a].img.w);
   let x = 1, y = 1, row = 0; for (const i of order) { const u = uniq[i]; if (x + u.img.w + 1 > width) { x = 1; y += row + 1; row = 0; } u.x = x; u.y = y; x += u.img.w + 1; row = Math.max(row, u.img.h); }
   const H = y + row + 1, img = new Img(width, H); for (const u of uniq) img.blit(u.img, u.x, u.y);

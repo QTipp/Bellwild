@@ -80,9 +80,9 @@
    "act": 1,
    "quote": "“You’ll want the heel, won’t you? Funny. I know how you like your bread and I don’t know your name.”",
    "text": "Mara’s bread stamp has vanished. Follow the flour prints to the ferry, cross the orchard and take the stamp back from the Hollow Hart.",
-   "xp": 80,
+   "xp": 200,
    "crowns": 60,
-   "gift": "A rare coat",
+   "gift": "A warmer coat: armour goes up a step",
    "objective": "Follow the flour prints to the ferry",
    "accept": "Take the ferry",
    "more": "Tell me more"
@@ -93,7 +93,7 @@
    "act": 2,
    "quote": "“I keep this key under my tongue when I swim. Can’t tell you what it opens. Reckon the map might.”",
    "text": "Oren’s old foundry has been shut for years and he can’t say why. Reopen it. Divert both furnaces, then find out what he was casting.",
-   "xp": 120,
+   "xp": 250,
    "crowns": 0,
    "gift": "",
    "objective": "Take the ferry to Brasswater",
@@ -106,9 +106,9 @@
    "act": 2,
    "quote": "“Twelve gates. Look at them. I built those. I built every one, and I’ve been telling folk I do horseshoes.”",
    "text": "Bring Oren what the mould showed you.",
-   "xp": 240,
+   "xp": 600,
    "crowns": 160,
-   "gift": "A rare weapon",
+   "gift": "Power goes up a step",
    "objective": "Show Oren the casting",
    "accept": "",
    "more": ""
@@ -132,7 +132,7 @@
    "act": 3,
    "quote": "“Read me my page again, love. Slower. I want to hear what I used to know.”",
    "text": "Bring the register home and read it aloud.",
-   "xp": 420,
+   "xp": 700,
    "crowns": 260,
    "gift": "",
    "objective": "Read the register to the quay",
@@ -145,7 +145,7 @@
    "act": 4,
    "quote": "“Go and knock on his door before he takes the rest of us. Here, give him this. He’ll have skipped breakfast.”",
    "text": "Climb the Crown Tower through the last three dawns and reach the bell.",
-   "xp": 220,
+   "xp": 500,
    "crowns": 0,
    "gift": "",
    "objective": "Take the ferry to the Crown Tower",
@@ -167,7 +167,7 @@
    "name": "Blueprint",
    "source": "The Brass Foreman",
    "effect": "After a dodge, gain 20 armour for 2 seconds.",
-   "ret": "Oren opens the sluice workshop. Choose one free Fine weapon.",
+   "ret": "Oren opens the sluice workshop. One tempering of your choice, free.",
    "to": "oren",
    "clue": "Twelve gates in brown ink, signed by Oren. A second hand has written WELD SHUT across every one of them. The initials are E.V.",
    "change": "Oren remembers building the gates. His hammer starts again before dawn."
@@ -797,6 +797,12 @@
    "Look at the gap on the dial. Keep your hand still for one more beat. That’s what the thirteenth is for."
   ]
  ],
+ "hatch": {
+  "stay": [["nell", "Can you stay here a minute? It’s nice when somebody stays."]],
+  "gap": [["", "You lay Oren’s plan on the hatch, and Mara’s order on top of it. Twelve gates, twelve lines."], ["nell", "There. After twelve. That’s the bit nobody waited for."], ["", "The thirteenth was only ever a pause. It was the town that turned it into a price."]],
+  "where": { "breakfast": "The Hollow Hart has it, in the orchard.", "blueprint": "The Foreman has it, in Brasswater.", "testlog": "The Index has it, in the archive." },
+  "hers": "It’s with you."
+ },
  "vale_log": [
   [
    "vale",
@@ -971,9 +977,192 @@
   "Sable Finch",
   "Nan Orrick"
  ],
+ "phases": {
+  "hart": ["", "The roots wake", "It calls the herd"],
+  "foreman": ["", "The furnaces answer him", "He’s running molten"],
+  "index": ["", "The mirrors read you back", "The red book opens"],
+  "bell": ["", "The cords remember you", "One stroke left"],
+  "millwife": ["", "The sails go round faster"],
+  "graftking": ["", "Every row takes root"],
+  "prioress": ["", "The roof comes into flower"],
+  "kilnfather": ["", "All three stacks open"],
+  "presslord": ["", "Both hammers, and no rest"],
+  "undertow": ["", "The tide turns back on itself"],
+  "atlas": ["", "The old charts light up"],
+  "binder": ["", "The covers open wider"],
+  "admiral": ["", "All hands, both sides"],
+  "cantor": ["", "Every pipe at once"],
+  "usurper": ["", "The throne answers"],
+  "meridian": ["", "Both hands come round"]
+ },
+ "landmarks": {
+   "hearth-quay/netmakers-house": "The Netmakers’ House",
+   "hearth-quay/silver-cart": "The Silver Cart",
+   "hearth-quay/well-of-coins": "The Well of Coins",
+   "hearth-quay/lantern-head": "The Lantern Head",
+   "hearth-quay/maras-bakehouse": "Mara’s Bakehouse",
+   "hearth-quay/customs-house": "The Customs House",
+   "hearth-quay/leaping-fish": "The Leaping Fish",
+   "hearth-quay/boatwright-shed": "The Boatwright’s Shed",
+   "hearth-quay/ribbon-pole": "The Ribbon Pole",
+   "orchard/cider-mill": "The Cider Mill",
+   "orchard/brill-cottage": "Aunt Brill’s Cottage",
+   "orchard/great-press": "The Great Press",
+   "orchard/votive-oak": "The Votive Oak",
+   "orchard/lightning-tree": "The Lightning Tree",
+   "orchard/harvest-wain": "The Harvest Wain",
+   "orchard/rose-chapel": "The Rose Chapel",
+   "orchard/grape-arbour": "The Grape Arbour",
+   "orchard/kings-rest": "The King’s Rest",
+   "foundry/three-stacks": "Three Stacks",
+   "foundry/pit-mouth": "The Pit Mouth",
+   "foundry/ore-trolley": "The Ore Trolley",
+   "foundry/titan-press": "The Titan Press",
+   "foundry/bull-ladle": "The Bull Ladle",
+   "foundry/counterpressure-tank": "The Counterpressure Tank",
+   "foundry/broken-mill": "The Broken Mill",
+   "foundry/anchor-hoist": "The Anchor Hoist",
+   "foundry/gate-vault": "The Gate Vault",
+   "archive/eye-of-the-tide": "The Eye of the Tide",
+   "archive/moon-tank": "The Moon Tank",
+   "archive/nautilus-dais": "The Nautilus Dais",
+   "archive/coral-portal": "The Coral Portal",
+   "archive/vellum-pavilion": "The Vellum Pavilion",
+   "archive/index-drawers": "The Index Drawers",
+   "archive/witness-book": "The Witness Book",
+   "archive/song-fountain": "The Song Fountain",
+   "archive/lost-skiff": "The Lost Skiff",
+   "crown-tower/singing-steeple": "The Singing Steeple",
+   "crown-tower/rose-window": "The Rose Window",
+   "crown-tower/king-organ": "The King’s Organ",
+   "crown-tower/empty-throne": "The Empty Throne",
+   "crown-tower/fallen-king": "The Fallen King",
+   "crown-tower/guardian-griffins": "The Griffins",
+   "crown-tower/great-orrery": "The Great Orrery",
+   "crown-tower/broken-hour": "The Broken Hour",
+   "crown-tower/last-stair": "The Last Stair"
+ },
+ "chart": {
+   "here": "You are here.",
+   "ways": {
+     "hearth-quay": "Home.",
+     "orchard": "By ferry, from the landing.",
+     "foundry": "By ferry, from the landing.",
+     "archive": "By diving bell, from the landing.",
+     "crown-tower": "By ferry, from the landing."
+   },
+   "shut": {
+     "orchard": "Mara knows who rows out that way.",
+     "foundry": "No ferry stops there. Oren might know why.",
+     "archive": "Under the lake. You’d need a way down.",
+     "crown-tower": "The gate is chained from the inside."
+   },
+   "unseen": "You haven’t been there yet."
+ },
+ "lane": {
+   "goal": "Follow the lane into town",
+   "thought": {
+     "ada": "End of the night watch. The bell struck one too many.",
+     "kit": "Two kinds of mushroom for Mara. Pip has stopped dead in the lane.",
+     "sera": "Eleven lamps out. The twelfth keeps asking who’s behind the barrels.",
+     "ren": "Somebody has shut the lane with barrels. It wasn’t the tide."
+   },
+   "walk": {
+     "title": "Walk",
+     "text": "Slide your {side} thumb anywhere on this side of the screen.",
+     "keys": "Use W A S D or the arrow keys."
+   },
+   "attack": {
+     "title": {
+       "ada": "Strike",
+       "kit": "Shoot",
+       "sera": "Spark",
+       "ren": "Cut"
+     },
+     "text": {
+       "ada": "Hold Strike to swing. Break a way through the barrels.",
+       "kit": "Hold Shoot. Arrows find the nearest thing by themselves. Break a way through the barrels.",
+       "sera": "Hold Spark. Bolts find the nearest thing by themselves. Break a way through the barrels.",
+       "ren": "Hold Cut to use both sickles. Break a way through the barrels."
+     }
+   },
+   "fight": {
+     "title": "Masks in the lane",
+     "text": {
+       "ada": "Get close and hold Strike. Every third swing throws them back.",
+       "kit": "Keep back and hold Shoot. Every third hit marks one, and Pip bites it.",
+       "sera": "Keep back and hold Spark. You can walk while you throw.",
+       "ren": "Get in close and hold Cut. Every cut leaves them bleeding."
+     },
+     "note": "The way on opens when they’re gone."
+   },
+   "dodge": {
+     "title": "Dodge",
+     "text": "Red on the ground is where a blow will land. When you’re standing in it, tap Dodge.",
+     "miss": "Not yet. Wait for the red, then tap Dodge.",
+     "then": "That’s it. Now deal with him."
+   },
+   "tech": {
+     "title": {
+       "ada": "Brace",
+       "kit": "Snare",
+       "sera": "Pool",
+       "ren": "Slip"
+     },
+     "text": {
+       "ada": "Tap Brace just before a blow lands. It stops the hit. Time it well and you hit back.",
+       "kit": "Tap Snare and it lands on the nearest one. Drag from it to aim. Whatever it catches stays put.",
+       "sera": "Tap Pool to drop it on the nearest one, or drag from it to aim. Whatever stands in it burns.",
+       "ren": "Tap Slip to go straight through the nearest one, or drag from it to aim."
+     },
+     "miss": {
+       "ada": "Too soon. Wait for the red, then tap Brace.",
+       "kit": "It caught nobody. Let them come closer first.",
+       "sera": "Nobody stood in it. Drop it where they’re going.",
+       "ren": "Nobody was in the way. Get nearer, or drag from it to aim."
+     },
+     "then": "Good. Now clear the rest."
+   },
+   "fin": {
+     "title": {
+       "ada": "Peal",
+       "kit": "Volley",
+       "sera": "Flare",
+       "ren": "Reap"
+     },
+     "text": {
+       "ada": "Every hit lights a diamond under your health. At three, you can use Peal. It hits everyone round you.",
+       "kit": "Every hit lights a diamond under your health. At three, you can use Volley. Five arrows at once.",
+       "sera": "Every hit lights a diamond under your health. At three, you can use Flare. It burns hottest inside your Pool.",
+       "ren": "Every hit lights a diamond under your health. At three, you can use Reap. The more they’re bleeding, the harder it lands."
+     },
+     "ready": {
+       "ada": "Three lit. Tap Peal when they’re all round you.",
+       "kit": "Three lit. Tap Volley, or drag from it to aim.",
+       "sera": "Three lit. Tap Flare, or drag from it to aim.",
+       "ren": "Three lit. Get close and tap Reap."
+     },
+     "then": "That’s everything you have. Clear the rest."
+   },
+   "town": {
+     "title": "Hearth Quay",
+     "text": "The gold arrow on the round map always points to what’s next."
+   },
+   "arrive": [
+     [
+       "pell",
+       "You came in by the lane? With them about?"
+     ],
+     [
+       "minnow",
+       "Mara’s at the bakery door. She’s counted the loaves twice."
+     ]
+   ]
+ },
+ "tips": ["Red ground shows exactly where a blow will land.", "Hold the big button to keep attacking.", "Boxes, barrels and baskets break. Some of them have been saving up.", "A golden outline means somebody has something to say to you.", "Oren buys what you find, and turns crowns and bell brass into strength.", "Ring a way bell to rest. If you fall, you get up again beside it.", "The star on your map is where the story goes next.", "Some fights are in nobody’s way. Step out of the ring and they’re over.", "Dodge through a blow, not away from it.", "Three pips or more, and your last skill is ready.", "Nobody on the quay minds how long you take."],
  "hints": {
-  "walk": "Slide your left thumb to walk. Mara’s at the bakery door.",
-  "move": "Slide your left thumb to walk. Hold the big button to attack.",
+  "walk": "Mara’s at the bakery door. Walk up to her, then tap the button.",
+  "move": "Barrels, crates and baskets break open. Some have coins in, or a warm roll.",
   "hart": "Step out of the lane. Let it hit the stone.",
   "lane": "Step out of the lane. Let it hit the stone.",
   "mould": "Stand near the mould and move when the circle locks. Make him hit it.",
@@ -982,5 +1171,67 @@
   "cords": "Your own attacks are coming back. Break the three red cords.",
   "valve": "Stand in the ring to turn the valve.",
   "pages": "Pick up a page, then match its mark to a lit desk."
+ },
+ "masks": {
+  "windfall": { "who": "Wenna", "line": "The last crop her brother picked. Nobody came back for what fell." },
+  "skep": { "who": "Aunt Brill", "line": "She told the bees whenever somebody died. They still come to ask." },
+  "withy": { "who": "Pell and Minnow", "line": "A bird three children wove for the fair. Two of them can’t think who made the legs." },
+  "clinker": { "who": "Bram Fenn", "line": "He raked the furnaces out every dawn. Nobody has raked them since." },
+  "hound": { "who": "Oren", "line": "The yard dog. He still leaves the gate on the latch and can’t say why." },
+  "bellows": { "who": "The boy from the kiln", "line": "He worked the bellows and sang the count. It’s still counting." },
+  "silverfish": { "who": "Nobody wrote it down", "line": "Names that were only said aloud. They go about in a crowd now, so as not to be lost twice." },
+  "folio": { "who": "Pell", "line": "A school book with a duck drawn in the corner. It has been waiting to be handed back." },
+  "blot": { "who": "Somebody’s mother", "line": "A name the clerks crossed out. The ink kept the face." },
+  "hourling": { "who": "Nell", "line": "The little guard that came out of the clock at noon. She had a name for every one." },
+  "bellbat": { "who": "Tobin", "line": "The handbells from the old school. They went up to roost when there was no one left to ring them." },
+  "gargoyle": { "who": "Vale", "line": "He asked the stone watchers to sit up with him that first night. Nobody told them they could stop." },
+  "thresher": {"who": "The mill hands", "line": "They took turns to trim the sails. Their coats still go round."},
+  "briarback": {"who": "Lio", "line": "It had her seedlings every spring. She always planted a row extra."},
+  "vesper": {"who": "Harl", "line": "Moths from his lantern. They’re still looking for the candle."},
+  "flue": {"who": "The chimney boy", "line": "Small enough for any flue in the yard. Nobody counted him back out."},
+  "rivet": {"who": "The night shift", "line": "They bolted horns to the rivet cart and raced it on pay day."},
+  "anchorite": {"who": "Tobin", "line": "The anchor off his first boat. It’s still holding something down."},
+  "nautilus": {"who": "A father on the night ferry", "line": "One star on the chart for every bedtime he missed."},
+  "quillspine": {"who": "The copying room", "line": "Forty pens went back in the jar each evening. One letter was never finished."},
+  "widow": {"who": "The oyster shed", "line": "She opened ten thousand shells and kept the one that was empty."},
+  "spout": {"who": "The school gutter", "line": "Leaves raced down it every autumn. It still thinks it’s the finish."},
+  "regent": {"who": "The man who held the orb", "line": "‘Two minutes,’ said the king. That was a long breakfast ago."},
+  "seraph": {"who": "The garden clock", "line": "Somebody turned it back a little each evening, to make supper later."},
+  "millwife": {"who": "The miller’s wife", "line": "A scoop over for every family. She’s still weighing for the ones who don’t come."},
+  "husker": {"who": "An ox from the mill yard", "line": "He only ever wanted the sweepings."},
+  "queenbee": {"who": "Aunt Brill’s first hive", "line": "Nobody told them she’d gone. They’ve kept her a cup of honey."},
+  "graftking": {"who": "The orchard keeper", "line": "One cutting kept alive for every empty house."},
+  "hookjaw": {"who": "The pruning crew", "line": "Somebody hung the shears on a crab at the harvest supper. It was funny at the time."},
+  "scarecrow": {"who": "The man who missed the harvest", "line": "He’d only be an hour, he said. His coat went out to hold the field."},
+  "prioress": {"who": "The sister with the keys", "line": "The roof came down on a Tuesday. She had roses up it by Sunday."},
+  "hartguard": {"who": "The king’s watchman", "line": "Eleven years on an empty path, and no one sent to relieve him."},
+  "thornchoir": {"who": "Four seats in the choir", "line": "Three of them still breathe where the fourth came in."},
+  "kilnfather": {"who": "The washroom furnace", "line": "It kept the water hot for the whole shift. They’re very late."},
+  "grate": {"who": "The siding foreman", "line": "No cup crossed his rails until the whistle went."},
+  "coalwyrm": {"who": "The last coal in the scuttle", "line": "Saved for the coldest night. By then the house was empty."},
+  "presslord": {"who": "The press operator", "line": "He held the line for a friend who’d gone to fetch his coat."},
+  "tongsmith": {"who": "Oren’s spare tongs", "line": "He made them for nipping. Nobody has told them to stop."},
+  "magnet": {"who": "The pattern shop", "line": "Every nail they ever dropped went home to it."},
+  "undertow": {"who": "The shift captain", "line": "He wouldn’t send the crew home until the flood line was dry."},
+  "chainman": {"who": "The winch hand", "line": "He moored the barge at both ends, to be sure of it."},
+  "ballast": {"who": "Tobin", "line": "He tied a house down so the tide couldn’t have it."},
+  "atlas": {"who": "The chart room", "line": "It marked the way home by bedroom windows."},
+  "stargazer": {"who": "The aquarium keeper", "line": "He turned a lamp on the fish so that they’d have a sun."},
+  "moonray": {"who": "The moon tank", "line": "It learned the moon from a painted ceiling."},
+  "binder": {"who": "The bookbinder", "line": "Where a page was missing, she sewed in somebody else’s."},
+  "eraser": {"who": "A clerk with a careful hand", "line": "He only took out the letters that nobody said aloud."},
+  "palimpsest": {"who": "Everyone who ran out of paper", "line": "One story on top of another, and none of them quite gone."},
+  "admiral": {"who": "Pell", "line": "The fleet has been waiting for his orders since bath time."},
+  "diver": {"who": "The last man on the line", "line": "Three tugs meant pull. Nobody pulled."},
+  "siren": {"who": "Mara", "line": "The tune she hums at the oven. It has found the bit she always leaves out."},
+  "cantor": {"who": "The organist", "line": "He played the workers home. He has saved up every call they missed."},
+  "clapper": {"who": "The duck bell", "line": "It used to ring them in for the crusts."},
+  "hush": {"who": "A rest in the music", "line": "The quiet after the last stroke, when everybody used to breathe."},
+  "usurper": {"who": "An empty chair", "line": "It was kept warm so long that it forgot who for."},
+  "griffin": {"who": "The left-hand griffin", "line": "Somebody had to watch the gate while the other one slept."},
+  "jester": {"who": "The king’s fool", "line": "He put the king’s smile somewhere safe."},
+  "meridian": {"who": "The noon watchman", "line": "He won’t let the day begin until the sun comes up over the old city."},
+  "pendulum": {"who": "The tower clock", "line": "‘Back in a second,’ somebody told it."},
+  "eclipse": {"who": "The orrery maker", "line": "He took the sun out to clean it, the night the water came."}
  }
 }

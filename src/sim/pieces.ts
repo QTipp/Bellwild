@@ -1,0 +1,23 @@
+// What the game needs to know about each piece of the wider world: the ground it takes, where its foot is, how tall it is and the light it gives.
+// tools/world.ts measures it from the drawings and writes src/data/pieces.json.
+import P from '../data/pieces.json' with { type: 'json' };
+import B from '../data/builds.json' with { type: 'json' };
+export interface Piece { /** posts [x, z, radius], in metres from its ground point, that fill the ground it stands on */ solid?: number[][]; /** the same ground as one shape without hollows, corner by corner */ hull?: number[][]; /** where its walls meet the floor, in pixels from its ground point: the front corner [x, y], how steeply each wall climbs away from it to the left and right, and the first and last column that touch the floor */ foot?: [number, number, number, number, number, number]; h: number; /** lies on the floor */ flat?: 1; /** stands in water */ wet?: 1; /** hangs in the air */ air?: 1; /** [reach, height, colour, x, z, brightness, halo] */ lamp?: [number, number, string, number, number, number, number]; leaf?: 1; /** one of our own buildings stands here (see BUILDS) */ built?: number[] }
+/** Plants and low things are never in her way: she brushes through a thicket and steps over whatever comes below her knee. What the drawings cover is still measured and kept, because the layout goes by it. */
+const THICKET = /windbreak-pines|bramble-patch|old-roots|stump-shelf|pond-rings|thorn-hedge|lemon-pot|laurel-urn|deep-sea-coral/, KNEE = 0.82;
+/** Slender stems, and fires and basins nobody would stand in: only the very middle stops her. */
+const SLIM: Record<string, number> = { 'wilds/coppice': 0.24, 'wilds/birch-copse': 0.24, 'orchard/rose-brake': 0.55, 'wilds/cairn': 0.26, 'wilds/trail-ribbons': 0.16, 'wilds/crimson-maple': 0.5, 'orchard/scarecrow': 0.16, 'orchard/bonfire': 0.34, 'wilds/campfire': 0.34, 'foundry/slag-vent': 0.36, 'foundry/hot-rails': 0.4, 'archive/listening-pool': 0.42, 'archive/kelp-bed': 0.5 };
+/** The outline drawn tight round posts that stand too close together to pass between. Walking into the crook of a cart or a water wheel would otherwise hold her there. */
+const outline = (S: number[][]): number[][] | undefined => {
+  if (S.length < 3 || S.some(s => s.length !== 3)) return undefined; const on = [0]; for (let i = 0; i < on.length; i++) S.forEach((q, k) => { const p = S[on[i]]; if (!on.includes(k) && Math.hypot(p[0] - q[0], p[1] - q[1]) < p[2] + q[2] + 0.66) on.push(k); }); if (on.length < S.length) return undefined;
+  const P = S.flatMap(([x, z, r]) => Array.from({ length: 10 }, (_, i) => [x + Math.cos(i * 0.6283) * r, z + Math.sin(i * 0.6283) * r])).sort((a, b) => a[0] - b[0] || a[1] - b[1]), half = (Q: number[][]) => { const o: number[][] = []; for (const q of Q) { while (o.length > 1 && (o.at(-1)![0] - o.at(-2)![0]) * (q[1] - o.at(-2)![1]) - (o.at(-1)![1] - o.at(-2)![1]) * (q[0] - o.at(-2)![0]) <= 0) o.pop(); o.push(q); } o.pop(); return o; }; return [...half(P), ...half(P.slice().reverse())];
+};
+export const PIECES = Object.fromEntries(Object.entries(P as unknown as Record<string, Piece>).map(([k, p]) => [k, !p.solid || p.built ? p : SLIM[k] ? { ...p, solid: [[0, 0, SLIM[k]]] } : THICKET.test(k) || p.h < KNEE ? { ...p, solid: undefined } : { ...p, hull: outline(p.solid) }])) as Record<string, Piece>;
+/** A building of our own, as tools/forge/buildings.ts worked it out: flat faces [sheet, glows, light, shade, two of its direction, four corners, four places on the sheet], roofs the game finishes, what it blocks, its lights and its chimneys. */
+export interface Building { q: number[][]; roofs?: { r: number[]; h: number; roof: number; ridge: 'x' | 'z'; rt: string; kind?: number; attic?: 0 | 1; ov?: number }[]; solid: number[][]; h: number; lamps?: (number | string)[][]; r: [number, number, number, number]; smoke?: number[][]; spin?: [string, number, number, number] }
+export const BUILDS = B.all as unknown as Record<string, Building>, BUILD_NAMES = B.names as string[];
+/** The sheets that hold a region's pieces. */
+export const SHEETS = (region: string) => (region === 'errands' ? ['objects'] : ['landmarks', 'objects', 'motion', ...(region === 'orchard' ? ['built'] : [])]).map(k => `scene-${region}-${k}`);
+export const REGION_KEYS = ['hearth-quay', 'orchard', 'foundry', 'archive', 'crown-tower', 'wilds', 'errands'];
+/** Which regions' pieces something uses, and so which sheets have to be there before it shows. */
+export const regionsIn = (props: [string, ...unknown[]][]): string[] => { const used = new Set(props.filter(p => PIECES[p[0]]).map(p => p[0].split('/')[0])); return REGION_KEYS.filter(k => used.has(k)); };

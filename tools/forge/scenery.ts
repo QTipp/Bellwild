@@ -8,7 +8,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { Img } from './core.ts';
 import { loadPNG } from './png.ts';
 import type { PropCel } from './props.ts';
-import { FH, FW, MX, MY, PER, WH, WW } from './tiles.ts';
+import { FW, MX, MY, PER, WH, WW } from './tiles.ts';
 
 export const PACK = 'art/scenery/', EXTRA = 'art/scenery-extra/';
 export interface Region { act: number; folder: string; name: string; floor?: string; wall?: string; names?: Record<string, string>; kit?: string }
@@ -55,16 +55,12 @@ export const kits = () => REGIONS.filter(r => r.kit).map(r => ({ kit: r.kit!, ce
 function pick(im: Img, xs: number[], ys: number[]) { const w = (v: number, n: number) => ((Math.floor(v) % n) + n) % n, P: number[][] = [], m = [0, 0, 0]; for (let i = 0; i < xs.length; i++) { const k = (w(ys[i], im.h) * im.w + w(xs[i], im.w)) * 4, p = [im.d[k], im.d[k + 1], im.d[k + 2]]; P.push(p); for (let c = 0; c < 3; c++) m[c] += p[c] / xs.length; } let best = P[0], d = 1e9; for (const p of P) { const e = (p[0] - m[0]) ** 2 + (p[1] - m[1]) ** 2 + (p[2] - m[2]) ** 2; if (e < d) { d = e; best = p; } } return best; }
 const paint = (w: number, h: number, f: (i: number, j: number) => number[]) => { const o = new Img(w, h); for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) { const c = f(i, j), k = (j * w + i) * 4; o.d[k] = c[0]; o.d[k + 1] = c[1]; o.d[k + 2] = c[2]; o.d[k + 3] = 255; } return o; };
 /** A top-down texture, 4 m across, laid on the 2:1 ground grid. */
-export const lay = (t: Img) => paint(FW, FH, (i, j) => { const xs: number[] = [], ys: number[] = []; for (const a of [0.25, 0.75]) for (const b of [0.17, 0.5, 0.83]) { const X = (i + a) / MX, Y = (j + b) / MY; xs.push((X + Y) / 2 / PER * t.w); ys.push((Y - X) / 2 / PER * t.h); } return pick(t, xs, ys); });
+export const lay = (t: Img, my = MY) => paint(FW, my * 8, (i, j) => { const xs: number[] = [], ys: number[] = []; for (const a of [0.25, 0.75]) for (const b of [0.17, 0.5, 0.83]) { const X = (i + a) / MX, Y = (j + b) / my; xs.push((X + Y) / 2 / PER * t.w); ys.push((Y - X) / 2 / PER * t.h); } return pick(t, xs, ys); });
 /** A front-view texture, 12 m by 5 m, at the game's own wall scale. */
 export const hang = (t: Img) => paint(WW, WH, (i, j) => { const xs: number[] = [], ys: number[] = []; for (const a of [0.25, 0.75]) for (const b of [0.25, 0.75]) { xs.push((i + a) / WW * t.w); ys.push((j + b) / WH * t.h); } return pick(t, xs, ys); });
-export function surfaces(): { floor: Record<string, Img>; wall: Record<string, Img>; from: string[] } {
-  const floor: Record<string, Img> = {}, wall: Record<string, Img> = {}, from: string[] = [], add = (kind: 'floor' | 'wall', layer: string, f: string) => { if (!existsSync(f)) return; const im = loadPNG(f), [w, h] = kind === 'floor' ? [512, 512] : [1024, 512]; if (im.w !== w || im.h !== h) throw new Error(`${f} should be ${w} x ${h}, not ${im.w} x ${im.h}`); if (kind === 'floor') floor[layer] = lay(im); else wall[layer] = hang(im); from.push(`${kind} ${layer} (${f})`); };
+export function surfaces(my = MY): { floor: Record<string, Img>; wall: Record<string, Img>; from: string[] } {
+  const floor: Record<string, Img> = {}, wall: Record<string, Img> = {}, from: string[] = [], add = (kind: 'floor' | 'wall', layer: string, f: string) => { if (!existsSync(f)) return; const im = loadPNG(f), [w, h] = kind === 'floor' ? [512, 512] : [1024, 512]; if (im.w !== w || im.h !== h) throw new Error(`${f} should be ${w} x ${h}, not ${im.w} x ${im.h}`); if (kind === 'floor') floor[layer] = lay(im, my); else wall[layer] = hang(im); from.push(`${kind} ${layer} (${f})`); };
   for (const r of REGIONS) { const j = frames(r); if (!j) continue; if (r.floor) add('floor', r.floor, `${PACK}${r.folder}/${j.textures.floor.file}`); if (r.wall) add('wall', r.wall, `${PACK}${r.folder}/${j.textures.wall.file}`); }
   if (existsSync(EXTRA)) for (const f of readdirSync(EXTRA)) { const m = f.match(/^(floor|wall)-(\w+)\.png$/); if (m) add(m[1] as 'floor' | 'wall', m[2], EXTRA + f); }
   return { floor, wall, from };
 }
-/** Eight shades from a region's supplied floor, dark to light, with its middle tone fourth. */
-export function shades(act: number): number[] | undefined { const r = REGIONS.find(q => q.act === act && q.floor), j = r && frames(r); if (!r || !j) return undefined; const im = loadPNG(`${PACK}${r.folder}/${j.textures.floor.file}`), px: number[][] = []; for (let i = 0; i < im.d.length; i += 4) px.push([im.d[i], im.d[i + 1], im.d[i + 2]]); const l = (p: number[]) => p[0] * 0.3 + p[1] * 0.59 + p[2] * 0.11; px.sort((a, b) => l(a) - l(b)); const mean = (q: number) => { const k = Math.min(px.length - 1, Math.floor(px.length * q)), a = Math.max(0, k - 900), b = Math.min(px.length, k + 900), m = [0, 0, 0]; for (let i = a; i < b; i++) for (let c = 0; c < 3; c++) m[c] += px[i][c] / (b - a); return m; }, mid = mean(0.5), up = (v: number) => Math.max(0, Math.min(255, Math.round(v)));
-  // spread the shades a little, so neighbouring stones stay apart at arena size
-  return [0.02, 0.1, 0.28, 0.5, 0.72, 0.87, 0.95, 0.99].map((q, i) => { const m = mean(q), k = i > 1 ? 1.7 : 1, c = m.map((v, n) => up(mid[n] + (v - mid[n]) * k)); return (c[0] << 16) | (c[1] << 8) | c[2]; }); }

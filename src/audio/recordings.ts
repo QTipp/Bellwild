@@ -1,4 +1,5 @@
 import { bytes } from '../render/assets.ts';
+import { Beat, HUNT } from './layers.ts';
 
 // The score can share a recording between cues. Switching from the title to
 // the opening or from one room to the next should leave the phrase intact.
@@ -8,7 +9,16 @@ const scores: Record<string,string> = {
   tower:'crown', bell:'hunt', home:'home'
 };
 const effects = ['bell','arc','slash','smash','clang','sole1','sole2','sole3','lock','coin','light'];
-type Playing={name:string; source:AudioBufferSourceNode; gain:GainNode};
+type Playing={name:string; source:AudioBufferSourceNode; gain:GainNode; tone?:BiquadFilterNode; beat?:Beat};
+/** Browsers can leave a few hundredths of a second of silence at the front of an MP3. Listening for the first drum says how much. */
+function late(b:AudioBuffer){
+  const d=b.getChannelData(0),sr=b.sampleRate,k=1-Math.exp(-2*Math.PI*160/sr),m=1-Math.exp(-1/(sr*.004)),env:number[]=[];
+  let y=0,e=0;
+  for(let i=0;i<sr&&i<d.length;i++){y+=(d[i]-y)*k;e+=(y*y-e)*m;if(i%32===0)env.push(Math.sqrt(e))}
+  let best=0,at=HUNT.drum;
+  for(let i=Math.floor(.5*sr/32);i+8<env.length&&i<.95*sr/32;i++)if(env[i+8]-env[i]>best){best=env[i+8]-env[i];at=i*32/sr}
+  return Math.abs(at-HUNT.drum)<.08?at-HUNT.drum:0;
+}
 export class Recordings {
   private ctx:AudioContext;
   private music:GainNode;
@@ -20,6 +30,14 @@ export class Recordings {
   private gate:GainNode;
   fallback=false;
   get name(){return this.current?.name}
+  /** The boss recording's own beat, while it plays. */
+  get beat(){return this.current?.beat}
+  /** How near the boss music sounds: behind a door until the fight begins, then wide open. */
+  near(open:boolean,at:number){
+    this.current?.tone?.frequency.setTargetAtTime(open?18000:620,at,open?.05:.35);
+  }
+  /** The recording and everything counted on it, faster or slower from this beat. */
+  speed(at:number,rate:number){const q=this.current;if(!q?.beat||q.beat.rate===rate)return;q.source.playbackRate.setValueAtTime(rate,at);q.beat.turn(at,rate)}
   constructor(ctx:AudioContext,music:GainNode,fx:GainNode){
     this.ctx=ctx;this.music=music;this.fx=fx;
     this.gate=ctx.createGain();this.gate.connect(this.music);
@@ -34,7 +52,7 @@ export class Recordings {
     this.current=undefined;
     const t=this.ctx.currentTime, g=old.gain.gain;
     g.cancelScheduledValues(t);g.setValueAtTime(g.value,t);g.linearRampToValueAtTime(0,t+.65);
-    old.source.onended=()=>{old.source.disconnect();old.gain.disconnect()};
+    old.source.onended=()=>{old.source.disconnect();old.tone?.disconnect();old.gain.disconnect()};
     old.source.stop(t+.7);
   }
   async play(cue:string){
@@ -44,9 +62,14 @@ export class Recordings {
     try{
       const b=await this.decode(key+'.mp3');if(token!==this.pending)return;
       const c=this.ctx, src=c.createBufferSource(), fade=c.createGain();
-      src.buffer=b;src.loop=true;src.connect(fade).connect(this.gate);
-      const t=c.currentTime;fade.gain.setValueAtTime(0,t);fade.gain.linearRampToValueAtTime(1.32,t+.7);
-      this.release();src.start(t);this.current={name:key,source:src,gain:fade};
+      const t=c.currentTime, next:Playing={name:key,source:src,gain:fade};
+      src.buffer=b;src.loop=true;
+      if(key==='hunt'){
+        const f=next.tone=c.createBiquadFilter();f.type='lowpass';f.Q.value=.4;f.frequency.value=620;
+        next.beat=new Beat(t,b.duration,late(b));src.connect(f).connect(fade).connect(this.gate);
+      }else src.connect(fade).connect(this.gate);
+      fade.gain.setValueAtTime(0,t);fade.gain.linearRampToValueAtTime(1.32,t+.7);
+      this.release();src.start(t);this.current=next;
     }catch{
       if(token===this.pending){this.release();this.fallback=true}
     }

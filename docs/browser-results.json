@@ -1,296 +1,468 @@
 {
  "runs": {
   "layout": {
-   "build": "b293e5301e16",
-   "date": "2027-01-01T10:40:06.923Z",
+   "build": "1c3ca46afee1",
+   "date": "2027-01-02T13:20:39.664Z",
    "rows": [
     {
      "name": "667×375: every menu and control fits",
      "ok": true,
-     "ms": 6647,
-     "note": "29 menus, 117 buttons"
+     "ms": 12542,
+     "note": "33 menus, 247 buttons"
     },
     {
      "name": "667×375, large text: every menu and control fits",
      "ok": true,
-     "ms": 6757,
-     "note": "29 menus, 116 buttons"
+     "ms": 11343,
+     "note": "33 menus, 241 buttons"
     },
     {
      "name": "844×390: every menu and control fits",
      "ok": true,
-     "ms": 7410,
-     "note": "29 menus, 124 buttons"
+     "ms": 13106,
+     "note": "33 menus, 252 buttons"
     },
     {
      "name": "844×390, large text: every menu and control fits",
      "ok": true,
-     "ms": 7457,
-     "note": "29 menus, 120 buttons"
+     "ms": 13490,
+     "note": "33 menus, 247 buttons"
     },
     {
      "name": "932×430: every menu and control fits",
      "ok": true,
-     "ms": 7380,
-     "note": "29 menus, 129 buttons"
+     "ms": 13517,
+     "note": "33 menus, 259 buttons"
     },
     {
      "name": "932×430, large text: every menu and control fits",
      "ok": true,
-     "ms": 7675,
-     "note": "29 menus, 128 buttons"
+     "ms": 13386,
+     "note": "33 menus, 258 buttons"
+    },
+    {
+     "name": "814×352: every menu and control fits",
+     "ok": true,
+     "ms": 14055,
+     "note": "33 menus, 248 buttons"
+    },
+    {
+     "name": "814×352, large text: every menu and control fits",
+     "ok": true,
+     "ms": 14926,
+     "note": "33 menus, 246 buttons"
+    },
+    {
+     "name": "734×315: every menu and control fits",
+     "ok": true,
+     "ms": 15419,
+     "note": "33 menus, 238 buttons"
+    },
+    {
+     "name": "734×315, large text: every menu and control fits",
+     "ok": true,
+     "ms": 14996,
+     "note": "33 menus, 235 buttons"
     },
     {
      "name": "390×844, laid on its side: every menu and control fits",
      "ok": true,
-     "ms": 7746,
-     "note": "29 menus, 132 buttons"
+     "ms": 14094,
+     "note": "33 menus, 252 buttons"
     }
    ]
   },
   "dialogue": {
-   "build": "b293e5301e16",
-   "date": "2027-01-01T10:41:57.718Z",
+   "build": "1c3ca46afee1",
+   "date": "2027-01-02T13:31:26.014Z",
    "rows": [
     {
      "name": "talk, decline, make a promise, check the journal, reload and hear from Pell",
      "ok": true,
-     "ms": 3189,
-     "note": "Large text, 667×375, Sera. Quest, Journal, Pell, Kit, shop and hatch verified."
+     "ms": 4071,
+     "note": "Large text, 667×375, Sera. Quest, Journal, Pell, Kit, forge and hatch verified."
     }
    ]
   },
   "art": {
-   "build": "b293e5301e16",
-   "date": "2027-01-01T10:35:52.363Z",
+   "build": "1c3ca46afee1",
+   "date": "2027-01-02T13:40:32.447Z",
    "rows": [
     {
      "name": "No character is cut by the floor, in any frame of any animation",
      "ok": true,
-     "ms": 30139,
-     "note": "6732 frames on 142 sheets, every pixel showing"
+     "ms": 296584,
+     "note": "27600 frames on 394 sheets, every pixel showing"
+    },
+    {
+     "name": "No drawing made for the game is cut by the edge of its own cell",
+     "ok": true,
+     "ms": 37483,
+     "note": "20760 drawings of enemies and 132 icons, each with clear space all round"
     },
     {
      "name": "No scenery is cut by the floor, in any room",
      "ok": true,
-     "ms": 9241,
-     "note": "101 different pieces from 985 placed in 25 rooms"
+     "ms": 94550,
+     "note": "429 different pieces from 5183 placed on six maps, and 272 drawings of the ones that move"
     },
     {
      "name": "Nothing stands in front of a hero as she arrives, in any room",
      "ok": true,
-     "ms": 14243,
+     "ms": 94576,
      "note": "27 rooms, never less than 100% of her showing"
     }
    ]
   },
   "motion": {
-   "build": "b293e5301e16",
-   "date": "2027-01-01T10:39:15.848Z",
+   "build": "1c3ca46afee1",
+   "date": "2027-01-02T13:14:16.201Z",
    "rows": [
     {
      "name": "All four heroes run, strike, use both skills and dodge in all eight directions",
      "ok": true,
-     "ms": 139332,
+     "ms": 191058,
      "note": "160 moves seen on screen"
     },
     {
      "name": "Running any way, she holds still on the screen: the camera and her pixels move as one",
      "ok": true,
-     "ms": 14403,
-     "note": "at most 0.02 of a pixel between pictures"
+     "ms": 28160,
+     "note": "at most 0.03 of a pixel between pictures"
+    },
+    {
+     "name": "Pip runs all eight ways, leaps in to bite, scratches what is beside him, and still sleeps",
+     "ok": true,
+     "ms": 57074,
+     "note": "1,1 s  0,1 sw  -1,1 w  -1,0 nw  -1,-1 n  0,-1 ne  1,-1 e  1,0 se"
     },
     {
      "name": "Mara gestures while she speaks, then listens; everyone else waits",
      "ok": true,
-     "ms": 10640
+     "ms": 26074
     },
     {
      "name": "Townsfolk with no fixed place stroll; everyone at a counter stays put",
      "ok": true,
-     "ms": 12659,
+     "ms": 14626,
      "note": "both townsfolk walked"
     },
     {
      "name": "Every room loads the people it needs before it shows them, and lets the last room’s go",
      "ok": true,
-     "ms": 12868,
-     "note": "most 45 MB (quay), slowest load 610 ms here"
+     "ms": 35896,
+     "note": "most 59 MB (court), slowest load 3653 ms here"
     },
     {
      "name": "On a phone six times slower the same fight plays, with whole moves and nothing missed",
      "ok": true,
-     "ms": 13580,
-     "note": "8 pictures a second, 7 of 7 swings landed"
+     "ms": 17197,
+     "note": "5 pictures a second, 8 of 8 swings landed"
     }
    ]
   },
   "controls": {
-   "build": "b293e5301e16",
-   "date": "2027-01-01T10:41:17.412Z",
+   "build": "1c3ca46afee1",
+   "date": "2027-01-02T13:24:01.237Z",
    "rows": [
+    {
+     "name": "attack, skill, finisher and dodge are on screen wherever she is, whichever way the phone is held, and work in town too",
+     "ok": true,
+     "ms": 60249,
+     "note": "844×390, 667×375, 390×760"
+    },
     {
      "name": "move while aiming a skill, and it lands where the thumb pointed",
      "ok": true,
-     "ms": 7947
+     "ms": 12599
     },
     {
      "name": "drag back to cancel: no cast and no cooldown",
      "ok": true,
-     "ms": 6620
+     "ms": 11230
     },
     {
      "name": "swapping fingers never leaves a control stuck",
      "ok": true,
-     "ms": 17133
+     "ms": 22296
     },
     {
      "name": "leaving the app in the middle of a dodge pauses, forgets the fingers and casts nothing",
      "ok": true,
-     "ms": 10251
+     "ms": 14601
+    },
+    {
+     "name": "losing the focus for a moment, as a page inside an app does all the time, neither pauses nor lets go of a finger",
+     "ok": true,
+     "ms": 8843
+    },
+    {
+     "name": "going somewhere else shows the chart, the name of the place and a bar that only fills up, and then makes way by itself",
+     "ok": true,
+     "ms": 7348,
+     "note": "16 looks"
+    },
+    {
+     "name": "nothing that opens on a tap has to wait for its picture: maps, portraits, pages and faces are all there already",
+     "ok": true,
+     "ms": 16151,
+     "note": "21 pages and nothing fetched"
+    },
+    {
+     "name": "the sprite viewer shows whoever is picked, whole, on a small phone, and has a way out",
+     "ok": true,
+     "ms": 4034
     },
     {
      "name": "portrait pauses behind a hint and turning back resumes safely",
      "ok": true,
-     "ms": 4928
+     "ms": 8182
     },
     {
      "name": "a phone that won’t turn can play sideways: stick, buttons and aiming all follow",
      "ok": true,
-     "ms": 10597
+     "ms": 14560
     },
     {
-     "name": "a double tap buys one hammer",
+     "name": "a double tap at the forge pays once, and so does one on the counter",
      "ok": true,
-     "ms": 4476
+     "ms": 6895
     },
     {
      "name": "attack toggle, left-handed layout and large text",
      "ok": true,
-     "ms": 8533
+     "ms": 12068
     }
    ]
   },
   "offline": {
-   "build": "b293e5301e16",
-   "date": "2027-01-01T10:41:30.961Z",
+   "build": "1c3ca46afee1",
+   "date": "2027-01-02T13:29:49.323Z",
    "rows": [
     {
      "name": "the installed site starts a new journey with the network and the server gone",
      "ok": true,
-     "ms": 5422,
-     "note": "227 files stored on the first visit"
+     "ms": 36224,
+     "note": "423 files stored on the first visit"
     },
     {
      "name": "the single file opens from disk, plays, saves and continues",
      "ok": true,
-     "ms": 5365,
-     "note": "46.9 MB"
+     "ms": 19469,
+     "note": "198.0 MB"
     },
     {
      "name": "blocked storage still plays, and says so",
      "ok": true,
-     "ms": 2760
+     "ms": 9916
     }
    ]
   },
   "recordings": {
-   "build": "b293e5301e16",
-   "date": "2027-01-01T10:41:35.338Z",
+   "build": "1c3ca46afee1",
+   "date": "2027-01-02T13:30:56.218Z",
    "rows": [
+    {
+     "name": "the boss music builds with every phase, and lets go when she falls or the boss does",
+     "ok": true,
+     "ms": 57231,
+     "note": "loudness 0.037, 0.049, 0.072 in phases 1, 2 and 3"
+    },
     {
      "name": "the score and sound effects decode on mobile web",
      "ok": true,
-     "ms": 2107,
+     "ms": 2906,
      "note": "home, quay, wild, forge, abyss, crown, hunt and 11 effects"
     },
     {
      "name": "the score and sound effects decode offline",
      "ok": true,
-     "ms": 2268,
+     "ms": 4445,
      "note": "home, quay, wild, forge, abyss, crown, hunt and 11 effects"
     }
    ]
   },
   "opening": {
-   "build": "b293e5301e16",
-   "date": "2027-01-01T10:41:54.528Z",
+   "build": "1c3ca46afee1",
+   "date": "2027-01-02T13:31:19.644Z",
    "rows": [
     {
-     "name": "the complete prologue leads into Hearth Quay with the selected hero",
+     "name": "the complete prologue leads on to Harbour Lane with the selected hero",
      "ok": true,
-     "ms": 19188,
-     "note": "Four illustrations, five captions, Ren in Hearth Quay"
+     "ms": 21051,
+     "note": "Four illustrations, five captions, Ren on Harbour Lane"
     }
    ]
   },
   "story": {
-   "build": "b293e5301e16",
-   "date": "2027-01-01T11:04:38.854Z",
+   "build": "1c3ca46afee1",
+   "date": "2027-01-02T14:09:57.183Z",
    "rows": [
     {
      "name": "the first defeat plays the good side of the loaf, then restarts the room at full health",
      "ok": true,
-     "ms": 31040
+     "ms": 57380
     },
     {
-     "name": "pack, locks, loft and memory cases by touch",
+     "name": "the bag, keepsakes, memories and the loft by touch",
      "ok": true,
-     "ms": 30050
+     "ms": 116471
     },
     {
      "name": "Ada: the whole story, every ending, credits and album",
-     "ok": true,
-     "ms": 857997,
-     "note": "348 real taps, 18 minutes of game time, level 20, 1511 crowns"
+     "ok": false,
+     "ms": 134357,
+     "note": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'at')\n    at eval (eval at evaluate (:311:30), <anonymous>:1:495)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n{\"room\":\"court\",\"mode\":\"play\",\"busy\":false,\"open\":false,\"near\":\"find:485\",\"at\":[\"79.3\",\"68.4\",\"idle\"],\"cleared\":true,\"left\":[],\"objective\":\"Return the stamp to Mara\"}"
     },
     {
      "name": "Kit: a new save, title to the changed bakery, closed and reopened",
-     "ok": true,
-     "ms": 82441,
-     "note": "32 real taps"
+     "ok": false,
+     "ms": 147814,
+     "note": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'at')\n    at eval (eval at evaluate (:311:30), <anonymous>:1:495)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n{\"room\":\"court\",\"mode\":\"play\",\"busy\":false,\"open\":false,\"near\":\"find:881\",\"at\":[\"81.0\",\"70.0\",\"idle\"],\"cleared\":true,\"left\":[],\"objective\":\"Return the stamp to Mara\"}"
     },
     {
      "name": "Sera: a new save, title to the waiting bakery, closed and reopened",
      "ok": true,
-     "ms": 91290,
-     "note": "34 real taps"
+     "ms": 298344,
+     "note": "23 real taps"
     },
     {
      "name": "Ren: a new save, title to the waiting bakery, closed and reopened",
      "ok": true,
-     "ms": 89182,
-     "note": "32 real taps"
+     "ms": 305830,
+     "note": "23 real taps"
     }
    ]
   },
   "profile": {
-   "build": "b293e5301e16",
-   "date": "2027-01-01T11:05:42.010Z",
+   "build": "1c3ca46afee1",
+   "date": "2027-01-02T13:28:41.290Z",
    "rows": [
     {
      "name": "a busy archive room for a minute, nine enemies at once",
      "ok": true,
-     "ms": 63152,
+     "ms": 66454,
      "data": {
       "room": "index1",
       "seconds": 60,
       "gpu": "ANGLE (Mesa, Vulkan 1.4.354 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)",
-      "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+      "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
       "cores": 2,
-      "frames": 796,
-      "median": 66.69999999999709,
-      "p95": 116.60000000000036,
-      "worst": 133.3000000000029,
-      "sim": 0.43530150753944347,
-      "draw": 0.703768844219292,
+      "frames": 486,
+      "median": 116.80000000000291,
+      "p95": 150.09999999999854,
+      "worst": 183.3000000000029,
+      "sim": 1.7549382716076212,
+      "draw": 2.7681069958795996,
       "tier": 2,
       "target": "1598×738",
-      "foes": 9,
-      "dead": 8,
-      "heapStartMB": 5.472377777099609,
-      "heapEndMB": 10.208229064941406
+      "foes": 48,
+      "dead": 18,
+      "heapStartMB": 18.651805877685547,
+      "heapEndMB": 22.333263397216797
      }
+    }
+   ]
+  },
+  "loops": {
+   "build": "1c3ca46afee1",
+   "date": "2027-01-02T13:36:40.113Z",
+   "rows": [
+    {
+     "name": "Every moving piece in every room plays whole drawings, forward, at its own rate, and never leaves its spot",
+     "ok": true,
+     "ms": 57384,
+     "note": "281 moving pieces on 7 maps"
+    },
+    {
+     "name": "A desk is still until it is lit, and a furnace burns until its valve turns",
+     "ok": true,
+     "ms": 21887,
+     "note": "3 desks and 2 furnaces"
+    },
+    {
+     "name": "A hero behind a moving piece shows just as well as behind the still one",
+     "ok": true,
+     "ms": 136745,
+     "note": "lantern_iron 94%, banner_red 80%, gear_up 95%, furnace 53%, lamp_brass 91%, candles_tall 98%, lantern_tassel 86%, banner_green 96%, candelabra 88%, brazier_gold 89%, clockwork 89%"
+    },
+    {
+     "name": "Each region loads only its own loops, and they stay small",
+     "ok": true,
+     "ms": 32171,
+     "note": "23.5 MB with every region visited"
+    },
+    {
+     "name": "If the loop sheets can’t load, the still scenery is drawn and the room opens as usual",
+     "ok": true,
+     "ms": 63516,
+     "note": "280 pieces standing still in three rooms"
+    }
+   ]
+  },
+  "lane": {
+   "build": "1c3ca46afee1",
+   "date": "2027-01-02T13:27:32.425Z",
+   "rows": [
+    {
+     "name": "Ada walks in with both thumbs, and the next story may skip it",
+     "ok": true,
+     "ms": 114005,
+     "note": "81 s at six tenths of the speed; 1 dodges, 3 braces, 1 peals"
+    },
+    {
+     "name": "Sera does the same left-handed on a small phone",
+     "ok": true,
+     "ms": 94891,
+     "note": "78 s; 1 dodges, 1 pools, 1 flares"
+    }
+   ]
+  },
+  "maps": {
+   "build": "1c3ca46afee1",
+   "date": "2027-01-02T13:43:52.054Z",
+   "rows": [
+    {
+     "name": "the chart names only what she has found, and picking a region takes her nowhere",
+     "ok": true,
+     "ms": 76546,
+     "note": "5 regions, 1 open, nothing changed"
+    },
+    {
+     "name": "a finger moves the chart, two pinch it, and a pull that starts on a name doesn’t pick it",
+     "ok": true,
+     "ms": 143044,
+     "note": "814×352: 389, 756, 1134, 1672; 390×844: 446, 782, 1173, 1720"
+    },
+    {
+     "name": "814×352: in all five regions every name has room of its own",
+     "ok": true,
+     "ms": 106616,
+     "note": "107 names"
+    },
+    {
+     "name": "734×315, large text: in all five regions every name has room of its own",
+     "ok": true,
+     "ms": 102653,
+     "note": "104 names"
+    }
+   ]
+  },
+  "errands": {
+   "build": "1c3ca46afee1",
+   "date": "2027-01-02T13:52:14.649Z",
+   "rows": [
+    {
+     "name": "a favour from the first word to the keepsake, with the arrow and the journal keeping up",
+     "ok": true,
+     "ms": 71310,
+     "note": "asked, solved, decided, kept"
+    },
+    {
+     "name": "every riddle fits two sizes of phone and can be solved with a thumb",
+     "ok": true,
+     "ms": 428702,
+     "note": "36 riddles of 10 kinds"
     }
    ]
   }

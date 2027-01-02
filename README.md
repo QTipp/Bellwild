@@ -1,13 +1,15 @@
 # Bellwild
 
-An offline, landscape action RPG for two thumbs. Four heroes, four regions, three endings.
+An offline, landscape action RPG for two thumbs. Four heroes, a harbour town and four regions beyond it, twenty chapters, 46 optional quests, 40 bosses and three endings.
 Built with HTML5, TypeScript and its own small WebGL2 renderer, bundled locally. It has no runtime dependencies and never uses the network while you play.
+
+**Drawing for Bellwild?** Start with [docs/FOR_ASTRA.md](docs/FOR_ASTRA.md). It says where every sheet is and which ones to send again.
 
 ## Play it now
 
-**On a computer.** Open `dist/bellwild-offline.html` in Chrome, Edge, Safari or Firefox. That one file is the whole game.
+**On a computer.** Unzip `Bellwild-Play.zip` and open `Bellwild.html` in Chrome, Edge, Safari or Firefox. That one file is the whole game. It is too large for GitHub, so to make your own run `npm ci` and `npm run build`, then open `dist/bellwild-offline.html`.
 
-**On your phone, over your own Wi-Fi.** You need Node 22.18 or later on a computer.
+**On your phone, over your own Wi-Fi.** You need Node 22.18 or later on a computer. (The project ZIP comes without `dist/`, so build it first.)
 
 1. In this folder, run `node tools/serve.mjs`
 2. Open the "On your phone" address it prints, using Safari on iPhone or Chrome on Android
@@ -15,13 +17,18 @@ Built with HTML5, TypeScript and its own small WebGL2 renderer, bundled locally.
 
 This route needs the computer to stay on, because phones only allow offline storage on secure (https) addresses.
 
-**On your phone, offline.** Put the contents of `dist/web` on any https host, such as GitHub Pages, Netlify or your own site. Open it once, then use Add to Home Screen. After that first visit it runs with no connection.
+**On your phone, from GitHub Pages.** This repository is ready for it.
 
-If this folder is a GitHub repository, GitHub Pages can do that for you. In the repository's Settings, open Pages, pick the `main` branch and the root folder, and save. A few minutes later the game is at `https://YOUR-NAME.github.io/Bellwild/dist/web/`.
+1. In the repository, open Settings, then Pages
+2. Under "Build and deployment", leave the source as "Deploy from a branch"
+3. Pick the `main` branch and the `/ (root)` folder, then press Save
+4. Wait a few minutes, then open `https://YOUR-NAME.github.io/Bellwild/`
+
+On the phone, use Add to Home Screen to play it full screen. Anyone who has the address can play it. Any other https host works too: give it the contents of `dist/web`.
 
 ## Working on the source
 
-Start with [CLAUDE-HANDOFF.md](CLAUDE-HANDOFF.md). It explains the newest revision: the dialogue and its choices, the illustrated opening, the recorded score, the menus, and the new bridges and dials. It was written for a source-only ZIP. This repository also holds the built game in `dist/`, so you only need to build after a change. Use Node 22.18+ or Node 24:
+Start with [CLAUDE-HANDOFF.md](CLAUDE-HANDOFF.md). It explains the newest revision first: the regions, the optional bosses and the campaign. Then the joined zones and packs, tempering, the interface, the dialogue, the opening and the score. On GitHub the built game is in `dist/`, so there you only need to build after a change. Use Node 22.18+ or Node 24:
 
 ```sh
 npm ci
@@ -38,6 +45,8 @@ npm run all
 | Finisher | Same, once three pips are lit | L |
 | Dodge | Tap. Always free | Space |
 | Talk, open, travel | Tap the gold button | E or Enter |
+| Map | Tap the round map | M |
+| Satchel | Tap your portrait | I |
 | Pause | Top right | Esc or P |
 
 Settings has aim assist, tap-to-keep-attacking, a left-handed layout, large text, extra hazard shapes, sound captions, and switches for flashes, shake, vibration and market chatter.
@@ -46,15 +55,15 @@ Settings has aim assist, tap-to-keep-attacking, a left-handed layout, large text
 
 | | |
 | --- | --- |
-| `dist/` | The built game: `web/` (installable) and `bellwild-offline.html` (one file) |
+| `dist/` | The built game. `web/` is the installable one, and `bellwild-offline.html` is the same thing in one file. GitHub has only `web/`, and the project ZIP has neither |
 | `src/sim/` | The rules and fights. No screen code, so tests can play it |
 | `src/render/`, `src/ui/`, `src/input/`, `src/audio/`, `src/save/` | Drawing, menus, touch, sound and saves |
 | `src/data/` | **Everything you can edit**: heroes, talents, items, enemies, rooms, story and tuning |
-| `art/` | Supplied animations, footwork, scenery and paintings, untouched, with checksums |
-| `assets/` | Runtime scenery, interface images, fonts, prologue art, score and effects. Character sheets are copied straight from `art/animations` and `art/footwork` |
-| `tools/` | Art, build and serve scripts |
+| `art/` | Supplied artwork, untouched, with checksums: animations, footwork, scenery, the overhaul (`redraw/`), the five regions (`world/`), the bestiary and the notes that came with the newest enemies (`pixel-sprites/`) |
+| `assets/` | Runtime scenery, interface images, fonts, prologue art, score and effects. Character sheets are copied straight from `art/` |
+| `tools/` | Art, build and serve scripts. `tools/places` is the world set out by hand, `tools/dress.ts` checks and writes it, `tools/fill.ts` lays out side paths and packs, and `tools/forge` holds what was drawn for the game |
 | `tests/` | The test suites |
-| `docs/` | Playthrough, decisions, test results, artwork still needed, credits |
+| `docs/` | Playthrough, [every quest with its answers](docs/QUESTS.md), decisions, test results, credits and the artwork |
 
 ## Change something and rebuild
 
@@ -68,10 +77,10 @@ npm test         # rules, fights, rooms and whole campaigns
 npm run test:touch   # browser tests; needs Playwright and Chrome
 ```
 
-`npm run all` runs the check, the build and the main tests. The `dist/` folder is already built, so you only need this after a change.
+`npm run all` runs the check, the build and the main tests.
 
 To watch any character in any clip and direction, open the game with `#lab` at the end of its address. When each move takes effect is in `src/data/animations.json`.
 
-To place a piece of scenery, add a line to `props` in a room: its name, then x and z in metres. Foundry, archive and tower pieces use the short names in `tools/forge/scenery.ts`. Orchard and quay pieces use their own, such as `["orchard/ivy-arch", 12, 14]` or `["quay/bench", 9, 20]`. The game loads those sheets only for rooms that use them.
+To place a piece of scenery, add a line to `put` in one of the files in `tools/places`, such as `['apple-ladder', 60.2, 131.4]`, then run `node tools/dress.ts`. It says so if the piece stands on nothing, blocks a path or sits in a boss's ring. Coordinates are metres on the joined map. To change what a quest says, where it is or how its riddle works, edit `src/data/quests.json`.
 
-Useful places to start: `src/data/tuning.json` for damage, prices and drop rates, `src/data/enemies.json` for warnings and health, `src/data/story.json` for quests and story scenes, `src/sim/conversations.ts` for everyone’s topics and promises, and `src/data/rooms*.json` for maps.
+Useful places to start: `src/data/tuning.json` for damage and drop rates, `src/data/items.json` for tempering, keepsakes, finds and bags, `src/data/enemies.json` for warnings and health, `src/data/story.json` for the story's scenes, `src/data/quests.json` for the optional quests, `src/sim/conversations.ts` for everyone’s topics and promises, `src/data/rooms*.json` for the areas, and `src/data/zones.json` for how they join. `src/data/fill.json` is written by `node tools/fill.ts`, so change the tool rather than the file.

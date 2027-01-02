@@ -17,7 +17,7 @@ export const turn = (from: number, to: number, max: number) => { const d = wrap(
 export const dist = (ax: number, az: number, bx: number, bz: number) => Math.hypot(ax - bx, az - bz);
 
 export type Shape =
-  | { k: 'arc'; x: number; z: number; a: number; r: number; half: number }
+  | { k: 'arc'; x: number; z: number; a: number; r: number; half: number; /** a hollow middle: nearer than this is safe. With `half` all the way round it is a band */ r0?: number }
   | { k: 'circle'; x: number; z: number; r: number }
   | { k: 'lane'; x: number; z: number; a: number; len: number; w: number }
   | { k: 'ring'; x: number; z: number; r: number; w: number; gaps: { a: number; half: number }[] };
@@ -26,7 +26,7 @@ export type Shape =
 export function inShape(s: Shape, px: number, pz: number, pad = 0): boolean {
   const dx = px - s.x, dz = pz - s.z, d = Math.hypot(dx, dz);
   if (s.k === 'circle') return d <= s.r + pad;
-  if (s.k === 'arc') { if (d > s.r + pad) return false; if (d <= Math.max(0.35, pad)) return true; return Math.abs(wrap(Math.atan2(dz, dx) - s.a)) <= s.half + (pad ? Math.asin(Math.min(1, pad / d)) : 0); }
+  if (s.k === 'arc') { if (d > s.r + pad) return false; if (s.r0) { if (d < s.r0 - pad) return false; } else if (d <= Math.max(0.35, pad)) return true; if (s.half >= Math.PI) return true; return Math.abs(wrap(Math.atan2(dz, dx) - s.a)) <= s.half + (pad ? Math.asin(Math.min(1, pad / d)) : 0); }
   if (s.k === 'lane') { const c = Math.cos(s.a), n = Math.sin(s.a), u = dx * c + dz * n, v = -dx * n + dz * c; return u >= -pad && u <= s.len + pad && Math.abs(v) <= s.w / 2 + pad; }
   if (Math.abs(d - s.r) > s.w / 2 + pad) return false; const a = Math.atan2(dz, dx); return !s.gaps.some(g => Math.abs(wrap(a - g.a)) <= g.half);
 }

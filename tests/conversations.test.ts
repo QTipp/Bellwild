@@ -70,6 +70,10 @@ test('keeping the log leads into the final note, with a later option to return i
   assert.equal(g.talk('nell').ui,'memory');
   const a=g.memory('testlog','keep');
   assert.ok(a.ui==='scene' && a.then?.ui==='scene' && a.then.then?.ui==='note');
+  // The note is asked for until it has been played. After that the choice itself is next.
+  const again=g.memory('testlog','keep');
+  assert.ok(again.ui==='scene' && again.then?.ui==='note');
+  const look=g.answered();assert.ok(look.ui==='scene' && look.then?.ui==='hatch');
   const b=g.memory('testlog','keep');
   assert.ok(b.ui==='scene' && b.then?.ui==='hatch');
   assert.ok(g.reply('nell',1));const vale=g.talk('vale');
@@ -77,6 +81,8 @@ test('keeping the log leads into the final note, with a later option to return i
   assert.equal(g.talk('nell').ui,'memory');
   assert.equal(g.memory('testlog','return').ui,'scene');
   assert.equal(g.p.memories.testlog,'returned');
+  // She has a leaf to race first. Having asked once, she doesn’t ask again.
+  const leaf=g.talk('nell');assert.ok(leaf.ui==='scene' && leaf.then?.ui==='errand');
   assert.equal(g.talk('nell').ui,'hatch');
 });
 test('supper and all three endings reflect earlier answers without changing the base script',()=>{
@@ -98,4 +104,11 @@ test('market lines are proximity gated, rate limited and independent of combat r
   const first=m.sample(p,['mara'],4);assert.match(first,/Mara/);
   assert.equal(m.sample(p,[],5),'');assert.equal(m.sample(p,['oren'],6),'');
   assert.match(m.sample(p,['oren'],16),/Oren/);assert.deepEqual(p.rng,rng);
+});
+test('a neighbour’s word about a promise comes before anything they would like done, and is only put first once',()=>{
+  const g=start();g.reply('mara',0);const line=answer(g.p,'mara')!.witness[1];
+  const first=g.talk('pell');assert.ok(first.ui==='scene' && first.lines[0][1]===line);
+  assert.equal(g.talk('pell').ui,'errand');
+  g.errands.home();assert.equal(g.talk('pell').ui,'errand');
+  assert.ok(g.p.flags.heard_mara);
 });

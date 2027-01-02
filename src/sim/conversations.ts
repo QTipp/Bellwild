@@ -268,6 +268,11 @@ export function topics(p:Profile,id:string):Topic[]{
 export function scenery(p:Profile):Prop[]{return answers(p).flatMap(a=>a.prop?[a.prop]:[])}
 export function supperLines(p:Profile,id:string,lines:Line[]):Line[]{
   const key:Record<string,string>={act1:'mara',sluice:'tobin',stacks:'oren',dawn3:'wenna',casting:'lio'};
+  // If Lio has had her memory back, the name in the register isn’t new to anybody. Nell’s page is then read a line at a time.
+  if(id==='index'&&p.memories.seed==='returned'){
+    const i=lines.findIndex(l=>l[1].startsWith('Nell Vale.')),[who,text]=lines[i],cut=text.indexOf(' And underneath');
+    lines=[...lines.slice(0,i),[who,text.slice(0,cut)],[p.hero,'I know that name. Lio showed me the tree.'],['mara','Then if she’s under the tree, who’s been tapping on my cup?'],[who,text.slice(cut+1)],...lines.slice(i+1)];
+  }
   const a=answer(p,key[id]);return a?[...lines,['',a.echo]]:lines;
 }
 export function endingLines(p:Profile,id:EndingId,lines:Line[]):Line[]{
@@ -278,6 +283,20 @@ export function endingLines(p:Profile,id:EndingId,lines:Line[]):Line[]{
   if(id==='gates'&&table)result.splice(result.length-2,0,['',table.echo]);
   if(id==='cut'&&answer(p,'tobin'))result.splice(1,0,['',answer(p,'tobin')!.echo]);
   if(id==='rope'&&answer(p,'oren'))result.splice(a?2:1,0,['',answer(p,'oren')!.echo]);
+  // What she did for the neighbours along the way. It goes in where it belongs, and never after the last line.
+  const did=(n:string)=>p.side['bw_'+n]?.status==='done'?Math.max(0,p.side['bw_'+n].choice):-1,put=(before:number,line:string)=>result.splice(result.length-before,0,['',line]),boat=did('s06');
+  if(id==='rope'){
+    if(boat>=0)put(2,boat?'The school boat goes past with the cat in the bow and the hens underneath.':'The school boat goes past with nine folded blankets in the bow.');
+    if(did('s04')>=0)put(1,did('s04')?'There’s a little picture on the handle of the spoon. Your finger follows it round. You have to ask Mara what it is.':'There are marks on the handle of the spoon. Your finger follows them round. You have to ask Mara what they say.');
+  }
+  if(id==='cut'){
+    if(did('s07')>=0)put(2,'She has Brill’s recipe out, flat under a stone, ready for the second one.');
+    if(boat>=0)result.splice(result.findIndex(l=>l[0]==='ren')+1,0,['',boat?'The first boat goes out with the cat in the bow and the hens underneath.':'The first boat goes out with nine blankets stowed up high, where it’s dry.']);
+  }
+  if(id==='gates'){
+    if(boat>=0)result.splice(result.findIndex(l=>l[1].startsWith('In the morning'))+1,0,['',boat?'The school boat comes up the new channel. The hens get off first.':'The school boat comes up the new channel with its blankets still folded.']);
+    if(did('s18')>=0)put(1,'There’s a folded leaf tucked under the plate, and the chair has been left just as she’d leave it.');
+  }
   return result;
 }
 

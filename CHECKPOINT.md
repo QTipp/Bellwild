@@ -1,40 +1,34 @@
 # Checkpoint
 
-> Historical notes from the supplied build. For the current redesign and verification see [CLAUDE-HANDOFF.md](CLAUDE-HANDOFF.md).
+Where the game stands. [CLAUDE-HANDOFF.md](CLAUDE-HANDOFF.md) explains how it works, and [docs/TEST_RESULTS.md](docs/TEST_RESULTS.md) has the last measurements.
 
 ## Done
 
-- **Every milestone in the brief is playable**: the opening, foundry, archive, tower, hatch, three endings, credits, album and harder routes
-- All four heroes, 36 talents, 12 relic effects, loot, shop, buy back, loft, comparison, quests, memories and respec
-- **Supplied animations: all 138 sheets, 994 sequences and 6,540 frames**, played through the pack's own `player.js`. Heroes move and fight in eight directions, enemies wind up, strike, stagger and fall, townspeople talk, and Pip runs, bites and naps
-- **Supplied footwork: all sixteen diagonal runs**, twelve drawings each. Planted boots stay on their spot of floor at any speed
-- Pip keeps to Kit's pace
-- **Supplied scenery: all 60 foundry, archive and tower pieces, with their floors and walls.** Linked drawings swap with the game: valves and furnaces, desks and mirrors, winches, cords and the hatch
-- Nothing is cut off by the floor. A test draws all 6,540 character frames and every placed object on the ground and counts the pixels
-- Nothing stands on open water or hangs over an edge, and later-act floors end exactly where walking ends
+- **The whole story is playable**: a walk into town that teaches each hero's moves, twenty chapters, the hatch, three endings, credits, album and harder routes
+- **Five regions, 15 neighbourhoods and 45 landmarks**, with a sea chart, regional maps and the round chart
+- **46 optional quests** with 36 riddles. Each leaves something behind: a keepsake, a way that stays open, or a change in the world
+- **Every boss of the story in three parts**, and 36 optional ones that stand in rings of their own
+- All four heroes, 36 talents with live previews, tempering, 20 keepsakes, finds and the bag, memories and respec
+- **Supplied art, used untouched**: every character, creature, icon, frame, effect and piece of scenery. Checksums are in `art/`
 - Offline build, single-file build, saves with recovery, settings, large text, left-handed layout, and play on a screen that won't rotate
-- Test suites and `docs/TEST_RESULTS.md`
 
 ## Still open, labelled honestly
 
-- **Orchard and quay pieces** (40) are registered as extras, as their prompt asks. Those two areas keep the scenery they had, drawn in code. The foundry uses the quay's barrels and gondola
-- **Fights are drawn from two sides**, as supplied. `docs/ART_NEEDED.md` lists optional extras
-- The round boss arenas, carpets, grates, planks and mossy floor edges are drawn in code, using shades taken from the supplied floors
-- The cat and the ducks are lifted from the brief's paintings
-
-## Next
-
-1. Decide whether the orchard and quay should use the supplied pieces too
-2. Test on real phones. The list is in `docs/TEST_RESULTS.md`
+- **Nobody has run it on a real phone here.** The list of what to look at is in `docs/TEST_RESULTS.md`
+- **The campaign asks for clothes as rewards.** The heroes have one look each, so these are pages in the journal
+- **A few of the newest enemy sheets have small faults**, which the game works round. `docs/FOR_ASTRA.md` lists what to send again
+- **Houses, halls, walls and the quests' oddments are drawn for the game.** `docs/ART_NEEDED.md` lists them, in case they should be redrawn
+- **Fights are drawn from two sides**, as supplied
 
 ## Where things are
 
 | | |
 | --- | --- |
-| Rules, fights, bosses | `src/sim/` |
-| Rooms, enemies, items, story, tuning | `src/data/` |
+| Rules, fights, bosses, quests | `src/sim/` |
+| Areas, enemies, items, story, quests, tuning | `src/data/` |
 | Drawing | `src/render/` |
-| Menus and touch | `src/ui/`, `src/input/` |
-| Animations | `art/animations/`, `art/footwork/`, `src/render/motion.ts`, `src/data/animations.json` |
-| Scenery importer | `tools/forge/scenery.ts` |
+| Menus, maps, riddles and touch | `src/ui/`, `src/input/` |
+| The world, set out by hand | `tools/places/`, `tools/dress.ts` |
+| Animations | `art/animations/`, `art/footwork/`, `art/redraw/`, `art/bestiary/`, `src/render/motion.ts` |
+| Everything drawn for the game | `tools/forge/` |
 | Tests | `tests/` |
