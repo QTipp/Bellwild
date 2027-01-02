@@ -1,0 +1,322 @@
+{
+  "level-light": {
+    "file": "assets/fx/level-light.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      132
+    ],
+    "loop": false,
+    "durationMs": 660,
+    "mode": "visual only"
+  },
+  "level-wave": {
+    "file": "assets/fx/level-wave.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      80
+    ],
+    "loop": false,
+    "durationMs": 660,
+    "mode": "visual only"
+  },
+  "pack-ring": {
+    "file": "assets/fx/pack-ring.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      80
+    ],
+    "loop": true,
+    "durationMs": 1000,
+    "mode": "visual only"
+  },
+  "splinters": {
+    "file": "assets/fx/splinters.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      132
+    ],
+    "loop": false,
+    "durationMs": 660,
+    "mode": "visual only"
+  },
+  "warning-disc": {
+    "file": "assets/fx/warning-disc.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      80
+    ],
+    "loop": false,
+    "durationMs": 660,
+    "mode": "sync to telegraph"
+  },
+  "warning-lane": {
+    "file": "assets/fx/warning-lane.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      80
+    ],
+    "loop": false,
+    "durationMs": 660,
+    "mode": "sync to telegraph"
+  },
+  "warning-cone": {
+    "file": "assets/fx/warning-cone.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      80
+    ],
+    "loop": false,
+    "durationMs": 660,
+    "mode": "sync to telegraph"
+  },
+  "warning-ring": {
+    "file": "assets/fx/warning-ring.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      80
+    ],
+    "loop": false,
+    "durationMs": 660,
+    "mode": "sync to telegraph"
+  },
+  "roots": {
+    "file": "assets/fx/roots.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      132
+    ],
+    "loop": false,
+    "durationMs": 660,
+    "mode": "visual only"
+  },
+  "blossom": {
+    "file": "assets/fx/blossom.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      132
+    ],
+    "loop": false,
+    "durationMs": 660,
+    "mode": "visual only"
+  },
+  "fire": {
+    "file": "assets/fx/fire.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      132
+    ],
+    "loop": true,
+    "durationMs": 1000,
+    "mode": "visual only"
+  },
+  "ink": {
+    "file": "assets/fx/ink.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      132
+    ],
+    "loop": true,
+    "durationMs": 1000,
+    "mode": "visual only"
+  },
+  "clock-hand": {
+    "file": "assets/fx/clock-hand.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      80
+    ],
+    "loop": true,
+    "durationMs": 1000,
+    "mode": "sync to boss angle"
+  },
+  "bell-wave": {
+    "file": "assets/fx/bell-wave.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      80
+    ],
+    "loop": false,
+    "durationMs": 660,
+    "mode": "visual only"
+  },
+  "swarm": {
+    "file": "assets/fx/swarm.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      132
+    ],
+    "loop": true,
+    "durationMs": 1000,
+    "mode": "visual only"
+  },
+  "clinker-burst": {
+    "file": "assets/fx/clinker-burst.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      132
+    ],
+    "loop": false,
+    "durationMs": 660,
+    "mode": "visual only"
+  },
+  "impact": {
+    "file": "assets/fx/impact.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      132
+    ],
+    "loop": false,
+    "durationMs": 280,
+    "mode": "visual only"
+  },
+  "heal": {
+    "file": "assets/fx/heal.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      132
+    ],
+    "loop": false,
+    "durationMs": 660,
+    "mode": "visual only"
+  },
+  "sparks": {
+    "file": "assets/fx/sparks.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      132
+    ],
+    "loop": false,
+    "durationMs": 660,
+    "mode": "visual only"
+  },
+  "blot-split": {
+    "file": "assets/fx/blot-split.png",
+    "cell": [
+      192,
+      160
+    ],
+    "columns": 4,
+    "count": 12,
+    "pivot": [
+      96,
+      132
+    ],
+    "loop": false,
+    "durationMs": 660,
+    "mode": "visual only"
+  }
+}

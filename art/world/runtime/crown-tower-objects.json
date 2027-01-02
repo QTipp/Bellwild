@@ -1,0 +1,262 @@
+{
+  "w": 768,
+  "h": 223,
+  "frames": {
+    "crown-tower/votive-crowns/01": [
+      91,
+      119,
+      78,
+      62,
+      39,
+      42
+    ],
+    "crown-tower/kneeler/01": [
+      382,
+      1,
+      83,
+      88,
+      41,
+      69
+    ],
+    "crown-tower/pendulum-rack/01": [
+      82,
+      1,
+      62,
+      110,
+      31,
+      95
+    ],
+    "crown-tower/mason-bench/01": [
+      505,
+      1,
+      83,
+      87,
+      41,
+      68
+    ],
+    "crown-tower/choir-screen/01": [
+      1,
+      1,
+      80,
+      117,
+      40,
+      98
+    ],
+    "crown-tower/tumbled-spire/01": [
+      432,
+      119,
+      66,
+      51,
+      29,
+      35
+    ],
+    "crown-tower/laurel-urn/01": [
+      709,
+      1,
+      50,
+      77,
+      25,
+      68
+    ],
+    "crown-tower/rope-bollards/01": [
+      638,
+      1,
+      70,
+      81,
+      35,
+      64
+    ],
+    "crown-tower/reliquary/01": [
+      466,
+      1,
+      38,
+      88,
+      19,
+      78
+    ],
+    "crown-tower/sun-dial/01": [
+      1,
+      119,
+      50,
+      68,
+      25,
+      61
+    ],
+    "crown-tower/music-rolls/01": [
+      52,
+      119,
+      38,
+      67,
+      19,
+      60
+    ],
+    "crown-tower/treasury-cases/01": [
+      299,
+      1,
+      82,
+      90,
+      41,
+      69
+    ],
+    "crown-tower/honour-guard/01": [
+      145,
+      1,
+      62,
+      98,
+      31,
+      83
+    ],
+    "crown-tower/gilded-rail/01": [
+      208,
+      1,
+      90,
+      91,
+      45,
+      70
+    ],
+    "crown-tower/broken-balustrade/01": [
+      255,
+      119,
+      75,
+      54,
+      35,
+      35
+    ],
+    "crown-tower/spire-sign/01": [
+      589,
+      1,
+      48,
+      87,
+      24,
+      84
+    ],
+    "crown-tower/golden-fern/01": [
+      672,
+      119,
+      41,
+      40,
+      22,
+      36
+    ],
+    "crown-tower/royal-roses/01": [
+      499,
+      119,
+      46,
+      50,
+      21,
+      42
+    ],
+    "crown-tower/moon-grass/01": [
+      546,
+      119,
+      49,
+      47,
+      27,
+      42
+    ],
+    "crown-tower/dawn-lilies/01": [
+      213,
+      119,
+      41,
+      55,
+      24,
+      46
+    ],
+    "crown-tower/splintered-marble/01": [
+      227,
+      188,
+      49,
+      31,
+      34,
+      19
+    ],
+    "crown-tower/votive-cluster/01": [
+      714,
+      119,
+      34,
+      37,
+      17,
+      28
+    ],
+    "crown-tower/oil-jars/01": [
+      277,
+      188,
+      34,
+      31,
+      17,
+      24
+    ],
+    "crown-tower/chime-box/01": [
+      170,
+      119,
+      42,
+      60,
+      21,
+      50
+    ],
+    "crown-tower/rose-petals/01": [
+      133,
+      188,
+      32,
+      32,
+      20,
+      21
+    ],
+    "crown-tower/clock-runes/01": [
+      68,
+      188,
+      64,
+      34,
+      32,
+      17
+    ],
+    "crown-tower/marble-steps/01": [
+      331,
+      119,
+      100,
+      52,
+      51,
+      27
+    ],
+    "crown-tower/gold-leaf-fall/01": [
+      596,
+      119,
+      75,
+      41,
+      41,
+      22
+    ],
+    "crown-tower/loose-keys/01": [
+      312,
+      188,
+      62,
+      26,
+      31,
+      13
+    ],
+    "crown-tower/rope-skein/01": [
+      375,
+      188,
+      40,
+      22,
+      18,
+      13
+    ],
+    "crown-tower/stone-cracks/01": [
+      166,
+      188,
+      60,
+      31,
+      53,
+      4
+    ],
+    "crown-tower/brass-inlay/01": [
+      1,
+      188,
+      66,
+      34,
+      33,
+      17
+    ]
+  }
+}

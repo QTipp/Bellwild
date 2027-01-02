@@ -1,0 +1,2958 @@
+{
+  "project": "Bellwild",
+  "version": 1,
+  "units": "pixels",
+  "rectOrder": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "origin": "top left",
+  "sequences": [
+    {
+      "id": "tower.clockwork.turn",
+      "sourceAtlas": "scene4",
+      "sourceFrame": "clockwork",
+      "runtimeAtlas": "env4",
+      "loop": true,
+      "fps": 12,
+      "periodMs": 2000,
+      "cellSize": 512,
+      "cellPivot": [
+        256,
+        440
+      ],
+      "frames": [
+        {
+          "name": "tower.clockwork.turn.00",
+          "sheet": "sheets/tower.clockwork.turn-01.png",
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.01",
+          "sheet": "sheets/tower.clockwork.turn-01.png",
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.02",
+          "sheet": "sheets/tower.clockwork.turn-01.png",
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.03",
+          "sheet": "sheets/tower.clockwork.turn-01.png",
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.04",
+          "sheet": "sheets/tower.clockwork.turn-01.png",
+          "rect": [
+            0,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.05",
+          "sheet": "sheets/tower.clockwork.turn-01.png",
+          "rect": [
+            512,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.06",
+          "sheet": "sheets/tower.clockwork.turn-01.png",
+          "rect": [
+            1024,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.07",
+          "sheet": "sheets/tower.clockwork.turn-01.png",
+          "rect": [
+            1536,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.08",
+          "sheet": "sheets/tower.clockwork.turn-01.png",
+          "rect": [
+            0,
+            1024,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.09",
+          "sheet": "sheets/tower.clockwork.turn-01.png",
+          "rect": [
+            512,
+            1024,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.10",
+          "sheet": "sheets/tower.clockwork.turn-01.png",
+          "rect": [
+            1024,
+            1024,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.11",
+          "sheet": "sheets/tower.clockwork.turn-01.png",
+          "rect": [
+            1536,
+            1024,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.12",
+          "sheet": "sheets/tower.clockwork.turn-02.png",
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.13",
+          "sheet": "sheets/tower.clockwork.turn-02.png",
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.14",
+          "sheet": "sheets/tower.clockwork.turn-02.png",
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.15",
+          "sheet": "sheets/tower.clockwork.turn-02.png",
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.16",
+          "sheet": "sheets/tower.clockwork.turn-02.png",
+          "rect": [
+            0,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.17",
+          "sheet": "sheets/tower.clockwork.turn-02.png",
+          "rect": [
+            512,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.18",
+          "sheet": "sheets/tower.clockwork.turn-02.png",
+          "rect": [
+            1024,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.19",
+          "sheet": "sheets/tower.clockwork.turn-02.png",
+          "rect": [
+            1536,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.20",
+          "sheet": "sheets/tower.clockwork.turn-02.png",
+          "rect": [
+            0,
+            1024,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.21",
+          "sheet": "sheets/tower.clockwork.turn-02.png",
+          "rect": [
+            512,
+            1024,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.22",
+          "sheet": "sheets/tower.clockwork.turn-02.png",
+          "rect": [
+            1024,
+            1024,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "tower.clockwork.turn.23",
+          "sheet": "sheets/tower.clockwork.turn-02.png",
+          "rect": [
+            1536,
+            1024,
+            512,
+            512
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foundry.gear_up.turn",
+      "sourceAtlas": "scene2",
+      "sourceFrame": "gear_up",
+      "runtimeAtlas": "env2",
+      "loop": true,
+      "fps": 12,
+      "periodMs": 2000,
+      "cellSize": 256,
+      "cellPivot": [
+        128,
+        216
+      ],
+      "frames": [
+        {
+          "name": "foundry.gear_up.turn.00",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.01",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.02",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.03",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.04",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            1024,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.05",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            1280,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.06",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.07",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.08",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.09",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.10",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            1024,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.11",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            1280,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.12",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.13",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.14",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.15",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.16",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            1024,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.17",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            1280,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.18",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            0,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.19",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            256,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.20",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            512,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.21",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            768,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.22",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            1024,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.gear_up.turn.23",
+          "sheet": "sheets/foundry.gear_up.turn.png",
+          "rect": [
+            1280,
+            768,
+            256,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "id": "archive.candles_tall.flicker",
+      "sourceAtlas": "scene3",
+      "sourceFrame": "candles_tall",
+      "runtimeAtlas": "env3",
+      "loop": true,
+      "fps": 16,
+      "periodMs": 1000,
+      "cellSize": 256,
+      "cellPivot": [
+        128,
+        216
+      ],
+      "frames": [
+        {
+          "name": "archive.candles_tall.flicker.00",
+          "sheet": "sheets/archive.candles_tall.flicker.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.candles_tall.flicker.01",
+          "sheet": "sheets/archive.candles_tall.flicker.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.candles_tall.flicker.02",
+          "sheet": "sheets/archive.candles_tall.flicker.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.candles_tall.flicker.03",
+          "sheet": "sheets/archive.candles_tall.flicker.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.candles_tall.flicker.04",
+          "sheet": "sheets/archive.candles_tall.flicker.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.candles_tall.flicker.05",
+          "sheet": "sheets/archive.candles_tall.flicker.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.candles_tall.flicker.06",
+          "sheet": "sheets/archive.candles_tall.flicker.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.candles_tall.flicker.07",
+          "sheet": "sheets/archive.candles_tall.flicker.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.candles_tall.flicker.08",
+          "sheet": "sheets/archive.candles_tall.flicker.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.candles_tall.flicker.09",
+          "sheet": "sheets/archive.candles_tall.flicker.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.candles_tall.flicker.10",
+          "sheet": "sheets/archive.candles_tall.flicker.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.candles_tall.flicker.11",
+          "sheet": "sheets/archive.candles_tall.flicker.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.candles_tall.flicker.12",
+          "sheet": "sheets/archive.candles_tall.flicker.png",
+          "rect": [
+            0,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.candles_tall.flicker.13",
+          "sheet": "sheets/archive.candles_tall.flicker.png",
+          "rect": [
+            256,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.candles_tall.flicker.14",
+          "sheet": "sheets/archive.candles_tall.flicker.png",
+          "rect": [
+            512,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.candles_tall.flicker.15",
+          "sheet": "sheets/archive.candles_tall.flicker.png",
+          "rect": [
+            768,
+            768,
+            256,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower.candelabra.flicker",
+      "sourceAtlas": "scene4",
+      "sourceFrame": "candelabra",
+      "runtimeAtlas": "env4",
+      "loop": true,
+      "fps": 16,
+      "periodMs": 1000,
+      "cellSize": 256,
+      "cellPivot": [
+        128,
+        216
+      ],
+      "frames": [
+        {
+          "name": "tower.candelabra.flicker.00",
+          "sheet": "sheets/tower.candelabra.flicker.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.candelabra.flicker.01",
+          "sheet": "sheets/tower.candelabra.flicker.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.candelabra.flicker.02",
+          "sheet": "sheets/tower.candelabra.flicker.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.candelabra.flicker.03",
+          "sheet": "sheets/tower.candelabra.flicker.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.candelabra.flicker.04",
+          "sheet": "sheets/tower.candelabra.flicker.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.candelabra.flicker.05",
+          "sheet": "sheets/tower.candelabra.flicker.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.candelabra.flicker.06",
+          "sheet": "sheets/tower.candelabra.flicker.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.candelabra.flicker.07",
+          "sheet": "sheets/tower.candelabra.flicker.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.candelabra.flicker.08",
+          "sheet": "sheets/tower.candelabra.flicker.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.candelabra.flicker.09",
+          "sheet": "sheets/tower.candelabra.flicker.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.candelabra.flicker.10",
+          "sheet": "sheets/tower.candelabra.flicker.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.candelabra.flicker.11",
+          "sheet": "sheets/tower.candelabra.flicker.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.candelabra.flicker.12",
+          "sheet": "sheets/tower.candelabra.flicker.png",
+          "rect": [
+            0,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.candelabra.flicker.13",
+          "sheet": "sheets/tower.candelabra.flicker.png",
+          "rect": [
+            256,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.candelabra.flicker.14",
+          "sheet": "sheets/tower.candelabra.flicker.png",
+          "rect": [
+            512,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.candelabra.flicker.15",
+          "sheet": "sheets/tower.candelabra.flicker.png",
+          "rect": [
+            768,
+            768,
+            256,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower.brazier_gold.burn",
+      "sourceAtlas": "scene4",
+      "sourceFrame": "brazier_gold",
+      "runtimeAtlas": "env4",
+      "loop": true,
+      "fps": 24,
+      "periodMs": 1000,
+      "cellSize": 256,
+      "cellPivot": [
+        128,
+        216
+      ],
+      "frames": [
+        {
+          "name": "tower.brazier_gold.burn.00",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.01",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.02",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.03",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.04",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            1024,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.05",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            1280,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.06",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.07",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.08",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.09",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.10",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            1024,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.11",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            1280,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.12",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.13",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.14",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.15",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.16",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            1024,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.17",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            1280,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.18",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            0,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.19",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            256,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.20",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            512,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.21",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            768,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.22",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            1024,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.brazier_gold.burn.23",
+          "sheet": "sheets/tower.brazier_gold.burn.png",
+          "rect": [
+            1280,
+            768,
+            256,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foundry.brazier.embers",
+      "sourceAtlas": "scene2",
+      "sourceFrame": "brazier",
+      "runtimeAtlas": "env2",
+      "loop": true,
+      "fps": 16,
+      "periodMs": 1000,
+      "cellSize": 256,
+      "cellPivot": [
+        128,
+        216
+      ],
+      "frames": [
+        {
+          "name": "foundry.brazier.embers.00",
+          "sheet": "sheets/foundry.brazier.embers.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.brazier.embers.01",
+          "sheet": "sheets/foundry.brazier.embers.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.brazier.embers.02",
+          "sheet": "sheets/foundry.brazier.embers.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.brazier.embers.03",
+          "sheet": "sheets/foundry.brazier.embers.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.brazier.embers.04",
+          "sheet": "sheets/foundry.brazier.embers.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.brazier.embers.05",
+          "sheet": "sheets/foundry.brazier.embers.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.brazier.embers.06",
+          "sheet": "sheets/foundry.brazier.embers.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.brazier.embers.07",
+          "sheet": "sheets/foundry.brazier.embers.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.brazier.embers.08",
+          "sheet": "sheets/foundry.brazier.embers.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.brazier.embers.09",
+          "sheet": "sheets/foundry.brazier.embers.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.brazier.embers.10",
+          "sheet": "sheets/foundry.brazier.embers.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.brazier.embers.11",
+          "sheet": "sheets/foundry.brazier.embers.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.brazier.embers.12",
+          "sheet": "sheets/foundry.brazier.embers.png",
+          "rect": [
+            0,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.brazier.embers.13",
+          "sheet": "sheets/foundry.brazier.embers.png",
+          "rect": [
+            256,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.brazier.embers.14",
+          "sheet": "sheets/foundry.brazier.embers.png",
+          "rect": [
+            512,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.brazier.embers.15",
+          "sheet": "sheets/foundry.brazier.embers.png",
+          "rect": [
+            768,
+            768,
+            256,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foundry.banner_red.flutter",
+      "sourceAtlas": "scene2",
+      "sourceFrame": "banner_red",
+      "runtimeAtlas": "env2",
+      "loop": true,
+      "fps": 12,
+      "periodMs": 2000,
+      "cellSize": 256,
+      "cellPivot": [
+        128,
+        216
+      ],
+      "frames": [
+        {
+          "name": "foundry.banner_red.flutter.00",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.01",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.02",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.03",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.04",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            1024,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.05",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            1280,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.06",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.07",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.08",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.09",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.10",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            1024,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.11",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            1280,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.12",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.13",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.14",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.15",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.16",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            1024,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.17",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            1280,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.18",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            0,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.19",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            256,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.20",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            512,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.21",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            768,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.22",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            1024,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.banner_red.flutter.23",
+          "sheet": "sheets/foundry.banner_red.flutter.png",
+          "rect": [
+            1280,
+            768,
+            256,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower.banner_green.flutter",
+      "sourceAtlas": "scene4",
+      "sourceFrame": "banner_green",
+      "runtimeAtlas": "env4",
+      "loop": true,
+      "fps": 12,
+      "periodMs": 2000,
+      "cellSize": 256,
+      "cellPivot": [
+        128,
+        216
+      ],
+      "frames": [
+        {
+          "name": "tower.banner_green.flutter.00",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.01",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.02",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.03",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.04",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            1024,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.05",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            1280,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.06",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.07",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.08",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.09",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.10",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            1024,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.11",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            1280,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.12",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.13",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.14",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.15",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.16",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            1024,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.17",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            1280,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.18",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            0,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.19",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            256,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.20",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            512,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.21",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            768,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.22",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            1024,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.banner_green.flutter.23",
+          "sheet": "sheets/tower.banner_green.flutter.png",
+          "rect": [
+            1280,
+            768,
+            256,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tower.lantern_tassel.sway",
+      "sourceAtlas": "scene4",
+      "sourceFrame": "lantern_tassel",
+      "runtimeAtlas": "env4",
+      "loop": true,
+      "fps": 12,
+      "periodMs": 2000,
+      "cellSize": 256,
+      "cellPivot": [
+        128,
+        216
+      ],
+      "frames": [
+        {
+          "name": "tower.lantern_tassel.sway.00",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.01",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.02",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.03",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.04",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            1024,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.05",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            1280,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.06",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.07",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.08",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.09",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.10",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            1024,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.11",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            1280,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.12",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.13",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.14",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.15",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.16",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            1024,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.17",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            1280,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.18",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            0,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.19",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            256,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.20",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            512,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.21",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            768,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.22",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            1024,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "tower.lantern_tassel.sway.23",
+          "sheet": "sheets/tower.lantern_tassel.sway.png",
+          "rect": [
+            1280,
+            768,
+            256,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "id": "archive.lamp_brass.flicker",
+      "sourceAtlas": "scene3",
+      "sourceFrame": "lamp_brass",
+      "runtimeAtlas": "env3",
+      "loop": true,
+      "fps": 16,
+      "periodMs": 1000,
+      "cellSize": 256,
+      "cellPivot": [
+        128,
+        216
+      ],
+      "frames": [
+        {
+          "name": "archive.lamp_brass.flicker.00",
+          "sheet": "sheets/archive.lamp_brass.flicker.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.lamp_brass.flicker.01",
+          "sheet": "sheets/archive.lamp_brass.flicker.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.lamp_brass.flicker.02",
+          "sheet": "sheets/archive.lamp_brass.flicker.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.lamp_brass.flicker.03",
+          "sheet": "sheets/archive.lamp_brass.flicker.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.lamp_brass.flicker.04",
+          "sheet": "sheets/archive.lamp_brass.flicker.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.lamp_brass.flicker.05",
+          "sheet": "sheets/archive.lamp_brass.flicker.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.lamp_brass.flicker.06",
+          "sheet": "sheets/archive.lamp_brass.flicker.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.lamp_brass.flicker.07",
+          "sheet": "sheets/archive.lamp_brass.flicker.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.lamp_brass.flicker.08",
+          "sheet": "sheets/archive.lamp_brass.flicker.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.lamp_brass.flicker.09",
+          "sheet": "sheets/archive.lamp_brass.flicker.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.lamp_brass.flicker.10",
+          "sheet": "sheets/archive.lamp_brass.flicker.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.lamp_brass.flicker.11",
+          "sheet": "sheets/archive.lamp_brass.flicker.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.lamp_brass.flicker.12",
+          "sheet": "sheets/archive.lamp_brass.flicker.png",
+          "rect": [
+            0,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.lamp_brass.flicker.13",
+          "sheet": "sheets/archive.lamp_brass.flicker.png",
+          "rect": [
+            256,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.lamp_brass.flicker.14",
+          "sheet": "sheets/archive.lamp_brass.flicker.png",
+          "rect": [
+            512,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.lamp_brass.flicker.15",
+          "sheet": "sheets/archive.lamp_brass.flicker.png",
+          "rect": [
+            768,
+            768,
+            256,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foundry.lantern_iron.flicker",
+      "sourceAtlas": "scene2",
+      "sourceFrame": "lantern_iron",
+      "runtimeAtlas": "env2",
+      "loop": true,
+      "fps": 16,
+      "periodMs": 1000,
+      "cellSize": 256,
+      "cellPivot": [
+        128,
+        216
+      ],
+      "frames": [
+        {
+          "name": "foundry.lantern_iron.flicker.00",
+          "sheet": "sheets/foundry.lantern_iron.flicker.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.lantern_iron.flicker.01",
+          "sheet": "sheets/foundry.lantern_iron.flicker.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.lantern_iron.flicker.02",
+          "sheet": "sheets/foundry.lantern_iron.flicker.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.lantern_iron.flicker.03",
+          "sheet": "sheets/foundry.lantern_iron.flicker.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.lantern_iron.flicker.04",
+          "sheet": "sheets/foundry.lantern_iron.flicker.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.lantern_iron.flicker.05",
+          "sheet": "sheets/foundry.lantern_iron.flicker.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.lantern_iron.flicker.06",
+          "sheet": "sheets/foundry.lantern_iron.flicker.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.lantern_iron.flicker.07",
+          "sheet": "sheets/foundry.lantern_iron.flicker.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.lantern_iron.flicker.08",
+          "sheet": "sheets/foundry.lantern_iron.flicker.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.lantern_iron.flicker.09",
+          "sheet": "sheets/foundry.lantern_iron.flicker.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.lantern_iron.flicker.10",
+          "sheet": "sheets/foundry.lantern_iron.flicker.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.lantern_iron.flicker.11",
+          "sheet": "sheets/foundry.lantern_iron.flicker.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.lantern_iron.flicker.12",
+          "sheet": "sheets/foundry.lantern_iron.flicker.png",
+          "rect": [
+            0,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.lantern_iron.flicker.13",
+          "sheet": "sheets/foundry.lantern_iron.flicker.png",
+          "rect": [
+            256,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.lantern_iron.flicker.14",
+          "sheet": "sheets/foundry.lantern_iron.flicker.png",
+          "rect": [
+            512,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "foundry.lantern_iron.flicker.15",
+          "sheet": "sheets/foundry.lantern_iron.flicker.png",
+          "rect": [
+            768,
+            768,
+            256,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "id": "archive.desk_on.flicker",
+      "sourceAtlas": "scene3",
+      "sourceFrame": "desk_on",
+      "runtimeAtlas": "env3",
+      "loop": true,
+      "fps": 16,
+      "periodMs": 1000,
+      "cellSize": 256,
+      "cellPivot": [
+        128,
+        216
+      ],
+      "frames": [
+        {
+          "name": "archive.desk_on.flicker.00",
+          "sheet": "sheets/archive.desk_on.flicker.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.desk_on.flicker.01",
+          "sheet": "sheets/archive.desk_on.flicker.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.desk_on.flicker.02",
+          "sheet": "sheets/archive.desk_on.flicker.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.desk_on.flicker.03",
+          "sheet": "sheets/archive.desk_on.flicker.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.desk_on.flicker.04",
+          "sheet": "sheets/archive.desk_on.flicker.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.desk_on.flicker.05",
+          "sheet": "sheets/archive.desk_on.flicker.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.desk_on.flicker.06",
+          "sheet": "sheets/archive.desk_on.flicker.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.desk_on.flicker.07",
+          "sheet": "sheets/archive.desk_on.flicker.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.desk_on.flicker.08",
+          "sheet": "sheets/archive.desk_on.flicker.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.desk_on.flicker.09",
+          "sheet": "sheets/archive.desk_on.flicker.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.desk_on.flicker.10",
+          "sheet": "sheets/archive.desk_on.flicker.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.desk_on.flicker.11",
+          "sheet": "sheets/archive.desk_on.flicker.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.desk_on.flicker.12",
+          "sheet": "sheets/archive.desk_on.flicker.png",
+          "rect": [
+            0,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.desk_on.flicker.13",
+          "sheet": "sheets/archive.desk_on.flicker.png",
+          "rect": [
+            256,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.desk_on.flicker.14",
+          "sheet": "sheets/archive.desk_on.flicker.png",
+          "rect": [
+            512,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "archive.desk_on.flicker.15",
+          "sheet": "sheets/archive.desk_on.flicker.png",
+          "rect": [
+            768,
+            768,
+            256,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foundry.furnace.blaze",
+      "sourceAtlas": "scene2",
+      "sourceFrame": "furnace",
+      "runtimeAtlas": "env2",
+      "loop": true,
+      "fps": 16,
+      "periodMs": 1000,
+      "cellSize": 512,
+      "cellPivot": [
+        256,
+        440
+      ],
+      "frames": [
+        {
+          "name": "foundry.furnace.blaze.00",
+          "sheet": "sheets/foundry.furnace.blaze.png",
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "foundry.furnace.blaze.01",
+          "sheet": "sheets/foundry.furnace.blaze.png",
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "foundry.furnace.blaze.02",
+          "sheet": "sheets/foundry.furnace.blaze.png",
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "foundry.furnace.blaze.03",
+          "sheet": "sheets/foundry.furnace.blaze.png",
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "foundry.furnace.blaze.04",
+          "sheet": "sheets/foundry.furnace.blaze.png",
+          "rect": [
+            0,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "foundry.furnace.blaze.05",
+          "sheet": "sheets/foundry.furnace.blaze.png",
+          "rect": [
+            512,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "foundry.furnace.blaze.06",
+          "sheet": "sheets/foundry.furnace.blaze.png",
+          "rect": [
+            1024,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "foundry.furnace.blaze.07",
+          "sheet": "sheets/foundry.furnace.blaze.png",
+          "rect": [
+            1536,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "foundry.furnace.blaze.08",
+          "sheet": "sheets/foundry.furnace.blaze.png",
+          "rect": [
+            0,
+            1024,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "foundry.furnace.blaze.09",
+          "sheet": "sheets/foundry.furnace.blaze.png",
+          "rect": [
+            512,
+            1024,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "foundry.furnace.blaze.10",
+          "sheet": "sheets/foundry.furnace.blaze.png",
+          "rect": [
+            1024,
+            1024,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "foundry.furnace.blaze.11",
+          "sheet": "sheets/foundry.furnace.blaze.png",
+          "rect": [
+            1536,
+            1024,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "foundry.furnace.blaze.12",
+          "sheet": "sheets/foundry.furnace.blaze.png",
+          "rect": [
+            0,
+            1536,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "foundry.furnace.blaze.13",
+          "sheet": "sheets/foundry.furnace.blaze.png",
+          "rect": [
+            512,
+            1536,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "foundry.furnace.blaze.14",
+          "sheet": "sheets/foundry.furnace.blaze.png",
+          "rect": [
+            1024,
+            1536,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "foundry.furnace.blaze.15",
+          "sheet": "sheets/foundry.furnace.blaze.png",
+          "rect": [
+            1536,
+            1536,
+            512,
+            512
+          ]
+        }
+      ]
+    },
+    {
+      "id": "common.candles.flicker",
+      "sourceAtlas": "scene",
+      "sourceFrame": "candles",
+      "runtimeAtlas": "env",
+      "loop": true,
+      "fps": 16,
+      "periodMs": 1000,
+      "cellSize": 256,
+      "cellPivot": [
+        128,
+        216
+      ],
+      "frames": [
+        {
+          "name": "common.candles.flicker.00",
+          "sheet": "sheets/common.candles.flicker.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "common.candles.flicker.01",
+          "sheet": "sheets/common.candles.flicker.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "common.candles.flicker.02",
+          "sheet": "sheets/common.candles.flicker.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "common.candles.flicker.03",
+          "sheet": "sheets/common.candles.flicker.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "common.candles.flicker.04",
+          "sheet": "sheets/common.candles.flicker.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "common.candles.flicker.05",
+          "sheet": "sheets/common.candles.flicker.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "common.candles.flicker.06",
+          "sheet": "sheets/common.candles.flicker.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "common.candles.flicker.07",
+          "sheet": "sheets/common.candles.flicker.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "common.candles.flicker.08",
+          "sheet": "sheets/common.candles.flicker.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "common.candles.flicker.09",
+          "sheet": "sheets/common.candles.flicker.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "common.candles.flicker.10",
+          "sheet": "sheets/common.candles.flicker.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "common.candles.flicker.11",
+          "sheet": "sheets/common.candles.flicker.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "common.candles.flicker.12",
+          "sheet": "sheets/common.candles.flicker.png",
+          "rect": [
+            0,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "common.candles.flicker.13",
+          "sheet": "sheets/common.candles.flicker.png",
+          "rect": [
+            256,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "common.candles.flicker.14",
+          "sheet": "sheets/common.candles.flicker.png",
+          "rect": [
+            512,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "name": "common.candles.flicker.15",
+          "sheet": "sheets/common.candles.flicker.png",
+          "rect": [
+            768,
+            768,
+            256,
+            256
+          ]
+        }
+      ]
+    }
+  ]
+}

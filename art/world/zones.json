@@ -1,0 +1,728 @@
+[
+  {
+    "name": "Hearth Quay",
+    "key": "hearth-quay",
+    "districts": [
+      {
+        "name": "Netmakers’ Row",
+        "pin": [
+          78,
+          647
+        ],
+        "hint": "Nets dry beneath the windows. One place at breakfast is still set.",
+        "story": "Keep the netmakers’ houses on the outer bank, with the fish cart on a side jetty. Put Pell and Minnow on the broad steps. A short loop runs under the laundry to the square. When Mara’s spare loaf goes to the children, use the existing basket reveal here.",
+        "legacy": [
+          "quay"
+        ],
+        "returnTrip": "A three-note gull call can draw attention to the steps. Leave the bread trail for the actual bakery quest.",
+        "landmarks": [
+          "hearth-quay/netmakers-house",
+          "hearth-quay/silver-cart",
+          "hearth-quay/well-of-coins"
+        ],
+        "nature": "hearth-quay/sea-pine",
+        "props": [
+          "hearth-quay/lobster-creels",
+          "hearth-quay/wash-tub",
+          "hearth-quay/ice-bin",
+          "hearth-quay/net-fence"
+        ],
+        "small": [
+          "hearth-quay/sea-lavender",
+          "hearth-quay/beach-grass"
+        ],
+        "ground": [
+          "hearth-quay/fish-scales",
+          "hearth-quay/strewn-shells",
+          "hearth-quay/torn-net"
+        ],
+        "motion": [
+          "hearth-quay/fresh-laundry",
+          "hearth-quay/harbour-gulls",
+          "hearth-quay/rain-spout"
+        ],
+        "wild": [
+          "wilds/marsh-iris",
+          "wilds/log-over-stream",
+          "wilds/pond-rings"
+        ]
+      },
+      {
+        "name": "Lantern Square",
+        "pin": [
+          254,
+          596
+        ],
+        "hint": "A spoon against a cup interrupts the morning count.",
+        "story": "Start at Mara’s oven. The missing bread stamp sends the player along flour prints towards the ferry. Put stalls around the outside of the fountain plaza and keep an open diagonal through it. The maypole sits in the sightline back from the market. The count stops at twelve. Save the missing line for the hatch.",
+        "legacy": [
+          "quay",
+          "kitchen"
+        ],
+        "returnTrip": "After Breakfast is returned, Mara recognises the hero. Warm the bakery windows at the same time.",
+        "landmarks": [
+          "hearth-quay/lantern-head",
+          "hearth-quay/maras-bakehouse",
+          "hearth-quay/customs-house"
+        ],
+        "nature": "hearth-quay/river-willow",
+        "props": [
+          "hearth-quay/herring-rack",
+          "hearth-quay/mending-bench",
+          "hearth-quay/salt-sacks",
+          "hearth-quay/market-scales",
+          "hearth-quay/flower-bicycle",
+          "hearth-quay/chandlery-shelf"
+        ],
+        "small": [
+          "hearth-quay/marsh-fern",
+          "hearth-quay/lemon-pot",
+          "hearth-quay/guild-pennants"
+        ],
+        "ground": [
+          "hearth-quay/flour-traces",
+          "hearth-quay/bootprints",
+          "hearth-quay/scattered-coins"
+        ],
+        "motion": [
+          "hearth-quay/smoke-cooker",
+          "hearth-quay/dock-lamp"
+        ],
+        "wild": [
+          "wilds/bluebells",
+          "wilds/meadow-daisies",
+          "wilds/spring"
+        ]
+      },
+      {
+        "name": "The Dry Dock",
+        "pin": [
+          485,
+          609
+        ],
+        "hint": "Tobin knows which boats can still make the crossing.",
+        "story": "A spar-lined lane opens out at the customs house. Keep Tobin beside the boat ribs, Oren by the smithy route and the original ferry prompt at the landing. The lighthouse can be seen across the bay from Netmakers’ Row. Keep its silhouette clear. This is the route back after each act.",
+        "legacy": [
+          "quay",
+          "shore"
+        ],
+        "returnTrip": "After Lio restores the seed, show a green shortcut arriving at the landing.",
+        "landmarks": [
+          "hearth-quay/leaping-fish",
+          "hearth-quay/boatwright-shed",
+          "hearth-quay/ribbon-pole"
+        ],
+        "nature": "hearth-quay/wrecked-prow",
+        "props": [
+          "hearth-quay/ship-ribs",
+          "hearth-quay/rope-spools",
+          "hearth-quay/quay-crates",
+          "hearth-quay/harpoon-stand",
+          "hearth-quay/driftwood-barrier",
+          "hearth-quay/ferry-sign"
+        ],
+        "small": [
+          "hearth-quay/oyster-bed",
+          "hearth-quay/tar-pots",
+          "hearth-quay/tackle-box"
+        ],
+        "ground": [
+          "hearth-quay/wet-boards",
+          "hearth-quay/tidal-foam"
+        ],
+        "motion": [
+          "hearth-quay/bobbing-buoy",
+          "hearth-quay/signal-pennant",
+          "hearth-quay/tidal-bubbles"
+        ],
+        "wild": [
+          "wilds/cliff-shelf",
+          "wilds/boundary-stones",
+          "wilds/pale-mushrooms"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "The Orchard",
+    "key": "orchard",
+    "districts": [
+      {
+        "name": "Press Hill",
+        "pin": [
+          175,
+          214
+        ],
+        "hint": "An empty harvest wagon blocks the mill road.",
+        "story": "Start the Orchard Causeway at the sails. Split the first Picker patrol around the hay wagon, with a generous clear retreat to the ferry. A short hived lane by Aunt Brill’s cottage gives Skep room to telegraph the swarm. A second approach winds out behind the cider press.",
+        "legacy": [
+          "orchard1"
+        ],
+        "returnTrip": "A broken wheel-rut points out the side lane before the player meets the patrol.",
+        "landmarks": [
+          "orchard/cider-mill",
+          "orchard/brill-cottage",
+          "orchard/great-press"
+        ],
+        "nature": "orchard/pear-tree",
+        "props": [
+          "orchard/straw-bales",
+          "orchard/beekeeper-bench",
+          "orchard/broken-plough",
+          "orchard/pumpkin-patch",
+          "orchard/hive-stack",
+          "orchard/woodpile",
+          "orchard/mill-sign"
+        ],
+        "small": [
+          "orchard/red-poppies",
+          "orchard/honey-jars",
+          "orchard/seedling-tray"
+        ],
+        "ground": [
+          "orchard/broken-cart-trail",
+          "orchard/pollen-dust",
+          "orchard/flattened-straw"
+        ],
+        "motion": [
+          "orchard/scarecrow",
+          "orchard/pollen-hive",
+          "orchard/windsock",
+          "orchard/water-wheel"
+        ],
+        "wild": [
+          "wilds/barley-clump",
+          "wilds/grass-wind",
+          "wilds/autumn-leaves"
+        ]
+      },
+      {
+        "name": "The Red Orchard",
+        "pin": [
+          370,
+          295
+        ],
+        "hint": "Apple rows run down to the water. The last stone is blank.",
+        "story": "The Old Bridge feeds a fork beneath the votive oak. The bell route is safe. The optional Drowned Row follows a strip of reeds to the lightning tree and the existing unmarked grave. Let Lio identify the brass seed back home. The stone stays anonymous until her reveal.",
+        "legacy": [
+          "orchard2",
+          "wayside",
+          "sidepath"
+        ],
+        "returnTrip": "After the seed is returned, replace thorns with greenery on the route back. Keep the same terrain silhouette.",
+        "landmarks": [
+          "orchard/votive-oak",
+          "orchard/lightning-tree",
+          "orchard/harvest-wain"
+        ],
+        "nature": "orchard/rose-brake",
+        "props": [
+          "orchard/apple-ladder",
+          "orchard/quince-buckets",
+          "orchard/root-stile",
+          "orchard/pruning-tools",
+          "orchard/orchard-panniers",
+          "orchard/harvest-scythes",
+          "orchard/split-rail-fence"
+        ],
+        "small": [
+          "orchard/wild-strawberries",
+          "orchard/nettles",
+          "orchard/blackberries"
+        ],
+        "ground": [
+          "orchard/scattered-apples",
+          "orchard/acorn-fall"
+        ],
+        "motion": [
+          "orchard/painted-butterflies",
+          "orchard/apple-fall"
+        ],
+        "wild": [
+          "wilds/coppice",
+          "wilds/log-over-stream",
+          "wilds/fern-bank",
+          "wilds/puddle"
+        ]
+      },
+      {
+        "name": "The Deer Sanctuary",
+        "pin": [
+          377,
+          179
+        ],
+        "hint": "White petals end at a chapel without a roof.",
+        "story": "Use the grape arbour as the last quiet threshold. A carved stag on the tomb foreshadows the Hollow Hart. Frame the Root Court with ruined stone. Preserve the charge lanes and breakable pillars, and keep the stag tomb outside them. Return Mara’s stamp after the fight.",
+        "legacy": [
+          "court"
+        ],
+        "returnTrip": "When the Hart falls, settle the fireflies at the rim and reveal the original return route.",
+        "landmarks": [
+          "orchard/rose-chapel",
+          "orchard/grape-arbour",
+          "orchard/kings-rest"
+        ],
+        "nature": "orchard/mourning-tree",
+        "props": [
+          "orchard/rose-trellis",
+          "orchard/thorn-hedge"
+        ],
+        "small": [
+          "orchard/chanterelles",
+          "orchard/bellflowers"
+        ],
+        "ground": [
+          "orchard/white-petals",
+          "orchard/hoofprints",
+          "orchard/crimson-leaves"
+        ],
+        "motion": [
+          "orchard/bonfire",
+          "orchard/fireflies"
+        ],
+        "wild": [
+          "wilds/crimson-maple",
+          "wilds/cairn",
+          "wilds/birch-copse",
+          "wilds/drifting-leaves"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Brasswater",
+    "key": "foundry",
+    "districts": [
+      {
+        "name": "Kiln Alley",
+        "pin": [
+          718,
+          144
+        ],
+        "hint": "The furnaces are lit in a workshop that closed years ago.",
+        "story": "Oren’s map leads past the pit mouth. Make the first path follow coal rails towards Three Stacks, with open ground on the other side of the tracks for Clinkers. Let the first valve interrupt the orange glow. Use the existing Casting Knight trigger at the valve.",
+        "legacy": [
+          "sluice1",
+          "sluice2"
+        ],
+        "returnTrip": "Swap active coils for an unlit detail after the shutdown. Keep a red line of hot ingots visible in the far works.",
+        "landmarks": [
+          "foundry/three-stacks",
+          "foundry/pit-mouth",
+          "foundry/ore-trolley"
+        ],
+        "nature": "foundry/basalt-fissure",
+        "props": [
+          "foundry/slag-caps",
+          "foundry/scrap-bin",
+          "foundry/coal-shovels",
+          "foundry/kiln-sign"
+        ],
+        "small": [
+          "foundry/brass-ore",
+          "foundry/chimney-bricks",
+          "foundry/clinker-tub"
+        ],
+        "ground": [
+          "foundry/cinder-patch",
+          "foundry/sleepers",
+          "foundry/soot-tracks"
+        ],
+        "motion": [
+          "foundry/steam-stack",
+          "foundry/slag-vent",
+          "foundry/signal-coil"
+        ],
+        "wild": [
+          "wilds/cave-mouth",
+          "wilds/scree",
+          "wilds/small-boulder"
+        ]
+      },
+      {
+        "name": "The Hammer Line",
+        "pin": [
+          902,
+          173
+        ],
+        "hint": "The hammer strikes at exactly the same interval as the bell.",
+        "story": "A hot rail follows the high side of the casting floor. A lower pipe gallery leads back to the same junction. Reveal the second furnace across a gap, then route around to its valve. Use the second Casting Knight encounter here. The decorative hammer never deals damage.",
+        "legacy": [
+          "casting1",
+          "casting2"
+        ],
+        "returnTrip": "After the second shutdown the hammer rests. Open a return ladder only if the current route logic allows it.",
+        "landmarks": [
+          "foundry/titan-press",
+          "foundry/bull-ladle",
+          "foundry/counterpressure-tank"
+        ],
+        "nature": "foundry/chained-oak",
+        "props": [
+          "foundry/pipe-elbow",
+          "foundry/rivet-bucket",
+          "foundry/anvil-block",
+          "foundry/hot-rails",
+          "foundry/cooling-manifold",
+          "foundry/ingot-skid",
+          "foundry/riveted-fence"
+        ],
+        "small": [
+          "foundry/heat-crystals",
+          "foundry/copper-scrap",
+          "foundry/quenching-oil"
+        ],
+        "ground": [
+          "foundry/iron-shavings",
+          "foundry/slag-spill",
+          "foundry/bolts-and-nuts"
+        ],
+        "motion": [
+          "foundry/flying-embers",
+          "foundry/rocker-hammer",
+          "foundry/burst-pipe"
+        ],
+        "wild": [
+          "wilds/moss-boulder",
+          "wilds/campfire",
+          "wilds/worn-path"
+        ]
+      },
+      {
+        "name": "Blackwater Works",
+        "pin": [
+          1070,
+          179
+        ],
+        "hint": "The missing maker’s mark is buried in a mould.",
+        "story": "A broken window, anchor hoist and wheel door lead into the Bell Store. Keep the vault decorative unless a real gate occupies its position. Give the Brass Foreman unobstructed access to the original mould. The casting reveals Oren’s twelve gates. Return it to the quay.",
+        "legacy": [
+          "mould1",
+          "foreman"
+        ],
+        "returnTrip": "When the blueprint is returned, open the existing workshop. Keep a cooled casting visible on the way out.",
+        "landmarks": [
+          "foundry/broken-mill",
+          "foundry/anchor-hoist",
+          "foundry/gate-vault"
+        ],
+        "nature": "foundry/sulphur-crag",
+        "props": [
+          "foundry/mould-table",
+          "foundry/safety-cage",
+          "foundry/chain-drum",
+          "foundry/cast-wheels",
+          "foundry/slag-barricade"
+        ],
+        "small": [
+          "foundry/iron-spikes",
+          "foundry/bent-pins"
+        ],
+        "ground": [
+          "foundry/oil-stain",
+          "foundry/molten-seams"
+        ],
+        "motion": [
+          "foundry/forge-pennant",
+          "foundry/ore-crusher"
+        ],
+        "wild": [
+          "wilds/old-roots",
+          "wilds/thistles",
+          "wilds/wolf-tracks"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Drowned Archive",
+    "key": "archive",
+    "districts": [
+      {
+        "name": "Star Gallery",
+        "pin": [
+          1137,
+          655
+        ],
+        "hint": "The diving bell lands beneath a dome pointed at the night sky.",
+        "story": "Use the sibling offer and the original dive. The first dry balcony loops past the great telescope to an aquarium. A nautilus on the landing marks the low path through the Flooded Stacks. Introduce Silverfish in the open aisle before the reading room.",
+        "legacy": [
+          "stacks1",
+          "stacks2"
+        ],
+        "returnTrip": "Show a return glint in the diving bell after the reading room is reached.",
+        "landmarks": [
+          "archive/eye-of-the-tide",
+          "archive/moon-tank",
+          "archive/nautilus-dais"
+        ],
+        "nature": "archive/kelp-bed",
+        "props": [
+          "archive/specimen-jars",
+          "archive/deep-sea-coral",
+          "archive/fossil-stand",
+          "archive/specimen-cabinet",
+          "archive/chart-tubes"
+        ],
+        "small": [
+          "archive/ribbon-kelp",
+          "archive/violet-fan",
+          "archive/azure-crystal",
+          "archive/specimen-box"
+        ],
+        "ground": [
+          "archive/tidal-stain",
+          "archive/glass-shards"
+        ],
+        "motion": [
+          "archive/moon-jellies",
+          "archive/rising-bubbles",
+          "archive/prism-orb"
+        ],
+        "wild": [
+          "wilds/glowcaps",
+          "wilds/pond-rings",
+          "wilds/small-boulder"
+        ]
+      },
+      {
+        "name": "Drowned Stacks",
+        "pin": [
+          1341,
+          598
+        ],
+        "hint": "Only three marks on the papers have survived the tide.",
+        "story": "The coral portal frames the Scriptorium. Give moon, key and leaf desks separate sightlines from the central aisle. The pavilion is a dry landmark. Index drawers and drifting folios sit on the perimeter so moving scenery cannot be mistaken for a pickup. Use the existing page-matching checks.",
+        "legacy": [
+          "script1",
+          "script2"
+        ],
+        "returnTrip": "When a page is filed, stop the loose-page loop beside that desk. Keep unresolved glyphs legible.",
+        "landmarks": [
+          "archive/coral-portal",
+          "archive/vellum-pavilion",
+          "archive/index-drawers"
+        ],
+        "nature": "archive/mooncaps",
+        "props": [
+          "archive/tidal-lectern",
+          "archive/sealed-scrolls",
+          "archive/flooded-books",
+          "archive/quill-stand",
+          "archive/cloister-rail",
+          "archive/stacks-sign"
+        ],
+        "small": [
+          "archive/tube-sponges",
+          "archive/ink-pots"
+        ],
+        "ground": [
+          "archive/waterlogged-pages",
+          "archive/chalk-runes",
+          "archive/book-planks"
+        ],
+        "motion": [
+          "archive/flying-folios",
+          "archive/tide-streamer",
+          "archive/tide-wheel"
+        ],
+        "wild": [
+          "wilds/night-moths",
+          "wilds/stump-shelf",
+          "wilds/nettle-clump"
+        ]
+      },
+      {
+        "name": "The Tidal Vault",
+        "pin": [
+          1496,
+          638
+        ],
+        "hint": "Someone has filed the names of the living among the drowned.",
+        "story": "The lost skiff leads to the Hall of Names. The Witness Book stands behind the register. Keep all three mirrors and the Index’s skill-copy attack readable. Reveal Nell’s entry only at the original story beat. Return with the register and test log, then read the register aloud at the quay.",
+        "legacy": [
+          "index1",
+          "index"
+        ],
+        "returnTrip": "Quiet the pool after the Index falls. Keep the test log available to return to Nell at the hatch.",
+        "landmarks": [
+          "archive/witness-book",
+          "archive/song-fountain",
+          "archive/lost-skiff"
+        ],
+        "nature": "archive/pearl-reef",
+        "props": [
+          "archive/tangled-anchor",
+          "archive/open-coffer",
+          "archive/tidal-siphon",
+          "archive/dispatch-cases",
+          "archive/oyster-breakwater"
+        ],
+        "small": [
+          "archive/pearl-clam",
+          "archive/anemones"
+        ],
+        "ground": [
+          "archive/lost-pearls",
+          "archive/ink-spill",
+          "archive/wet-footsteps"
+        ],
+        "motion": [
+          "archive/listening-pool",
+          "archive/ghost-censer"
+        ],
+        "wild": [
+          "wilds/moss-patch",
+          "wilds/spring",
+          "wilds/red-toadstools"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Crown Tower",
+    "key": "crown-tower",
+    "districts": [
+      {
+        "name": "The Carillon",
+        "pin": [
+          1302,
+          393
+        ],
+        "hint": "The climb begins in yesterday’s rain.",
+        "story": "Carry the first reverse dawn from the ferry to the Rain Gallery. Cross the sound of the hanging chimes towards the narrow steeple. The lit rose window stands above a switchback to make elevation readable. The original supper memory plays at the same point.",
+        "legacy": [
+          "dawn3a",
+          "dawn3b"
+        ],
+        "returnTrip": "Behind the player the chimes fall silent, while the next landing takes on a rose tint.",
+        "landmarks": [
+          "crown-tower/singing-steeple",
+          "crown-tower/rose-window",
+          "crown-tower/king-organ"
+        ],
+        "nature": "crown-tower/court-cypress",
+        "props": [
+          "crown-tower/kneeler",
+          "crown-tower/choir-screen",
+          "crown-tower/rope-bollards",
+          "crown-tower/music-rolls",
+          "crown-tower/broken-balustrade",
+          "crown-tower/spire-sign"
+        ],
+        "small": [
+          "crown-tower/dawn-lilies",
+          "crown-tower/votive-cluster",
+          "crown-tower/oil-jars",
+          "crown-tower/chime-box"
+        ],
+        "ground": [
+          "crown-tower/marble-steps",
+          "crown-tower/rope-skein",
+          "crown-tower/stone-cracks"
+        ],
+        "motion": [
+          "crown-tower/clock-pendulum",
+          "crown-tower/chime-tree",
+          "crown-tower/beacon-lens"
+        ],
+        "wild": [
+          "wilds/windbreak-pines",
+          "wilds/trail-ribbons",
+          "wilds/pinecones"
+        ]
+      },
+      {
+        "name": "Crown Court",
+        "pin": [
+          1359,
+          195
+        ],
+        "hint": "A court waits for the morning before yesterday.",
+        "story": "Lead the player between the griffins and the fallen bronze head, then into a broad rose-lit hall. The empty throne at the far wall frames the keeper’s absence. Hourlings march in the long gallery, leaving room to dodge their synchronised thrusts.",
+        "legacy": [
+          "dawn2a",
+          "dawn2b"
+        ],
+        "returnTrip": "After the memory, shift the far wall to gold. Keep the return gallery rose-lit as a cue.",
+        "landmarks": [
+          "crown-tower/empty-throne",
+          "crown-tower/fallen-king",
+          "crown-tower/guardian-griffins"
+        ],
+        "nature": "crown-tower/white-rose-spire",
+        "props": [
+          "crown-tower/votive-crowns",
+          "crown-tower/mason-bench",
+          "crown-tower/tumbled-spire",
+          "crown-tower/laurel-urn",
+          "crown-tower/treasury-cases",
+          "crown-tower/honour-guard"
+        ],
+        "small": [
+          "crown-tower/royal-roses",
+          "crown-tower/splintered-marble"
+        ],
+        "ground": [
+          "crown-tower/rose-petals",
+          "crown-tower/loose-keys"
+        ],
+        "motion": [
+          "crown-tower/white-doves",
+          "crown-tower/coronation-silk",
+          "crown-tower/incense-bowl"
+        ],
+        "wild": [
+          "wilds/foxgloves",
+          "wilds/lupins",
+          "wilds/bramble-patch"
+        ]
+      },
+      {
+        "name": "The Astronomer’s Walk",
+        "pin": [
+          1509,
+          107
+        ],
+        "hint": "The last stair leads to the first dawn and a locked hatch.",
+        "story": "The great orrery and broken hourglass precede a clear gold landing. Keep three winches, the returning strikes, red cords and pale gaps in the Thirteenth Toll arena unobscured. At the hatch, Nell taps the rhyme. Hand back the log here so her missing delay can complete the gate plan.",
+        "legacy": [
+          "dawn1a",
+          "belfry",
+          "hatch"
+        ],
+        "returnTrip": "Keep the return to the quay available before the choice. Take the rope and Cut the rope remain available. Open the gates still requires Breakfast, Blueprint and Test log returned.",
+        "landmarks": [
+          "crown-tower/great-orrery",
+          "crown-tower/broken-hour",
+          "crown-tower/last-stair"
+        ],
+        "nature": "crown-tower/sun-laurel",
+        "props": [
+          "crown-tower/pendulum-rack",
+          "crown-tower/reliquary",
+          "crown-tower/sun-dial",
+          "crown-tower/gilded-rail"
+        ],
+        "small": [
+          "crown-tower/golden-fern",
+          "crown-tower/moon-grass"
+        ],
+        "ground": [
+          "crown-tower/clock-runes",
+          "crown-tower/gold-leaf-fall",
+          "crown-tower/brass-inlay"
+        ],
+        "motion": [
+          "crown-tower/golden-motes",
+          "crown-tower/star-wheel"
+        ],
+        "wild": [
+          "wilds/dandelion-seeds",
+          "wilds/boundary-stones",
+          "wilds/cairn"
+        ]
+      }
+    ]
+  }
+]

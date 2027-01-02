@@ -1,0 +1,1880 @@
+{
+  "name": "Pip",
+  "directions": [
+    "s",
+    "sw",
+    "w",
+    "nw",
+    "n",
+    "ne",
+    "e",
+    "se"
+  ],
+  "cell": [
+    64,
+    64
+  ],
+  "ground": [
+    32,
+    52
+  ],
+  "timing": "ms",
+  "sequences": {
+    "pip.sit.s": {
+      "file": "pip/s.png",
+      "action": "sit",
+      "direction": "s",
+      "loop": true,
+      "durationMs": 1000,
+      "frames": [
+        {
+          "name": "pip.sit.s.01",
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 170
+        },
+        {
+          "name": "pip.sit.s.02",
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 160
+        },
+        {
+          "name": "pip.sit.s.03",
+          "x": 128,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 180
+        },
+        {
+          "name": "pip.sit.s.04",
+          "x": 192,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 210
+        },
+        {
+          "name": "pip.sit.s.05",
+          "x": 256,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 140
+        },
+        {
+          "name": "pip.sit.s.06",
+          "x": 320,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 140
+        }
+      ]
+    },
+    "pip.run.s": {
+      "file": "pip/s.png",
+      "action": "run",
+      "direction": "s",
+      "loop": true,
+      "durationMs": 420,
+      "frames": [
+        {
+          "name": "pip.run.s.01",
+          "x": 0,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.s.02",
+          "x": 64,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.s.03",
+          "x": 128,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.s.04",
+          "x": 192,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.s.05",
+          "x": 256,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.s.06",
+          "x": 320,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        }
+      ]
+    },
+    "pip.bite.s": {
+      "file": "pip/s.png",
+      "action": "bite",
+      "direction": "s",
+      "loop": false,
+      "durationMs": 430,
+      "frames": [
+        {
+          "name": "pip.bite.s.01",
+          "x": 0,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 50
+        },
+        {
+          "name": "pip.bite.s.02",
+          "x": 64,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.bite.s.03",
+          "x": 128,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.bite.s.04",
+          "x": 192,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.bite.s.05",
+          "x": 256,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.bite.s.06",
+          "x": 320,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 100
+        }
+      ],
+      "damageFrame": 4,
+      "damageMs": 190
+    },
+    "pip.scratch.s": {
+      "file": "pip/s.png",
+      "action": "scratch",
+      "direction": "s",
+      "loop": false,
+      "durationMs": 450,
+      "frames": [
+        {
+          "name": "pip.scratch.s.01",
+          "x": 0,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 80
+        },
+        {
+          "name": "pip.scratch.s.02",
+          "x": 64,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 80
+        },
+        {
+          "name": "pip.scratch.s.03",
+          "x": 128,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.scratch.s.04",
+          "x": 192,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.scratch.s.05",
+          "x": 256,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.scratch.s.06",
+          "x": 320,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 85
+        }
+      ],
+      "damageFrame": 3,
+      "damageMs": 160
+    },
+    "pip.sit.sw": {
+      "file": "pip/sw.png",
+      "action": "sit",
+      "direction": "sw",
+      "loop": true,
+      "durationMs": 1000,
+      "frames": [
+        {
+          "name": "pip.sit.sw.01",
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 170
+        },
+        {
+          "name": "pip.sit.sw.02",
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 160
+        },
+        {
+          "name": "pip.sit.sw.03",
+          "x": 128,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 180
+        },
+        {
+          "name": "pip.sit.sw.04",
+          "x": 192,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 210
+        },
+        {
+          "name": "pip.sit.sw.05",
+          "x": 256,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 140
+        },
+        {
+          "name": "pip.sit.sw.06",
+          "x": 320,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 140
+        }
+      ]
+    },
+    "pip.run.sw": {
+      "file": "pip/sw.png",
+      "action": "run",
+      "direction": "sw",
+      "loop": true,
+      "durationMs": 420,
+      "frames": [
+        {
+          "name": "pip.run.sw.01",
+          "x": 0,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.sw.02",
+          "x": 64,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.sw.03",
+          "x": 128,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.sw.04",
+          "x": 192,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.sw.05",
+          "x": 256,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.sw.06",
+          "x": 320,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        }
+      ]
+    },
+    "pip.bite.sw": {
+      "file": "pip/sw.png",
+      "action": "bite",
+      "direction": "sw",
+      "loop": false,
+      "durationMs": 430,
+      "frames": [
+        {
+          "name": "pip.bite.sw.01",
+          "x": 0,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 50
+        },
+        {
+          "name": "pip.bite.sw.02",
+          "x": 64,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.bite.sw.03",
+          "x": 128,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.bite.sw.04",
+          "x": 192,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.bite.sw.05",
+          "x": 256,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.bite.sw.06",
+          "x": 320,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 100
+        }
+      ],
+      "damageFrame": 4,
+      "damageMs": 190
+    },
+    "pip.scratch.sw": {
+      "file": "pip/sw.png",
+      "action": "scratch",
+      "direction": "sw",
+      "loop": false,
+      "durationMs": 450,
+      "frames": [
+        {
+          "name": "pip.scratch.sw.01",
+          "x": 0,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 80
+        },
+        {
+          "name": "pip.scratch.sw.02",
+          "x": 64,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 80
+        },
+        {
+          "name": "pip.scratch.sw.03",
+          "x": 128,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.scratch.sw.04",
+          "x": 192,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.scratch.sw.05",
+          "x": 256,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.scratch.sw.06",
+          "x": 320,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 85
+        }
+      ],
+      "damageFrame": 3,
+      "damageMs": 160
+    },
+    "pip.sit.w": {
+      "file": "pip/w.png",
+      "action": "sit",
+      "direction": "w",
+      "loop": true,
+      "durationMs": 1000,
+      "frames": [
+        {
+          "name": "pip.sit.w.01",
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 170
+        },
+        {
+          "name": "pip.sit.w.02",
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 160
+        },
+        {
+          "name": "pip.sit.w.03",
+          "x": 128,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 180
+        },
+        {
+          "name": "pip.sit.w.04",
+          "x": 192,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 210
+        },
+        {
+          "name": "pip.sit.w.05",
+          "x": 256,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 140
+        },
+        {
+          "name": "pip.sit.w.06",
+          "x": 320,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 140
+        }
+      ]
+    },
+    "pip.run.w": {
+      "file": "pip/w.png",
+      "action": "run",
+      "direction": "w",
+      "loop": true,
+      "durationMs": 420,
+      "frames": [
+        {
+          "name": "pip.run.w.01",
+          "x": 0,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.w.02",
+          "x": 64,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.w.03",
+          "x": 128,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.w.04",
+          "x": 192,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.w.05",
+          "x": 256,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.w.06",
+          "x": 320,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        }
+      ]
+    },
+    "pip.bite.w": {
+      "file": "pip/w.png",
+      "action": "bite",
+      "direction": "w",
+      "loop": false,
+      "durationMs": 430,
+      "frames": [
+        {
+          "name": "pip.bite.w.01",
+          "x": 0,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 50
+        },
+        {
+          "name": "pip.bite.w.02",
+          "x": 64,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.bite.w.03",
+          "x": 128,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.bite.w.04",
+          "x": 192,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.bite.w.05",
+          "x": 256,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.bite.w.06",
+          "x": 320,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 100
+        }
+      ],
+      "damageFrame": 4,
+      "damageMs": 190
+    },
+    "pip.scratch.w": {
+      "file": "pip/w.png",
+      "action": "scratch",
+      "direction": "w",
+      "loop": false,
+      "durationMs": 450,
+      "frames": [
+        {
+          "name": "pip.scratch.w.01",
+          "x": 0,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 80
+        },
+        {
+          "name": "pip.scratch.w.02",
+          "x": 64,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 80
+        },
+        {
+          "name": "pip.scratch.w.03",
+          "x": 128,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.scratch.w.04",
+          "x": 192,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.scratch.w.05",
+          "x": 256,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.scratch.w.06",
+          "x": 320,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 85
+        }
+      ],
+      "damageFrame": 3,
+      "damageMs": 160
+    },
+    "pip.sit.nw": {
+      "file": "pip/nw.png",
+      "action": "sit",
+      "direction": "nw",
+      "loop": true,
+      "durationMs": 1000,
+      "frames": [
+        {
+          "name": "pip.sit.nw.01",
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 170
+        },
+        {
+          "name": "pip.sit.nw.02",
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 160
+        },
+        {
+          "name": "pip.sit.nw.03",
+          "x": 128,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 180
+        },
+        {
+          "name": "pip.sit.nw.04",
+          "x": 192,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 210
+        },
+        {
+          "name": "pip.sit.nw.05",
+          "x": 256,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 140
+        },
+        {
+          "name": "pip.sit.nw.06",
+          "x": 320,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 140
+        }
+      ]
+    },
+    "pip.run.nw": {
+      "file": "pip/nw.png",
+      "action": "run",
+      "direction": "nw",
+      "loop": true,
+      "durationMs": 420,
+      "frames": [
+        {
+          "name": "pip.run.nw.01",
+          "x": 0,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.nw.02",
+          "x": 64,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.nw.03",
+          "x": 128,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.nw.04",
+          "x": 192,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.nw.05",
+          "x": 256,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.nw.06",
+          "x": 320,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        }
+      ]
+    },
+    "pip.bite.nw": {
+      "file": "pip/nw.png",
+      "action": "bite",
+      "direction": "nw",
+      "loop": false,
+      "durationMs": 430,
+      "frames": [
+        {
+          "name": "pip.bite.nw.01",
+          "x": 0,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 50
+        },
+        {
+          "name": "pip.bite.nw.02",
+          "x": 64,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.bite.nw.03",
+          "x": 128,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.bite.nw.04",
+          "x": 192,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.bite.nw.05",
+          "x": 256,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.bite.nw.06",
+          "x": 320,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 100
+        }
+      ],
+      "damageFrame": 4,
+      "damageMs": 190
+    },
+    "pip.scratch.nw": {
+      "file": "pip/nw.png",
+      "action": "scratch",
+      "direction": "nw",
+      "loop": false,
+      "durationMs": 450,
+      "frames": [
+        {
+          "name": "pip.scratch.nw.01",
+          "x": 0,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 80
+        },
+        {
+          "name": "pip.scratch.nw.02",
+          "x": 64,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 80
+        },
+        {
+          "name": "pip.scratch.nw.03",
+          "x": 128,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.scratch.nw.04",
+          "x": 192,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.scratch.nw.05",
+          "x": 256,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.scratch.nw.06",
+          "x": 320,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 85
+        }
+      ],
+      "damageFrame": 3,
+      "damageMs": 160
+    },
+    "pip.sit.n": {
+      "file": "pip/n.png",
+      "action": "sit",
+      "direction": "n",
+      "loop": true,
+      "durationMs": 1000,
+      "frames": [
+        {
+          "name": "pip.sit.n.01",
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 170
+        },
+        {
+          "name": "pip.sit.n.02",
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 160
+        },
+        {
+          "name": "pip.sit.n.03",
+          "x": 128,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 180
+        },
+        {
+          "name": "pip.sit.n.04",
+          "x": 192,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 210
+        },
+        {
+          "name": "pip.sit.n.05",
+          "x": 256,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 140
+        },
+        {
+          "name": "pip.sit.n.06",
+          "x": 320,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 140
+        }
+      ]
+    },
+    "pip.run.n": {
+      "file": "pip/n.png",
+      "action": "run",
+      "direction": "n",
+      "loop": true,
+      "durationMs": 420,
+      "frames": [
+        {
+          "name": "pip.run.n.01",
+          "x": 0,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.n.02",
+          "x": 64,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.n.03",
+          "x": 128,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.n.04",
+          "x": 192,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.n.05",
+          "x": 256,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.n.06",
+          "x": 320,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        }
+      ]
+    },
+    "pip.bite.n": {
+      "file": "pip/n.png",
+      "action": "bite",
+      "direction": "n",
+      "loop": false,
+      "durationMs": 430,
+      "frames": [
+        {
+          "name": "pip.bite.n.01",
+          "x": 0,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 50
+        },
+        {
+          "name": "pip.bite.n.02",
+          "x": 64,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.bite.n.03",
+          "x": 128,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.bite.n.04",
+          "x": 192,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.bite.n.05",
+          "x": 256,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.bite.n.06",
+          "x": 320,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 100
+        }
+      ],
+      "damageFrame": 4,
+      "damageMs": 190
+    },
+    "pip.scratch.n": {
+      "file": "pip/n.png",
+      "action": "scratch",
+      "direction": "n",
+      "loop": false,
+      "durationMs": 450,
+      "frames": [
+        {
+          "name": "pip.scratch.n.01",
+          "x": 0,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 80
+        },
+        {
+          "name": "pip.scratch.n.02",
+          "x": 64,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 80
+        },
+        {
+          "name": "pip.scratch.n.03",
+          "x": 128,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.scratch.n.04",
+          "x": 192,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.scratch.n.05",
+          "x": 256,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.scratch.n.06",
+          "x": 320,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 85
+        }
+      ],
+      "damageFrame": 3,
+      "damageMs": 160
+    },
+    "pip.sit.ne": {
+      "file": "pip/ne.png",
+      "action": "sit",
+      "direction": "ne",
+      "loop": true,
+      "durationMs": 1000,
+      "frames": [
+        {
+          "name": "pip.sit.ne.01",
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 170
+        },
+        {
+          "name": "pip.sit.ne.02",
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 160
+        },
+        {
+          "name": "pip.sit.ne.03",
+          "x": 128,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 180
+        },
+        {
+          "name": "pip.sit.ne.04",
+          "x": 192,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 210
+        },
+        {
+          "name": "pip.sit.ne.05",
+          "x": 256,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 140
+        },
+        {
+          "name": "pip.sit.ne.06",
+          "x": 320,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 140
+        }
+      ]
+    },
+    "pip.run.ne": {
+      "file": "pip/ne.png",
+      "action": "run",
+      "direction": "ne",
+      "loop": true,
+      "durationMs": 420,
+      "frames": [
+        {
+          "name": "pip.run.ne.01",
+          "x": 0,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.ne.02",
+          "x": 64,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.ne.03",
+          "x": 128,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.ne.04",
+          "x": 192,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.ne.05",
+          "x": 256,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.ne.06",
+          "x": 320,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        }
+      ]
+    },
+    "pip.bite.ne": {
+      "file": "pip/ne.png",
+      "action": "bite",
+      "direction": "ne",
+      "loop": false,
+      "durationMs": 430,
+      "frames": [
+        {
+          "name": "pip.bite.ne.01",
+          "x": 0,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 50
+        },
+        {
+          "name": "pip.bite.ne.02",
+          "x": 64,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.bite.ne.03",
+          "x": 128,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.bite.ne.04",
+          "x": 192,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.bite.ne.05",
+          "x": 256,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.bite.ne.06",
+          "x": 320,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 100
+        }
+      ],
+      "damageFrame": 4,
+      "damageMs": 190
+    },
+    "pip.scratch.ne": {
+      "file": "pip/ne.png",
+      "action": "scratch",
+      "direction": "ne",
+      "loop": false,
+      "durationMs": 450,
+      "frames": [
+        {
+          "name": "pip.scratch.ne.01",
+          "x": 0,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 80
+        },
+        {
+          "name": "pip.scratch.ne.02",
+          "x": 64,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 80
+        },
+        {
+          "name": "pip.scratch.ne.03",
+          "x": 128,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.scratch.ne.04",
+          "x": 192,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.scratch.ne.05",
+          "x": 256,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.scratch.ne.06",
+          "x": 320,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 85
+        }
+      ],
+      "damageFrame": 3,
+      "damageMs": 160
+    },
+    "pip.sit.e": {
+      "file": "pip/e.png",
+      "action": "sit",
+      "direction": "e",
+      "loop": true,
+      "durationMs": 1000,
+      "frames": [
+        {
+          "name": "pip.sit.e.01",
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 170
+        },
+        {
+          "name": "pip.sit.e.02",
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 160
+        },
+        {
+          "name": "pip.sit.e.03",
+          "x": 128,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 180
+        },
+        {
+          "name": "pip.sit.e.04",
+          "x": 192,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 210
+        },
+        {
+          "name": "pip.sit.e.05",
+          "x": 256,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 140
+        },
+        {
+          "name": "pip.sit.e.06",
+          "x": 320,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 140
+        }
+      ]
+    },
+    "pip.run.e": {
+      "file": "pip/e.png",
+      "action": "run",
+      "direction": "e",
+      "loop": true,
+      "durationMs": 420,
+      "frames": [
+        {
+          "name": "pip.run.e.01",
+          "x": 0,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.e.02",
+          "x": 64,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.e.03",
+          "x": 128,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.e.04",
+          "x": 192,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.e.05",
+          "x": 256,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.e.06",
+          "x": 320,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        }
+      ]
+    },
+    "pip.bite.e": {
+      "file": "pip/e.png",
+      "action": "bite",
+      "direction": "e",
+      "loop": false,
+      "durationMs": 430,
+      "frames": [
+        {
+          "name": "pip.bite.e.01",
+          "x": 0,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 50
+        },
+        {
+          "name": "pip.bite.e.02",
+          "x": 64,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.bite.e.03",
+          "x": 128,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.bite.e.04",
+          "x": 192,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.bite.e.05",
+          "x": 256,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.bite.e.06",
+          "x": 320,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 100
+        }
+      ],
+      "damageFrame": 4,
+      "damageMs": 190
+    },
+    "pip.scratch.e": {
+      "file": "pip/e.png",
+      "action": "scratch",
+      "direction": "e",
+      "loop": false,
+      "durationMs": 450,
+      "frames": [
+        {
+          "name": "pip.scratch.e.01",
+          "x": 0,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 80
+        },
+        {
+          "name": "pip.scratch.e.02",
+          "x": 64,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 80
+        },
+        {
+          "name": "pip.scratch.e.03",
+          "x": 128,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.scratch.e.04",
+          "x": 192,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.scratch.e.05",
+          "x": 256,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.scratch.e.06",
+          "x": 320,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 85
+        }
+      ],
+      "damageFrame": 3,
+      "damageMs": 160
+    },
+    "pip.sit.se": {
+      "file": "pip/se.png",
+      "action": "sit",
+      "direction": "se",
+      "loop": true,
+      "durationMs": 1000,
+      "frames": [
+        {
+          "name": "pip.sit.se.01",
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 170
+        },
+        {
+          "name": "pip.sit.se.02",
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 160
+        },
+        {
+          "name": "pip.sit.se.03",
+          "x": 128,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 180
+        },
+        {
+          "name": "pip.sit.se.04",
+          "x": 192,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 210
+        },
+        {
+          "name": "pip.sit.se.05",
+          "x": 256,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 140
+        },
+        {
+          "name": "pip.sit.se.06",
+          "x": 320,
+          "y": 0,
+          "w": 64,
+          "h": 64,
+          "ms": 140
+        }
+      ]
+    },
+    "pip.run.se": {
+      "file": "pip/se.png",
+      "action": "run",
+      "direction": "se",
+      "loop": true,
+      "durationMs": 420,
+      "frames": [
+        {
+          "name": "pip.run.se.01",
+          "x": 0,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.se.02",
+          "x": 64,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.se.03",
+          "x": 128,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.se.04",
+          "x": 192,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.se.05",
+          "x": 256,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        },
+        {
+          "name": "pip.run.se.06",
+          "x": 320,
+          "y": 64,
+          "w": 64,
+          "h": 64,
+          "ms": 70
+        }
+      ]
+    },
+    "pip.bite.se": {
+      "file": "pip/se.png",
+      "action": "bite",
+      "direction": "se",
+      "loop": false,
+      "durationMs": 430,
+      "frames": [
+        {
+          "name": "pip.bite.se.01",
+          "x": 0,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 50
+        },
+        {
+          "name": "pip.bite.se.02",
+          "x": 64,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.bite.se.03",
+          "x": 128,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.bite.se.04",
+          "x": 192,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.bite.se.05",
+          "x": 256,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.bite.se.06",
+          "x": 320,
+          "y": 128,
+          "w": 64,
+          "h": 64,
+          "ms": 100
+        }
+      ],
+      "damageFrame": 4,
+      "damageMs": 190
+    },
+    "pip.scratch.se": {
+      "file": "pip/se.png",
+      "action": "scratch",
+      "direction": "se",
+      "loop": false,
+      "durationMs": 450,
+      "frames": [
+        {
+          "name": "pip.scratch.se.01",
+          "x": 0,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 80
+        },
+        {
+          "name": "pip.scratch.se.02",
+          "x": 64,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 80
+        },
+        {
+          "name": "pip.scratch.se.03",
+          "x": 128,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.scratch.se.04",
+          "x": 192,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 65
+        },
+        {
+          "name": "pip.scratch.se.05",
+          "x": 256,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 75
+        },
+        {
+          "name": "pip.scratch.se.06",
+          "x": 320,
+          "y": 192,
+          "w": 64,
+          "h": 64,
+          "ms": 85
+        }
+      ],
+      "damageFrame": 3,
+      "damageMs": 160
+    }
+  }
+}

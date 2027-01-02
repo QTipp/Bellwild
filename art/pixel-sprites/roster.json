@@ -1,0 +1,1328 @@
+[
+ {
+  "name": "The Millwife",
+  "zone": "Orchard",
+  "source": "expansion",
+  "id": "millwife",
+  "path": "art/new-bosses/Orchard/millwife",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "districtBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/millwife"
+ },
+ {
+  "name": "The Graft King",
+  "zone": "Orchard",
+  "source": "expansion",
+  "id": "graftking",
+  "path": "art/new-bosses/Orchard/graftking",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "districtBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/graftking"
+ },
+ {
+  "name": "Sail Thresher",
+  "zone": "Orchard",
+  "source": "expansion",
+  "id": "thresher",
+  "path": "art/new-mobs/Orchard/thresher",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "newMob",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/thresher"
+ },
+ {
+  "name": "Windfall",
+  "zone": "Orchard",
+  "source": "expansion",
+  "id": "windfall",
+  "path": "art/new-mobs/Orchard/windfall",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "rework",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/windfall"
+ },
+ {
+  "name": "Grey Hood Picker",
+  "zone": "Orchard",
+  "source": "animations",
+  "id": "grey",
+  "path": "art/animations/Orchard/grey",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "regular",
+  "clips": 26,
+  "columns": 6,
+  "frameData": "base/sequences.json",
+  "fullKey": "animations/grey"
+ },
+ {
+  "name": "Straw Hat Picker",
+  "zone": "Orchard",
+  "source": "animations",
+  "id": "straw",
+  "path": "art/animations/Orchard/straw",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "regular",
+  "clips": 26,
+  "columns": 6,
+  "frameData": "base/sequences.json",
+  "fullKey": "animations/straw"
+ },
+ {
+  "name": "Red Hood Picker",
+  "zone": "Orchard",
+  "source": "animations",
+  "id": "red",
+  "path": "art/animations/Orchard/red",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "regular",
+  "clips": 26,
+  "columns": 6,
+  "frameData": "base/sequences.json",
+  "fullKey": "animations/red"
+ },
+ {
+  "name": "Row Warden",
+  "zone": "Orchard",
+  "source": "animations",
+  "id": "warden",
+  "path": "art/animations/Orchard/warden",
+  "cell": 128,
+  "pivot": [
+   64,
+   119
+  ],
+  "category": "elite",
+  "clips": 26,
+  "columns": 6,
+  "frameData": "base/sequences.json",
+  "fullKey": "animations/warden"
+ },
+ {
+  "name": "The Hollow Hart",
+  "zone": "Orchard",
+  "source": "animations",
+  "id": "hart",
+  "path": "art/animations/Orchard/hart",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "boss",
+  "clips": 26,
+  "columns": 6,
+  "frameData": "base/sequences.json",
+  "fullKey": "animations/hart"
+ },
+ {
+  "name": "Briarback",
+  "zone": "Orchard",
+  "source": "expansion",
+  "id": "briarback",
+  "path": "art/new-mobs/Orchard/briarback",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "newMob",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/briarback"
+ },
+ {
+  "name": "Husker",
+  "zone": "Orchard",
+  "source": "expansion",
+  "id": "husker",
+  "path": "art/new-bosses/Orchard/husker",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "subBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/husker"
+ },
+ {
+  "name": "Hookjaw",
+  "zone": "Orchard",
+  "source": "expansion",
+  "id": "hookjaw",
+  "path": "art/new-bosses/Orchard/hookjaw",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "subBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/hookjaw"
+ },
+ {
+  "name": "Skep",
+  "zone": "Orchard",
+  "source": "expansion",
+  "id": "skep",
+  "path": "art/new-mobs/Orchard/skep",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "rework",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/skep"
+ },
+ {
+  "name": "Withy",
+  "zone": "Orchard",
+  "source": "expansion",
+  "id": "withy",
+  "path": "art/new-mobs/Orchard/withy",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "rework",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/withy"
+ },
+ {
+  "name": "Queen of the Skep",
+  "zone": "Orchard",
+  "source": "expansion",
+  "id": "queenbee",
+  "path": "art/new-bosses/Orchard/queenbee",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "secretBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/queenbee"
+ },
+ {
+  "name": "Vesper Moth",
+  "zone": "Orchard",
+  "source": "expansion",
+  "id": "vesper",
+  "path": "art/new-mobs/Orchard/vesper",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "newMob",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/vesper"
+ },
+ {
+  "name": "The Last Scarecrow",
+  "zone": "Orchard",
+  "source": "expansion",
+  "id": "scarecrow",
+  "path": "art/new-bosses/Orchard/scarecrow",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "secretBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/scarecrow"
+ },
+ {
+  "name": "Prioress of Petals",
+  "zone": "Orchard",
+  "source": "expansion",
+  "id": "prioress",
+  "path": "art/new-bosses/Orchard/prioress",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "districtBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/prioress"
+ },
+ {
+  "name": "Hartguard",
+  "zone": "Orchard",
+  "source": "expansion",
+  "id": "hartguard",
+  "path": "art/new-bosses/Orchard/hartguard",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "subBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/hartguard"
+ },
+ {
+  "name": "The Thorn Choir",
+  "zone": "Orchard",
+  "source": "expansion",
+  "id": "thornchoir",
+  "path": "art/new-bosses/Orchard/thornchoir",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "secretBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/thornchoir"
+ },
+ {
+  "name": "Bellhand",
+  "zone": "Foundry",
+  "source": "animations",
+  "id": "bellhand",
+  "path": "art/animations/Foundry/bellhand",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "regular",
+  "clips": 26,
+  "columns": 6,
+  "frameData": "base/sequences.json",
+  "fullKey": "animations/bellhand"
+ },
+ {
+  "name": "Stoker",
+  "zone": "Foundry",
+  "source": "animations",
+  "id": "stoker",
+  "path": "art/animations/Foundry/stoker",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "regular",
+  "clips": 26,
+  "columns": 6,
+  "frameData": "base/sequences.json",
+  "fullKey": "animations/stoker"
+ },
+ {
+  "name": "Casting Knight",
+  "zone": "Foundry",
+  "source": "animations",
+  "id": "knight",
+  "path": "art/animations/Foundry/knight",
+  "cell": 128,
+  "pivot": [
+   64,
+   119
+  ],
+  "category": "elite",
+  "clips": 26,
+  "columns": 6,
+  "frameData": "base/sequences.json",
+  "fullKey": "animations/knight"
+ },
+ {
+  "name": "Brass Foreman",
+  "zone": "Foundry",
+  "source": "animations",
+  "id": "foreman",
+  "path": "art/animations/Foundry/foreman",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "boss",
+  "clips": 26,
+  "columns": 6,
+  "frameData": "base/sequences.json",
+  "fullKey": "animations/foreman"
+ },
+ {
+  "name": "Clinker",
+  "zone": "Foundry",
+  "source": "expansion",
+  "id": "clinker",
+  "path": "art/new-mobs/Foundry/clinker",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "rework",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/clinker"
+ },
+ {
+  "name": "Cinder Hound",
+  "zone": "Foundry",
+  "source": "expansion",
+  "id": "hound",
+  "path": "art/new-mobs/Foundry/hound",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "rework",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/hound"
+ },
+ {
+  "name": "Bellows",
+  "zone": "Foundry",
+  "source": "expansion",
+  "id": "bellows",
+  "path": "art/new-mobs/Foundry/bellows",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "rework",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/bellows"
+ },
+ {
+  "name": "Flue Imp",
+  "zone": "Foundry",
+  "source": "expansion",
+  "id": "flue",
+  "path": "art/new-mobs/Foundry/flue",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "newMob",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/flue"
+ },
+ {
+  "name": "Rivet Ram",
+  "zone": "Foundry",
+  "source": "expansion",
+  "id": "rivet",
+  "path": "art/new-mobs/Foundry/rivet",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "newMob",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/rivet"
+ },
+ {
+  "name": "Anchorite",
+  "zone": "Foundry",
+  "source": "expansion",
+  "id": "anchorite",
+  "path": "art/new-mobs/Foundry/anchorite",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "newMob",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/anchorite"
+ },
+ {
+  "name": "Father Furnace",
+  "zone": "Foundry",
+  "source": "expansion",
+  "id": "kilnfather",
+  "path": "art/new-bosses/Foundry/kilnfather",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "districtBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/kilnfather"
+ },
+ {
+  "name": "Gratekeeper",
+  "zone": "Foundry",
+  "source": "expansion",
+  "id": "grate",
+  "path": "art/new-bosses/Foundry/grate",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "subBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/grate"
+ },
+ {
+  "name": "The Coal Wyrm",
+  "zone": "Foundry",
+  "source": "expansion",
+  "id": "coalwyrm",
+  "path": "art/new-bosses/Foundry/coalwyrm",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "secretBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/coalwyrm"
+ },
+ {
+  "name": "Lord of the Press",
+  "zone": "Foundry",
+  "source": "expansion",
+  "id": "presslord",
+  "path": "art/new-bosses/Foundry/presslord",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "districtBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/presslord"
+ },
+ {
+  "name": "Tongs",
+  "zone": "Foundry",
+  "source": "expansion",
+  "id": "tongsmith",
+  "path": "art/new-bosses/Foundry/tongsmith",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "subBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/tongsmith"
+ },
+ {
+  "name": "The Lodestone",
+  "zone": "Foundry",
+  "source": "expansion",
+  "id": "magnet",
+  "path": "art/new-bosses/Foundry/magnet",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "secretBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/magnet"
+ },
+ {
+  "name": "Captain Undertow",
+  "zone": "Foundry",
+  "source": "expansion",
+  "id": "undertow",
+  "path": "art/new-bosses/Foundry/undertow",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "districtBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/undertow"
+ },
+ {
+  "name": "The Chainman",
+  "zone": "Foundry",
+  "source": "expansion",
+  "id": "chainman",
+  "path": "art/new-bosses/Foundry/chainman",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "subBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/chainman"
+ },
+ {
+  "name": "Living Ballast",
+  "zone": "Foundry",
+  "source": "expansion",
+  "id": "ballast",
+  "path": "art/new-bosses/Foundry/ballast",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "secretBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/ballast"
+ },
+ {
+  "name": "Last Diver",
+  "zone": "Archive",
+  "source": "expansion",
+  "id": "diver",
+  "path": "art/new-bosses/Archive/diver",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "subBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/diver"
+ },
+ {
+  "name": "Scribe",
+  "zone": "Archive",
+  "source": "animations",
+  "id": "scribe",
+  "path": "art/animations/Archive/scribe",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "regular",
+  "clips": 26,
+  "columns": 6,
+  "frameData": "base/sequences.json",
+  "fullKey": "animations/scribe"
+ },
+ {
+  "name": "Clerk",
+  "zone": "Archive",
+  "source": "animations",
+  "id": "clerk",
+  "path": "art/animations/Archive/clerk",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "regular",
+  "clips": 26,
+  "columns": 6,
+  "frameData": "base/sequences.json",
+  "fullKey": "animations/clerk"
+ },
+ {
+  "name": "Proofreader",
+  "zone": "Archive",
+  "source": "animations",
+  "id": "proofreader",
+  "path": "art/animations/Archive/proofreader",
+  "cell": 128,
+  "pivot": [
+   64,
+   119
+  ],
+  "category": "elite",
+  "clips": 26,
+  "columns": 6,
+  "frameData": "base/sequences.json",
+  "fullKey": "animations/proofreader"
+ },
+ {
+  "name": "The Index",
+  "zone": "Archive",
+  "source": "animations",
+  "id": "index",
+  "path": "art/animations/Archive/index",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "boss",
+  "clips": 26,
+  "columns": 6,
+  "frameData": "base/sequences.json",
+  "fullKey": "animations/index"
+ },
+ {
+  "name": "Silverfish",
+  "zone": "Archive",
+  "source": "expansion",
+  "id": "silverfish",
+  "path": "art/new-mobs/Archive/silverfish",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "rework",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/silverfish"
+ },
+ {
+  "name": "Folio",
+  "zone": "Archive",
+  "source": "expansion",
+  "id": "folio",
+  "path": "art/new-mobs/Archive/folio",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "rework",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/folio"
+ },
+ {
+  "name": "Blot",
+  "zone": "Archive",
+  "source": "expansion",
+  "id": "blot",
+  "path": "art/new-mobs/Archive/blot",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "rework",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/blot"
+ },
+ {
+  "name": "Blotling",
+  "zone": "Archive",
+  "source": "expansion",
+  "id": "blotling",
+  "path": "art/new-mobs/Archive/blotling",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "rework",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/blotling"
+ },
+ {
+  "name": "Star Nautilus",
+  "zone": "Archive",
+  "source": "expansion",
+  "id": "nautilus",
+  "path": "art/new-mobs/Archive/nautilus",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "newMob",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/nautilus"
+ },
+ {
+  "name": "Quillspine",
+  "zone": "Archive",
+  "source": "expansion",
+  "id": "quillspine",
+  "path": "art/new-mobs/Archive/quillspine",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "newMob",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/quillspine"
+ },
+ {
+  "name": "Pearl Widow",
+  "zone": "Archive",
+  "source": "expansion",
+  "id": "widow",
+  "path": "art/new-mobs/Archive/widow",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "newMob",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/widow"
+ },
+ {
+  "name": "The Unwritten Siren",
+  "zone": "Archive",
+  "source": "expansion",
+  "id": "siren",
+  "path": "art/new-bosses/Archive/siren",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "secretBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/siren"
+ },
+ {
+  "name": "Atlas of the Deep",
+  "zone": "Archive",
+  "source": "expansion",
+  "id": "atlas",
+  "path": "art/new-bosses/Archive/atlas",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "districtBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/atlas"
+ },
+ {
+  "name": "The Stargazer",
+  "zone": "Archive",
+  "source": "expansion",
+  "id": "stargazer",
+  "path": "art/new-bosses/Archive/stargazer",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "subBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/stargazer"
+ },
+ {
+  "name": "Moonray",
+  "zone": "Archive",
+  "source": "expansion",
+  "id": "moonray",
+  "path": "art/new-bosses/Archive/moonray",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "secretBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/moonray"
+ },
+ {
+  "name": "The Paper Admiral",
+  "zone": "Archive",
+  "source": "expansion",
+  "id": "admiral",
+  "path": "art/new-bosses/Archive/admiral",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "districtBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/admiral"
+ },
+ {
+  "name": "The Binder",
+  "zone": "Archive",
+  "source": "expansion",
+  "id": "binder",
+  "path": "art/new-bosses/Archive/binder",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "districtBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/binder"
+ },
+ {
+  "name": "The Eraser",
+  "zone": "Archive",
+  "source": "expansion",
+  "id": "eraser",
+  "path": "art/new-bosses/Archive/eraser",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "subBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/eraser"
+ },
+ {
+  "name": "The Palimpsest",
+  "zone": "Archive",
+  "source": "expansion",
+  "id": "palimpsest",
+  "path": "art/new-bosses/Archive/palimpsest",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "secretBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/palimpsest"
+ },
+ {
+  "name": "Cantor of Rain",
+  "zone": "Tower",
+  "source": "expansion",
+  "id": "cantor",
+  "path": "art/new-bosses/Tower/cantor",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "districtBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/cantor"
+ },
+ {
+  "name": "Toller",
+  "zone": "Tower",
+  "source": "animations",
+  "id": "toller",
+  "path": "art/animations/Tower/toller",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "regular",
+  "clips": 26,
+  "columns": 6,
+  "frameData": "base/sequences.json",
+  "fullKey": "animations/toller"
+ },
+ {
+  "name": "Roper",
+  "zone": "Tower",
+  "source": "animations",
+  "id": "roper",
+  "path": "art/animations/Tower/roper",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "regular",
+  "clips": 26,
+  "columns": 6,
+  "frameData": "base/sequences.json",
+  "fullKey": "animations/roper"
+ },
+ {
+  "name": "Sexton",
+  "zone": "Tower",
+  "source": "animations",
+  "id": "sexton",
+  "path": "art/animations/Tower/sexton",
+  "cell": 128,
+  "pivot": [
+   64,
+   119
+  ],
+  "category": "elite",
+  "clips": 26,
+  "columns": 6,
+  "frameData": "base/sequences.json",
+  "fullKey": "animations/sexton"
+ },
+ {
+  "name": "The Thirteenth Toll",
+  "zone": "Tower",
+  "source": "animations",
+  "id": "toll",
+  "path": "art/animations/Tower/toll",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "boss",
+  "clips": 26,
+  "columns": 6,
+  "frameData": "base/sequences.json",
+  "fullKey": "animations/toll"
+ },
+ {
+  "name": "Hourling",
+  "zone": "Tower",
+  "source": "expansion",
+  "id": "hourling",
+  "path": "art/new-mobs/Tower/hourling",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "rework",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/hourling"
+ },
+ {
+  "name": "Bellbat",
+  "zone": "Tower",
+  "source": "expansion",
+  "id": "bellbat",
+  "path": "art/new-mobs/Tower/bellbat",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "rework",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/bellbat"
+ },
+ {
+  "name": "Gargoyle",
+  "zone": "Tower",
+  "source": "expansion",
+  "id": "gargoyle",
+  "path": "art/new-mobs/Tower/gargoyle",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "rework",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/gargoyle"
+ },
+ {
+  "name": "Rainspout",
+  "zone": "Tower",
+  "source": "expansion",
+  "id": "spout",
+  "path": "art/new-mobs/Tower/spout",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "newMob",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/spout"
+ },
+ {
+  "name": "Hollow Regent",
+  "zone": "Tower",
+  "source": "expansion",
+  "id": "regent",
+  "path": "art/new-mobs/Tower/regent",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "newMob",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/regent"
+ },
+ {
+  "name": "Dial Seraph",
+  "zone": "Tower",
+  "source": "expansion",
+  "id": "seraph",
+  "path": "art/new-mobs/Tower/seraph",
+  "cell": 128,
+  "pivot": [
+   64,
+   108
+  ],
+  "category": "newMob",
+  "clips": 26,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/seraph"
+ },
+ {
+  "name": "Old Clapper",
+  "zone": "Tower",
+  "source": "expansion",
+  "id": "clapper",
+  "path": "art/new-bosses/Tower/clapper",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "subBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/clapper"
+ },
+ {
+  "name": "The Hush",
+  "zone": "Tower",
+  "source": "expansion",
+  "id": "hush",
+  "path": "art/new-bosses/Tower/hush",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "secretBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/hush"
+ },
+ {
+  "name": "The Usurper",
+  "zone": "Tower",
+  "source": "expansion",
+  "id": "usurper",
+  "path": "art/new-bosses/Tower/usurper",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "districtBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/usurper"
+ },
+ {
+  "name": "Crown Griffin",
+  "zone": "Tower",
+  "source": "expansion",
+  "id": "knight",
+  "path": "art/new-bosses/Tower/knight",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "subBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/knight"
+ },
+ {
+  "name": "The Fool in Red",
+  "zone": "Tower",
+  "source": "expansion",
+  "id": "jester",
+  "path": "art/new-bosses/Tower/jester",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "secretBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/jester"
+ },
+ {
+  "name": "The Pendulum",
+  "zone": "Tower",
+  "source": "expansion",
+  "id": "pendulum",
+  "path": "art/new-bosses/Tower/pendulum",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "subBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/pendulum"
+ },
+ {
+  "name": "High Meridian",
+  "zone": "Tower",
+  "source": "expansion",
+  "id": "meridian",
+  "path": "art/new-bosses/Tower/meridian",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "districtBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/meridian"
+ },
+ {
+  "name": "The Black Noon",
+  "zone": "Tower",
+  "source": "expansion",
+  "id": "eclipse",
+  "path": "art/new-bosses/Tower/eclipse",
+  "cell": 256,
+  "pivot": [
+   128,
+   216
+  ],
+  "category": "secretBoss",
+  "clips": 30,
+  "columns": 12,
+  "frameData": "art/clips.json",
+  "fullKey": "expansion/eclipse"
+ }
+]

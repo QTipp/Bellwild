@@ -1,0 +1,578 @@
+{
+  "cat.idle.s": {
+    "keys": [
+      "cat/S/idle/0",
+      "cat/S/idle/1",
+      "cat/S/idle/2",
+      "cat/S/idle/3",
+      "cat/S/idle/4",
+      "cat/S/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "cat.walk.s": {
+    "keys": [
+      "cat/S/walk/0",
+      "cat/S/walk/1",
+      "cat/S/walk/2",
+      "cat/S/walk/3",
+      "cat/S/walk/4",
+      "cat/S/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "cat.idle.sw": {
+    "keys": [
+      "cat/SW/idle/0",
+      "cat/SW/idle/1",
+      "cat/SW/idle/2",
+      "cat/SW/idle/3",
+      "cat/SW/idle/4",
+      "cat/SW/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "cat.walk.sw": {
+    "keys": [
+      "cat/SW/walk/0",
+      "cat/SW/walk/1",
+      "cat/SW/walk/2",
+      "cat/SW/walk/3",
+      "cat/SW/walk/4",
+      "cat/SW/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "cat.idle.w": {
+    "keys": [
+      "cat/W/idle/0",
+      "cat/W/idle/1",
+      "cat/W/idle/2",
+      "cat/W/idle/3",
+      "cat/W/idle/4",
+      "cat/W/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "cat.walk.w": {
+    "keys": [
+      "cat/W/walk/0",
+      "cat/W/walk/1",
+      "cat/W/walk/2",
+      "cat/W/walk/3",
+      "cat/W/walk/4",
+      "cat/W/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "cat.idle.nw": {
+    "keys": [
+      "cat/NW/idle/0",
+      "cat/NW/idle/1",
+      "cat/NW/idle/2",
+      "cat/NW/idle/3",
+      "cat/NW/idle/4",
+      "cat/NW/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "cat.walk.nw": {
+    "keys": [
+      "cat/NW/walk/0",
+      "cat/NW/walk/1",
+      "cat/NW/walk/2",
+      "cat/NW/walk/3",
+      "cat/NW/walk/4",
+      "cat/NW/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "cat.idle.n": {
+    "keys": [
+      "cat/N/idle/0",
+      "cat/N/idle/1",
+      "cat/N/idle/2",
+      "cat/N/idle/3",
+      "cat/N/idle/4",
+      "cat/N/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "cat.walk.n": {
+    "keys": [
+      "cat/N/walk/0",
+      "cat/N/walk/1",
+      "cat/N/walk/2",
+      "cat/N/walk/3",
+      "cat/N/walk/4",
+      "cat/N/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "cat.idle.ne": {
+    "keys": [
+      "cat/NE/idle/0",
+      "cat/NE/idle/1",
+      "cat/NE/idle/2",
+      "cat/NE/idle/3",
+      "cat/NE/idle/4",
+      "cat/NE/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "cat.walk.ne": {
+    "keys": [
+      "cat/NE/walk/0",
+      "cat/NE/walk/1",
+      "cat/NE/walk/2",
+      "cat/NE/walk/3",
+      "cat/NE/walk/4",
+      "cat/NE/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "cat.idle.e": {
+    "keys": [
+      "cat/E/idle/0",
+      "cat/E/idle/1",
+      "cat/E/idle/2",
+      "cat/E/idle/3",
+      "cat/E/idle/4",
+      "cat/E/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "cat.walk.e": {
+    "keys": [
+      "cat/E/walk/0",
+      "cat/E/walk/1",
+      "cat/E/walk/2",
+      "cat/E/walk/3",
+      "cat/E/walk/4",
+      "cat/E/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "cat.idle.se": {
+    "keys": [
+      "cat/SE/idle/0",
+      "cat/SE/idle/1",
+      "cat/SE/idle/2",
+      "cat/SE/idle/3",
+      "cat/SE/idle/4",
+      "cat/SE/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "cat.walk.se": {
+    "keys": [
+      "cat/SE/walk/0",
+      "cat/SE/walk/1",
+      "cat/SE/walk/2",
+      "cat/SE/walk/3",
+      "cat/SE/walk/4",
+      "cat/SE/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "duck.idle.s": {
+    "keys": [
+      "duck/S/idle/0",
+      "duck/S/idle/1",
+      "duck/S/idle/2",
+      "duck/S/idle/3",
+      "duck/S/idle/4",
+      "duck/S/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "duck.swim.s": {
+    "keys": [
+      "duck/S/walk/0",
+      "duck/S/walk/1",
+      "duck/S/walk/2",
+      "duck/S/walk/3",
+      "duck/S/walk/4",
+      "duck/S/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "duck.idle.sw": {
+    "keys": [
+      "duck/SW/idle/0",
+      "duck/SW/idle/1",
+      "duck/SW/idle/2",
+      "duck/SW/idle/3",
+      "duck/SW/idle/4",
+      "duck/SW/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "duck.swim.sw": {
+    "keys": [
+      "duck/SW/walk/0",
+      "duck/SW/walk/1",
+      "duck/SW/walk/2",
+      "duck/SW/walk/3",
+      "duck/SW/walk/4",
+      "duck/SW/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "duck.idle.w": {
+    "keys": [
+      "duck/W/idle/0",
+      "duck/W/idle/1",
+      "duck/W/idle/2",
+      "duck/W/idle/3",
+      "duck/W/idle/4",
+      "duck/W/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "duck.swim.w": {
+    "keys": [
+      "duck/W/walk/0",
+      "duck/W/walk/1",
+      "duck/W/walk/2",
+      "duck/W/walk/3",
+      "duck/W/walk/4",
+      "duck/W/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "duck.idle.nw": {
+    "keys": [
+      "duck/NW/idle/0",
+      "duck/NW/idle/1",
+      "duck/NW/idle/2",
+      "duck/NW/idle/3",
+      "duck/NW/idle/4",
+      "duck/NW/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "duck.swim.nw": {
+    "keys": [
+      "duck/NW/walk/0",
+      "duck/NW/walk/1",
+      "duck/NW/walk/2",
+      "duck/NW/walk/3",
+      "duck/NW/walk/4",
+      "duck/NW/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "duck.idle.n": {
+    "keys": [
+      "duck/N/idle/0",
+      "duck/N/idle/1",
+      "duck/N/idle/2",
+      "duck/N/idle/3",
+      "duck/N/idle/4",
+      "duck/N/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "duck.swim.n": {
+    "keys": [
+      "duck/N/walk/0",
+      "duck/N/walk/1",
+      "duck/N/walk/2",
+      "duck/N/walk/3",
+      "duck/N/walk/4",
+      "duck/N/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "duck.idle.ne": {
+    "keys": [
+      "duck/NE/idle/0",
+      "duck/NE/idle/1",
+      "duck/NE/idle/2",
+      "duck/NE/idle/3",
+      "duck/NE/idle/4",
+      "duck/NE/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "duck.swim.ne": {
+    "keys": [
+      "duck/NE/walk/0",
+      "duck/NE/walk/1",
+      "duck/NE/walk/2",
+      "duck/NE/walk/3",
+      "duck/NE/walk/4",
+      "duck/NE/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "duck.idle.e": {
+    "keys": [
+      "duck/E/idle/0",
+      "duck/E/idle/1",
+      "duck/E/idle/2",
+      "duck/E/idle/3",
+      "duck/E/idle/4",
+      "duck/E/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "duck.swim.e": {
+    "keys": [
+      "duck/E/walk/0",
+      "duck/E/walk/1",
+      "duck/E/walk/2",
+      "duck/E/walk/3",
+      "duck/E/walk/4",
+      "duck/E/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "duck.idle.se": {
+    "keys": [
+      "duck/SE/idle/0",
+      "duck/SE/idle/1",
+      "duck/SE/idle/2",
+      "duck/SE/idle/3",
+      "duck/SE/idle/4",
+      "duck/SE/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "duck.swim.se": {
+    "keys": [
+      "duck/SE/walk/0",
+      "duck/SE/walk/1",
+      "duck/SE/walk/2",
+      "duck/SE/walk/3",
+      "duck/SE/walk/4",
+      "duck/SE/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "duckling.idle.s": {
+    "keys": [
+      "duckling/S/idle/0",
+      "duckling/S/idle/1",
+      "duckling/S/idle/2",
+      "duckling/S/idle/3",
+      "duckling/S/idle/4",
+      "duckling/S/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "duckling.swim.s": {
+    "keys": [
+      "duckling/S/walk/0",
+      "duckling/S/walk/1",
+      "duckling/S/walk/2",
+      "duckling/S/walk/3",
+      "duckling/S/walk/4",
+      "duckling/S/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "duckling.idle.sw": {
+    "keys": [
+      "duckling/SW/idle/0",
+      "duckling/SW/idle/1",
+      "duckling/SW/idle/2",
+      "duckling/SW/idle/3",
+      "duckling/SW/idle/4",
+      "duckling/SW/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "duckling.swim.sw": {
+    "keys": [
+      "duckling/SW/walk/0",
+      "duckling/SW/walk/1",
+      "duckling/SW/walk/2",
+      "duckling/SW/walk/3",
+      "duckling/SW/walk/4",
+      "duckling/SW/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "duckling.idle.w": {
+    "keys": [
+      "duckling/W/idle/0",
+      "duckling/W/idle/1",
+      "duckling/W/idle/2",
+      "duckling/W/idle/3",
+      "duckling/W/idle/4",
+      "duckling/W/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "duckling.swim.w": {
+    "keys": [
+      "duckling/W/walk/0",
+      "duckling/W/walk/1",
+      "duckling/W/walk/2",
+      "duckling/W/walk/3",
+      "duckling/W/walk/4",
+      "duckling/W/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "duckling.idle.nw": {
+    "keys": [
+      "duckling/NW/idle/0",
+      "duckling/NW/idle/1",
+      "duckling/NW/idle/2",
+      "duckling/NW/idle/3",
+      "duckling/NW/idle/4",
+      "duckling/NW/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "duckling.swim.nw": {
+    "keys": [
+      "duckling/NW/walk/0",
+      "duckling/NW/walk/1",
+      "duckling/NW/walk/2",
+      "duckling/NW/walk/3",
+      "duckling/NW/walk/4",
+      "duckling/NW/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "duckling.idle.n": {
+    "keys": [
+      "duckling/N/idle/0",
+      "duckling/N/idle/1",
+      "duckling/N/idle/2",
+      "duckling/N/idle/3",
+      "duckling/N/idle/4",
+      "duckling/N/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "duckling.swim.n": {
+    "keys": [
+      "duckling/N/walk/0",
+      "duckling/N/walk/1",
+      "duckling/N/walk/2",
+      "duckling/N/walk/3",
+      "duckling/N/walk/4",
+      "duckling/N/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "duckling.idle.ne": {
+    "keys": [
+      "duckling/NE/idle/0",
+      "duckling/NE/idle/1",
+      "duckling/NE/idle/2",
+      "duckling/NE/idle/3",
+      "duckling/NE/idle/4",
+      "duckling/NE/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "duckling.swim.ne": {
+    "keys": [
+      "duckling/NE/walk/0",
+      "duckling/NE/walk/1",
+      "duckling/NE/walk/2",
+      "duckling/NE/walk/3",
+      "duckling/NE/walk/4",
+      "duckling/NE/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "duckling.idle.e": {
+    "keys": [
+      "duckling/E/idle/0",
+      "duckling/E/idle/1",
+      "duckling/E/idle/2",
+      "duckling/E/idle/3",
+      "duckling/E/idle/4",
+      "duckling/E/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "duckling.swim.e": {
+    "keys": [
+      "duckling/E/walk/0",
+      "duckling/E/walk/1",
+      "duckling/E/walk/2",
+      "duckling/E/walk/3",
+      "duckling/E/walk/4",
+      "duckling/E/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  },
+  "duckling.idle.se": {
+    "keys": [
+      "duckling/SE/idle/0",
+      "duckling/SE/idle/1",
+      "duckling/SE/idle/2",
+      "duckling/SE/idle/3",
+      "duckling/SE/idle/4",
+      "duckling/SE/idle/5"
+    ],
+    "loop": true,
+    "ms": 1200
+  },
+  "duckling.swim.se": {
+    "keys": [
+      "duckling/SE/walk/0",
+      "duckling/SE/walk/1",
+      "duckling/SE/walk/2",
+      "duckling/SE/walk/3",
+      "duckling/SE/walk/4",
+      "duckling/SE/walk/5"
+    ],
+    "loop": true,
+    "ms": 600
+  }
+}

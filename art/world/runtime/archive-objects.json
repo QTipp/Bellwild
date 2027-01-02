@@ -1,0 +1,262 @@
+{
+  "w": 768,
+  "h": 209,
+  "frames": {
+    "archive/specimen-jars/01": [
+      353,
+      1,
+      83,
+      83,
+      42,
+      64
+    ],
+    "archive/tidal-lectern/01": [
+      598,
+      1,
+      57,
+      72,
+      28,
+      67
+    ],
+    "archive/sealed-scrolls/01": [
+      103,
+      100,
+      69,
+      61,
+      34,
+      45
+    ],
+    "archive/deep-sea-coral/01": [
+      1,
+      100,
+      62,
+      70,
+      26,
+      57
+    ],
+    "archive/tangled-anchor/01": [
+      556,
+      1,
+      41,
+      74,
+      26,
+      71
+    ],
+    "archive/open-coffer/01": [
+      244,
+      1,
+      59,
+      90,
+      29,
+      75
+    ],
+    "archive/fossil-stand/01": [
+      707,
+      1,
+      37,
+      71,
+      21,
+      63
+    ],
+    "archive/tidal-siphon/01": [
+      656,
+      1,
+      50,
+      72,
+      23,
+      60
+    ],
+    "archive/specimen-cabinet/01": [
+      175,
+      1,
+      68,
+      91,
+      34,
+      76
+    ],
+    "archive/flooded-books/01": [
+      307,
+      100,
+      56,
+      52,
+      27,
+      39
+    ],
+    "archive/chart-tubes/01": [
+      64,
+      100,
+      38,
+      67,
+      19,
+      60
+    ],
+    "archive/dispatch-cases/01": [
+      1,
+      1,
+      82,
+      98,
+      41,
+      77
+    ],
+    "archive/quill-stand/01": [
+      437,
+      1,
+      50,
+      78,
+      18,
+      73
+    ],
+    "archive/cloister-rail/01": [
+      84,
+      1,
+      90,
+      91,
+      45,
+      70
+    ],
+    "archive/oyster-breakwater/01": [
+      488,
+      1,
+      67,
+      74,
+      35,
+      56
+    ],
+    "archive/stacks-sign/01": [
+      304,
+      1,
+      48,
+      87,
+      24,
+      84
+    ],
+    "archive/ribbon-kelp/01": [
+      364,
+      100,
+      49,
+      50,
+      21,
+      45
+    ],
+    "archive/pearl-clam/01": [
+      366,
+      171,
+      34,
+      23,
+      18,
+      16
+    ],
+    "archive/violet-fan/01": [
+      463,
+      100,
+      48,
+      47,
+      24,
+      42
+    ],
+    "archive/anemones/01": [
+      414,
+      100,
+      48,
+      49,
+      24,
+      44
+    ],
+    "archive/azure-crystal/01": [
+      173,
+      100,
+      34,
+      56,
+      22,
+      39
+    ],
+    "archive/tube-sponges/01": [
+      636,
+      100,
+      34,
+      40,
+      17,
+      31
+    ],
+    "archive/ink-pots/01": [
+      273,
+      171,
+      34,
+      31,
+      17,
+      24
+    ],
+    "archive/specimen-box/01": [
+      512,
+      100,
+      42,
+      45,
+      21,
+      35
+    ],
+    "archive/waterlogged-pages/01": [
+      72,
+      171,
+      72,
+      36,
+      36,
+      19
+    ],
+    "archive/chalk-runes/01": [
+      145,
+      171,
+      64,
+      34,
+      32,
+      17
+    ],
+    "archive/book-planks/01": [
+      208,
+      100,
+      98,
+      52,
+      50,
+      26
+    ],
+    "archive/tidal-stain/01": [
+      671,
+      100,
+      72,
+      39,
+      39,
+      17
+    ],
+    "archive/lost-pearls/01": [
+      210,
+      171,
+      62,
+      33,
+      29,
+      16
+    ],
+    "archive/ink-spill/01": [
+      555,
+      100,
+      80,
+      40,
+      40,
+      20
+    ],
+    "archive/wet-footsteps/01": [
+      308,
+      171,
+      57,
+      30,
+      32,
+      14
+    ],
+    "archive/glass-shards/01": [
+      1,
+      171,
+      70,
+      37,
+      37,
+      18
+    ]
+  }
+}

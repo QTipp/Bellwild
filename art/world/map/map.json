@@ -1,0 +1,227 @@
+{
+  "size": [
+    1672,
+    941
+  ],
+  "units": "source pixels from top left",
+  "nodes": [
+    {
+      "region": "hearth-quay",
+      "name": "Hearth Quay",
+      "chapter": "HOME",
+      "pin": [
+        301,
+        730
+      ],
+      "labelRect": [
+        119,
+        812,
+        342,
+        68
+      ],
+      "color": "#69e3c2",
+      "zonePins": [
+        {
+          "name": "Netmakers’ Row",
+          "xy": [
+            78,
+            647
+          ]
+        },
+        {
+          "name": "Lantern Square",
+          "xy": [
+            254,
+            596
+          ]
+        },
+        {
+          "name": "The Dry Dock",
+          "xy": [
+            485,
+            609
+          ]
+        }
+      ]
+    },
+    {
+      "region": "orchard",
+      "name": "The Orchard",
+      "chapter": "I",
+      "pin": [
+        248,
+        269
+      ],
+      "labelRect": [
+        101,
+        311,
+        328,
+        68
+      ],
+      "color": "#ff945c",
+      "zonePins": [
+        {
+          "name": "Press Hill",
+          "xy": [
+            175,
+            214
+          ]
+        },
+        {
+          "name": "The Red Orchard",
+          "xy": [
+            370,
+            295
+          ]
+        },
+        {
+          "name": "The Deer Sanctuary",
+          "xy": [
+            377,
+            179
+          ]
+        }
+      ]
+    },
+    {
+      "region": "foundry",
+      "name": "Brasswater",
+      "chapter": "II",
+      "pin": [
+        907,
+        206
+      ],
+      "labelRect": [
+        722.5,
+        265,
+        317,
+        68
+      ],
+      "color": "#ff6732",
+      "zonePins": [
+        {
+          "name": "Kiln Alley",
+          "xy": [
+            718,
+            144
+          ]
+        },
+        {
+          "name": "The Hammer Line",
+          "xy": [
+            902,
+            173
+          ]
+        },
+        {
+          "name": "Blackwater Works",
+          "xy": [
+            1070,
+            179
+          ]
+        }
+      ]
+    },
+    {
+      "region": "archive",
+      "name": "Drowned Archive",
+      "chapter": "III",
+      "pin": [
+        1365,
+        660
+      ],
+      "labelRect": [
+        1128.5,
+        791,
+        425,
+        68
+      ],
+      "color": "#a6afff",
+      "zonePins": [
+        {
+          "name": "Star Gallery",
+          "xy": [
+            1137,
+            655
+          ]
+        },
+        {
+          "name": "Drowned Stacks",
+          "xy": [
+            1341,
+            598
+          ]
+        },
+        {
+          "name": "The Tidal Vault",
+          "xy": [
+            1496,
+            638
+          ]
+        }
+      ]
+    },
+    {
+      "region": "crown-tower",
+      "name": "Crown Tower",
+      "chapter": "IV",
+      "pin": [
+        1411,
+        217
+      ],
+      "labelRect": [
+        1233.5,
+        301,
+        357,
+        68
+      ],
+      "color": "#fbd369",
+      "zonePins": [
+        {
+          "name": "The Carillon",
+          "xy": [
+            1302,
+            393
+          ]
+        },
+        {
+          "name": "Crown Court",
+          "xy": [
+            1359,
+            195
+          ]
+        },
+        {
+          "name": "The Astronomer’s Walk",
+          "xy": [
+            1509,
+            107
+          ]
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "from": "hearth-quay",
+      "to": "orchard",
+      "d": "M301 730 C523 737 485 551 403 465 Q295 390 248 269"
+    },
+    {
+      "from": "orchard",
+      "to": "foundry",
+      "d": "M248 269 C455 275 553 215 632 218 Q730 233 907 206"
+    },
+    {
+      "from": "foundry",
+      "to": "archive",
+      "d": "M907 206 C1046 330 1032 413 1012 490 S1120 682 1365 660"
+    },
+    {
+      "from": "archive",
+      "to": "crown-tower",
+      "d": "M1365 660 Q1588 604 1530 457 Q1486 303 1411 217"
+    }
+  ],
+  "routeMeaning": "Chapter order only. Travel remains subject to the story and current game routes."
+}

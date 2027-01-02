@@ -1,0 +1,32 @@
+BELLWILD   /   THE CONNECTED WORLD
+Message for Claude
+
+Please integrate this environment expansion into the latest Bellwild source. The world has grown from small encounters into much larger connected zones in the style of an isometric action RPG. It now has a world map, regional maps and a live minimap. Keep the existing travel system and use the current terrain, quest flags, doors and walkable geometry as the source of truth.
+
+Players should be able to recognise where they are with the minimap hidden. Avoid the copy-and-paste feeling of repeating the same trees, crates, stalls, walls or arrangements every screen. Treat the five regions as continuous places, each made up of three named neighbourhoods with its own history and landmark. Blend between them as the player travels. Retain existing names for story locations such as the Drowned Row, the Scriptorium and the Bell Mould within those neighbourhoods.
+
+START HERE
+
+1. Open Atlas.html after extracting the ZIP. Select a region, then a neighbourhood. Read WORLD-GUIDE.md for the fifteen story beats, return visits and prop lists. The zone designs are proposals. Preserve the latest project’s canonical quests and save IDs if they have changed.
+2. Add the pack under a new namespace. Keep existing heroes, enemies, Pip, interactive objects and previous scenery. Check the new artwork beside a 98 px adult. Use the current build pipeline so a rebuild keeps the additions. Read TECHNICAL.md for the atlas format and world-tools.mjs for a tested, optional sampler.
+3. Begin with a continuous route from Mara’s bakehouse across Lantern Square to the Dry Dock. Then furnish the other neighbourhoods. Place each of the 45 landmarks once in the whole world, including unique landmarks that have no quest attached. Mark an existing interactive prop separately if a drawing resembles it. Keep visual accents away from quest prompts.
+
+DESIGN THE ROUTE
+
+- Give each neighbourhood a recognisable arrival view, a landmark visible again from a second approach and one quiet stretch. Plan bends, overlooks, service paths and shortcuts around the terrain. Use a unique scene to explain each destination. A loaded wagon and a trail of grain should lead past the cider mill. A cracked spill channel should run from the casting floor towards the sluice.
+- Give each main route an optional detour that loops back where safe. Keep the current progression gates. Keep major discoveries and optional decisions in the correct order. Do not reintroduce loading screens at the old room boundaries.
+- Hand-place large architecture and scenery clusters. Vary silhouettes, spacing, sightlines, foreground and background heights. Keep a walking lane and a dodge lane through combat spaces. Use the actual navigation mesh and existing collision shapes. Keep bosses, red cords, winches, mirror positions, charges, pickups, entrances and interaction points clear.
+- Use the named pools in zones.json. Keep about a third of candidate areas quiet. Use a few meaningful clusters, such as wet boards, fish scales and one rack, with open space between them. Vary the number and position of the secondary pieces. Avoid repeating full clusters, even when rotated. Avoid mirroring strong directional lighting or rescaling buildings to create a false variant.
+- At a boundary, let isolated foreground details from the next neighbourhood appear first. Change ground accents and foliage over the next stretch. Reveal the destination landmark last. Respect the environment. Buoys belong in water, ash near machinery and warm windows on inhabited streets.
+- Use stable world coordinates and the same save or world seed. Reserve unique landmarks before scattering. Choose props once at authoring or map-generation time, and persist the result. Neighbouring chunks must agree about the edges. When a pool runs out, leave space. Never respawn decorations into new positions on camera entry.
+- Tie changes to existing events. Show the green route when Lio restores the seed. Stop a press after its furnace goes cold. Settle the folios beside a solved desk. These are visual responses. Keep the existing damage rules, encounter triggers, NPC dialogue, rewards, timings and all three endings.
+
+THREE MAP SCALES
+
+Use the overview PNG as the visual target. Draw the clean sea chart with live region labels, pins, current location and discovery state above it. Let the player pan and zoom and select a region. The dotted trail shows chapter order. Draw accessible travel paths from the actual travel graph and keep the ferry, diving bell and return trips. Do not unlock travel by tapping a preview pin.
+
+On region selection, show the connected explored terrain, named neighbourhoods, paths and discovered landmarks. Preserve fog of war and player position. The supplied pins are illustration coordinates. Link them to live world locations by ID. Never infer walkable positions from painted coastlines. Generate the minimap from the same game geometry, showing the player, nearby exits, current objective and essential nearby services. Hide decorative clutter on that layer. Keep touch targets at least 44 logical points and clear of phone safe areas.
+
+DELIVERY
+
+Test the full routes in both directions, including loading a previous save, re-entering a streamed area, returning each memory and resuming before the final decision. Check readability, depth sorting, transparency, the map layers and frame time with the busiest view on a phone. Run the project’s tests. Return the updated game source as a ZIP and list any assets or suggested changes you could not use, with the reason.

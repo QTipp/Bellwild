@@ -1,0 +1,206 @@
+{
+  "pixelsPerPoint": 2,
+  "items": {
+    "bezel": {
+      "w": 216,
+      "h": 216,
+      "mode": "fixed"
+    },
+    "bezel-sm": {
+      "w": 152,
+      "h": 152,
+      "mode": "fixed"
+    },
+    "btn": {
+      "w": 176,
+      "h": 88,
+      "mode": "nine-slice",
+      "insetPx": 23
+    },
+    "btn-go": {
+      "w": 176,
+      "h": 88,
+      "mode": "nine-slice",
+      "insetPx": 23
+    },
+    "btn-off": {
+      "w": 176,
+      "h": 88,
+      "mode": "nine-slice",
+      "insetPx": 23
+    },
+    "card": {
+      "w": 128,
+      "h": 128,
+      "mode": "nine-slice",
+      "insetPx": 30
+    },
+    "card-on": {
+      "w": 128,
+      "h": 128,
+      "mode": "nine-slice",
+      "insetPx": 30
+    },
+    "cloth": {
+      "w": 256,
+      "h": 96,
+      "mode": "nine-slice",
+      "insetPx": 23
+    },
+    "damask": {
+      "w": 128,
+      "h": 128,
+      "mode": "tile"
+    },
+    "fill-boss": {
+      "w": 32,
+      "h": 24,
+      "mode": "stretch-x"
+    },
+    "fill-hp": {
+      "w": 32,
+      "h": 24,
+      "mode": "stretch-x"
+    },
+    "fill-shield": {
+      "w": 32,
+      "h": 24,
+      "mode": "stretch-x"
+    },
+    "fill-xp": {
+      "w": 32,
+      "h": 12,
+      "mode": "stretch-x"
+    },
+    "gauge": {
+      "w": 224,
+      "h": 36,
+      "mode": "nine-slice",
+      "insetPx": 16
+    },
+    "hit": {
+      "w": 168,
+      "h": 168,
+      "mode": "fixed"
+    },
+    "knob": {
+      "w": 100,
+      "h": 100,
+      "mode": "fixed"
+    },
+    "medal": {
+      "w": 152,
+      "h": 152,
+      "mode": "fixed"
+    },
+    "medal-dim": {
+      "w": 152,
+      "h": 152,
+      "mode": "fixed"
+    },
+    "medal-on": {
+      "w": 152,
+      "h": 152,
+      "mode": "fixed"
+    },
+    "panel": {
+      "w": 224,
+      "h": 224,
+      "mode": "nine-slice",
+      "insetPx": 30
+    },
+    "paper": {
+      "w": 224,
+      "h": 224,
+      "mode": "nine-slice",
+      "insetPx": 30
+    },
+    "pip": {
+      "w": 40,
+      "h": 40,
+      "mode": "fixed"
+    },
+    "pip-full": {
+      "w": 40,
+      "h": 40,
+      "mode": "fixed"
+    },
+    "pip-on": {
+      "w": 40,
+      "h": 40,
+      "mode": "fixed"
+    },
+    "pole": {
+      "w": 420,
+      "h": 64,
+      "mode": "fixed"
+    },
+    "round": {
+      "w": 92,
+      "h": 92,
+      "mode": "fixed"
+    },
+    "rule": {
+      "w": 320,
+      "h": 28,
+      "mode": "fixed"
+    },
+    "skill": {
+      "w": 124,
+      "h": 124,
+      "mode": "fixed"
+    },
+    "skill-lit": {
+      "w": 124,
+      "h": 124,
+      "mode": "fixed"
+    },
+    "slot": {
+      "w": 120,
+      "h": 120,
+      "mode": "nine-slice",
+      "insetPx": 30
+    },
+    "slot-dim": {
+      "w": 120,
+      "h": 120,
+      "mode": "nine-slice",
+      "insetPx": 30
+    },
+    "slot-keep": {
+      "w": 120,
+      "h": 120,
+      "mode": "nine-slice",
+      "insetPx": 30
+    },
+    "slot-on": {
+      "w": 120,
+      "h": 120,
+      "mode": "nine-slice",
+      "insetPx": 30
+    },
+    "stage": {
+      "w": 224,
+      "h": 224,
+      "mode": "nine-slice",
+      "insetPx": 30
+    },
+    "stick": {
+      "w": 232,
+      "h": 232,
+      "mode": "fixed"
+    },
+    "tag": {
+      "w": 128,
+      "h": 84,
+      "mode": "nine-slice",
+      "insetPx": 23
+    },
+    "tag-on": {
+      "w": 128,
+      "h": 84,
+      "mode": "nine-slice",
+      "insetPx": 23
+    }
+  }
+}

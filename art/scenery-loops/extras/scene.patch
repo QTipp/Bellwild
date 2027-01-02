@@ -1,0 +1,23 @@
+--- a/src/render/scene.ts
++++ b/src/render/scene.ts
+@@ -1 +1,2 @@
++import { sceneryFrame } from './scenery-motion.ts';
+ // Draws one frame from a World. Reads the simulation, never changes it.
+@@ -26,3 +27,8 @@
+   async load() { const [f, w] = await Promise.all([strip('floor'), strip('wall')]); this.gl.array('floor', f.data, f.w, f.h, f.names.length); this.gl.array('wall', w.data, w.w, w.h, w.names.length); this.layers = { floor: f.names, wall: w.names }; await this.need('scene', 'bough', 'font'); }
+-  async need(...names: string[]) { await Promise.all(names.map(async n => { if (this.gl.tex[n]) return; const a = await atlas(n); this.atl[n] = a; this.gl.atlas(n, a.img, a.w, a.h); })); }
++  async need(...names: string[]) {
++    const all = new Set(names)
++    for (const key of names) {
++      if (key === 'scene' || /^scene[234]$/.test(key)) all.add(key.replace('scene', 'env'))
++    }
++    await Promise.all(Array.from(all).map(async n => { if (this.gl.tex[n]) return; const a = await atlas(n); this.atl[n] = a; this.gl.atlas(n, a.img, a.w, a.h); })); }
+   /** Loads character sheets exactly as supplied. With `only`, sheets no one here needs are let go, so memory stays small. */
+@@ -102,3 +108,6 @@
+     const HX = isoX(X, Z), HY = isoY(X, Z), HD = depth(X, Z); for (let i = 1; i < art.groups.length; i++) { const q = art.groups[i], gx = isoX((q.x0 + q.x1) / 2, (q.z0 + q.z1) / 2), gy = isoY(q.x1, q.z1), hw = (q.x1 - q.x0 + q.z1 - q.z0) * 22 + 10, R4 = q.rect, hid = (x: number, y: number, d: number) => !!R4 && d < R4[4] - 0.1 && x > R4[0] + 4 && x < R4[0] + R4[2] - 4 && y > R4[1] + 24 && y - 64 < R4[1] + R4[3], behind = R4 ? hid(HX, HY, HD) || w.foes.some(f => !f.dead && f.rank !== 'object' && hid(isoX(f.x, f.z), isoY(f.x, f.z), depth(f.x, f.z))) : HD < depth(q.x1, q.z1) - 0.35 && Math.abs(HX - gx) < hw && HY < gy + 6 && HY > gy - q.h * 54 - (q.x1 - q.x0 + q.z1 - q.z0) * 22; const to = behind ? q.min ?? 0.34 : 1; this.fade[i] += clamp(to - this.fade[i], -dt * 4, dt * 4); }
+-    for (const s of art.placed) { if (s.id && this.hide.has(s.id)) continue; const px = isoX(s.x, s.z), py = isoY(s.x, s.z, s.y); if (!vis(px, py - 100)) continue; const l = this.tone(s.x, s.z, 0.72, 0.96, 1.12), m = s.blur > 0.3 ? 0.84 : 1; const sh = this.sheet(s.f); if (sh) this.sprite(sh, s.f, px, py, depth(s.x, s.z, s.y), [l[0] * m, l[1] * m, l[2] * m], { sway: s.sway, slope: s.slope, box: s.box, blur: s.blur, alpha: s.group ? this.fade[s.group] : 1, lift: s.tag === 'boat' ? Math.round(Math.sin(T * 1.1 + s.x) * 2) : 0 }); if (s.y === 0 && !s.blur && s.shade !== 0) { if (s.shade) { const [hx, hz, sq] = s.shade; if (sq) this.block(s.x + 0.12, s.z + 0.06, hx + 0.1, hz + 0.08, 0.4); else this.shadow(s.x + 0.1, s.z + 0.04, hx, 0.38); } else if (!/^(tuft|bush)/.test(s.f)) this.shadow(s.x + 0.12, s.z + 0.05, s.sway > 1 ? 0.8 : 0.52, 0.36); } }
++    for (const s of art.placed) { if (s.id && this.hide.has(s.id)) continue; const px = isoX(s.x, s.z), py = isoY(s.x, s.z, s.y); if (!vis(px, py - 100)) continue; const l = this.tone(s.x, s.z, 0.72, 0.96, 1.12), m = s.blur > 0.3 ? 0.84 : 1; const sh = this.sheet(s.f);
++      const motion = sceneryFrame(sh, s.f, T, s.x, s.z);
++      const anim = motion && this.atl[motion[0]]?.frames[motion[1]] ? motion : undefined;
++      if (sh) this.sprite(anim?.[0] ?? sh, anim?.[1] ?? s.f, px, py, depth(s.x, s.z, s.y), [l[0] * m, l[1] * m, l[2] * m], { sway: anim ? 0 : s.sway, slope: s.slope, box: s.box, blur: s.blur, alpha: s.group ? this.fade[s.group] : 1, lift: s.tag === 'boat' ? Math.round(Math.sin(T * 1.1 + s.x) * 2) : 0 }); if (s.y === 0 && !s.blur && s.shade !== 0) { if (s.shade) { const [hx, hz, sq] = s.shade; if (sq) this.block(s.x + 0.12, s.z + 0.06, hx + 0.1, hz + 0.08, 0.4); else this.shadow(s.x + 0.1, s.z + 0.04, hx, 0.38); } else if (!/^(tuft|bush)/.test(s.f)) this.shadow(s.x + 0.12, s.z + 0.05, s.sway > 1 ? 0.8 : 0.52, 0.36); } }
+     // lamps

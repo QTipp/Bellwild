@@ -1,0 +1,774 @@
+{
+  "w": 1024,
+  "h": 475,
+  "frames": {
+    "foundry/steam-stack/01": [
+      452,
+      1,
+      40,
+      120,
+      20,
+      110
+    ],
+    "foundry/steam-stack/02": [
+      247,
+      1,
+      40,
+      123,
+      20,
+      113
+    ],
+    "foundry/steam-stack/03": [
+      288,
+      1,
+      40,
+      123,
+      20,
+      113
+    ],
+    "foundry/steam-stack/04": [
+      329,
+      1,
+      40,
+      123,
+      20,
+      113
+    ],
+    "foundry/steam-stack/05": [
+      124,
+      1,
+      40,
+      124,
+      20,
+      114
+    ],
+    "foundry/steam-stack/06": [
+      165,
+      1,
+      40,
+      124,
+      20,
+      114
+    ],
+    "foundry/steam-stack/07": [
+      1,
+      1,
+      40,
+      125,
+      20,
+      115
+    ],
+    "foundry/steam-stack/08": [
+      42,
+      1,
+      40,
+      125,
+      20,
+      115
+    ],
+    "foundry/steam-stack/09": [
+      83,
+      1,
+      40,
+      125,
+      20,
+      115
+    ],
+    "foundry/steam-stack/10": [
+      206,
+      1,
+      40,
+      124,
+      20,
+      114
+    ],
+    "foundry/steam-stack/11": [
+      370,
+      1,
+      40,
+      123,
+      20,
+      113
+    ],
+    "foundry/steam-stack/12": [
+      411,
+      1,
+      40,
+      122,
+      20,
+      112
+    ],
+    "foundry/flying-embers/01": [
+      646,
+      330,
+      61,
+      60,
+      31,
+      57
+    ],
+    "foundry/flying-embers/02": [
+      314,
+      420,
+      64,
+      52,
+      30,
+      58
+    ],
+    "foundry/flying-embers/03": [
+      708,
+      330,
+      59,
+      60,
+      25,
+      63
+    ],
+    "foundry/flying-embers/04": [
+      768,
+      330,
+      63,
+      57,
+      29,
+      59
+    ],
+    "foundry/flying-embers/05": [
+      889,
+      330,
+      63,
+      55,
+      31,
+      60
+    ],
+    "foundry/flying-embers/06": [
+      440,
+      420,
+      55,
+      52,
+      26,
+      59
+    ],
+    "foundry/flying-embers/07": [
+      583,
+      330,
+      62,
+      60,
+      31,
+      63
+    ],
+    "foundry/flying-embers/08": [
+      1,
+      420,
+      65,
+      54,
+      35,
+      59
+    ],
+    "foundry/flying-embers/09": [
+      131,
+      420,
+      60,
+      53,
+      35,
+      59
+    ],
+    "foundry/flying-embers/10": [
+      520,
+      330,
+      62,
+      61,
+      35,
+      63
+    ],
+    "foundry/flying-embers/11": [
+      67,
+      420,
+      63,
+      53,
+      33,
+      58
+    ],
+    "foundry/flying-embers/12": [
+      832,
+      330,
+      56,
+      56,
+      30,
+      55
+    ],
+    "foundry/rocker-hammer/01": [
+      379,
+      127,
+      62,
+      105,
+      31,
+      89
+    ],
+    "foundry/rocker-hammer/02": [
+      442,
+      127,
+      62,
+      105,
+      31,
+      89
+    ],
+    "foundry/rocker-hammer/03": [
+      505,
+      127,
+      62,
+      105,
+      31,
+      89
+    ],
+    "foundry/rocker-hammer/04": [
+      568,
+      127,
+      62,
+      105,
+      31,
+      89
+    ],
+    "foundry/rocker-hammer/05": [
+      682,
+      1,
+      62,
+      107,
+      31,
+      91
+    ],
+    "foundry/rocker-hammer/06": [
+      556,
+      1,
+      62,
+      110,
+      31,
+      94
+    ],
+    "foundry/rocker-hammer/07": [
+      493,
+      1,
+      62,
+      111,
+      31,
+      95
+    ],
+    "foundry/rocker-hammer/08": [
+      619,
+      1,
+      62,
+      109,
+      31,
+      93
+    ],
+    "foundry/rocker-hammer/09": [
+      631,
+      127,
+      62,
+      105,
+      31,
+      89
+    ],
+    "foundry/rocker-hammer/10": [
+      694,
+      127,
+      62,
+      105,
+      31,
+      89
+    ],
+    "foundry/rocker-hammer/11": [
+      757,
+      127,
+      62,
+      105,
+      31,
+      89
+    ],
+    "foundry/rocker-hammer/12": [
+      820,
+      127,
+      62,
+      105,
+      31,
+      89
+    ],
+    "foundry/forge-pennant/01": [
+      155,
+      127,
+      47,
+      107,
+      27,
+      115
+    ],
+    "foundry/forge-pennant/02": [
+      54,
+      127,
+      51,
+      107,
+      27,
+      115
+    ],
+    "foundry/forge-pennant/03": [
+      861,
+      1,
+      55,
+      107,
+      27,
+      115
+    ],
+    "foundry/forge-pennant/04": [
+      745,
+      1,
+      57,
+      107,
+      27,
+      115
+    ],
+    "foundry/forge-pennant/05": [
+      803,
+      1,
+      57,
+      107,
+      27,
+      115
+    ],
+    "foundry/forge-pennant/06": [
+      917,
+      1,
+      55,
+      107,
+      27,
+      115
+    ],
+    "foundry/forge-pennant/07": [
+      1,
+      127,
+      52,
+      107,
+      27,
+      115
+    ],
+    "foundry/forge-pennant/08": [
+      106,
+      127,
+      48,
+      107,
+      27,
+      115
+    ],
+    "foundry/forge-pennant/09": [
+      203,
+      127,
+      44,
+      107,
+      27,
+      115
+    ],
+    "foundry/forge-pennant/10": [
+      293,
+      127,
+      42,
+      107,
+      27,
+      115
+    ],
+    "foundry/forge-pennant/11": [
+      336,
+      127,
+      42,
+      107,
+      27,
+      115
+    ],
+    "foundry/forge-pennant/12": [
+      248,
+      127,
+      44,
+      107,
+      27,
+      115
+    ],
+    "foundry/slag-vent/01": [
+      923,
+      420,
+      60,
+      43,
+      30,
+      27
+    ],
+    "foundry/slag-vent/02": [
+      740,
+      420,
+      60,
+      47,
+      30,
+      31
+    ],
+    "foundry/slag-vent/03": [
+      618,
+      420,
+      60,
+      49,
+      30,
+      33
+    ],
+    "foundry/slag-vent/04": [
+      679,
+      420,
+      60,
+      48,
+      30,
+      32
+    ],
+    "foundry/slag-vent/05": [
+      862,
+      420,
+      60,
+      45,
+      30,
+      29
+    ],
+    "foundry/slag-vent/06": [
+      557,
+      420,
+      60,
+      50,
+      30,
+      34
+    ],
+    "foundry/slag-vent/07": [
+      192,
+      420,
+      60,
+      53,
+      30,
+      37
+    ],
+    "foundry/slag-vent/08": [
+      379,
+      420,
+      60,
+      52,
+      30,
+      36
+    ],
+    "foundry/slag-vent/09": [
+      253,
+      420,
+      60,
+      53,
+      30,
+      37
+    ],
+    "foundry/slag-vent/10": [
+      953,
+      330,
+      60,
+      55,
+      30,
+      39
+    ],
+    "foundry/slag-vent/11": [
+      496,
+      420,
+      60,
+      51,
+      30,
+      35
+    ],
+    "foundry/slag-vent/12": [
+      801,
+      420,
+      60,
+      47,
+      30,
+      31
+    ],
+    "foundry/burst-pipe/01": [
+      65,
+      235,
+      34,
+      92,
+      18,
+      85
+    ],
+    "foundry/burst-pipe/02": [
+      32,
+      235,
+      32,
+      93,
+      16,
+      86
+    ],
+    "foundry/burst-pipe/03": [
+      1,
+      235,
+      30,
+      94,
+      15,
+      87
+    ],
+    "foundry/burst-pipe/04": [
+      981,
+      127,
+      31,
+      94,
+      15,
+      87
+    ],
+    "foundry/burst-pipe/05": [
+      500,
+      235,
+      31,
+      92,
+      15,
+      85
+    ],
+    "foundry/burst-pipe/06": [
+      950,
+      127,
+      30,
+      96,
+      15,
+      89
+    ],
+    "foundry/burst-pipe/07": [
+      917,
+      127,
+      32,
+      99,
+      17,
+      92
+    ],
+    "foundry/burst-pipe/08": [
+      883,
+      127,
+      33,
+      101,
+      17,
+      94
+    ],
+    "foundry/burst-pipe/09": [
+      532,
+      235,
+      34,
+      91,
+      17,
+      84
+    ],
+    "foundry/burst-pipe/10": [
+      412,
+      330,
+      35,
+      89,
+      19,
+      82
+    ],
+    "foundry/burst-pipe/11": [
+      484,
+      330,
+      35,
+      88,
+      18,
+      81
+    ],
+    "foundry/burst-pipe/12": [
+      448,
+      330,
+      35,
+      89,
+      18,
+      82
+    ],
+    "foundry/signal-coil/01": [
+      236,
+      235,
+      32,
+      92,
+      16,
+      88
+    ],
+    "foundry/signal-coil/02": [
+      269,
+      235,
+      32,
+      92,
+      16,
+      88
+    ],
+    "foundry/signal-coil/03": [
+      302,
+      235,
+      32,
+      92,
+      16,
+      88
+    ],
+    "foundry/signal-coil/04": [
+      335,
+      235,
+      32,
+      92,
+      16,
+      88
+    ],
+    "foundry/signal-coil/05": [
+      100,
+      235,
+      33,
+      92,
+      16,
+      88
+    ],
+    "foundry/signal-coil/06": [
+      134,
+      235,
+      33,
+      92,
+      16,
+      88
+    ],
+    "foundry/signal-coil/07": [
+      368,
+      235,
+      32,
+      92,
+      16,
+      88
+    ],
+    "foundry/signal-coil/08": [
+      401,
+      235,
+      32,
+      92,
+      16,
+      88
+    ],
+    "foundry/signal-coil/09": [
+      434,
+      235,
+      32,
+      92,
+      16,
+      88
+    ],
+    "foundry/signal-coil/10": [
+      467,
+      235,
+      32,
+      92,
+      16,
+      88
+    ],
+    "foundry/signal-coil/11": [
+      168,
+      235,
+      33,
+      92,
+      17,
+      88
+    ],
+    "foundry/signal-coil/12": [
+      202,
+      235,
+      33,
+      92,
+      17,
+      88
+    ],
+    "foundry/ore-crusher/01": [
+      208,
+      330,
+      67,
+      89,
+      28,
+      76
+    ],
+    "foundry/ore-crusher/02": [
+      567,
+      235,
+      68,
+      89,
+      28,
+      76
+    ],
+    "foundry/ore-crusher/03": [
+      636,
+      235,
+      68,
+      89,
+      28,
+      76
+    ],
+    "foundry/ore-crusher/04": [
+      705,
+      235,
+      68,
+      89,
+      28,
+      76
+    ],
+    "foundry/ore-crusher/05": [
+      276,
+      330,
+      67,
+      89,
+      28,
+      76
+    ],
+    "foundry/ore-crusher/06": [
+      774,
+      235,
+      68,
+      89,
+      28,
+      76
+    ],
+    "foundry/ore-crusher/07": [
+      843,
+      235,
+      68,
+      89,
+      28,
+      76
+    ],
+    "foundry/ore-crusher/08": [
+      912,
+      235,
+      68,
+      89,
+      28,
+      76
+    ],
+    "foundry/ore-crusher/09": [
+      344,
+      330,
+      67,
+      89,
+      28,
+      76
+    ],
+    "foundry/ore-crusher/10": [
+      1,
+      330,
+      68,
+      89,
+      28,
+      76
+    ],
+    "foundry/ore-crusher/11": [
+      70,
+      330,
+      68,
+      89,
+      28,
+      76
+    ],
+    "foundry/ore-crusher/12": [
+      139,
+      330,
+      68,
+      89,
+      28,
+      76
+    ]
+  }
+}

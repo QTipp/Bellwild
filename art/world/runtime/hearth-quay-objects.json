@@ -1,0 +1,262 @@
+{
+  "w": 768,
+  "h": 209,
+  "frames": {
+    "hearth-quay/lobster-creels/01": [
+      56,
+      103,
+      56,
+      62,
+      28,
+      47
+    ],
+    "hearth-quay/herring-rack/01": [
+      393,
+      1,
+      62,
+      88,
+      31,
+      73
+    ],
+    "hearth-quay/ship-ribs/01": [
+      589,
+      1,
+      98,
+      85,
+      49,
+      65
+    ],
+    "hearth-quay/mending-bench/01": [
+      505,
+      1,
+      83,
+      86,
+      42,
+      67
+    ],
+    "hearth-quay/wash-tub/01": [
+      1,
+      103,
+      54,
+      67,
+      27,
+      56
+    ],
+    "hearth-quay/salt-sacks/01": [
+      217,
+      103,
+      46,
+      60,
+      23,
+      52
+    ],
+    "hearth-quay/market-scales/01": [
+      1,
+      1,
+      83,
+      101,
+      42,
+      82
+    ],
+    "hearth-quay/flower-bicycle/01": [
+      688,
+      1,
+      62,
+      84,
+      32,
+      72
+    ],
+    "hearth-quay/ice-bin/01": [
+      317,
+      103,
+      70,
+      57,
+      35,
+      39
+    ],
+    "hearth-quay/chandlery-shelf/01": [
+      148,
+      1,
+      70,
+      95,
+      35,
+      80
+    ],
+    "hearth-quay/rope-spools/01": [
+      264,
+      103,
+      52,
+      58,
+      26,
+      45
+    ],
+    "hearth-quay/quay-crates/01": [
+      219,
+      1,
+      82,
+      94,
+      41,
+      73
+    ],
+    "hearth-quay/harpoon-stand/01": [
+      85,
+      1,
+      62,
+      100,
+      31,
+      85
+    ],
+    "hearth-quay/net-fence/01": [
+      302,
+      1,
+      90,
+      91,
+      45,
+      70
+    ],
+    "hearth-quay/driftwood-barrier/01": [
+      487,
+      103,
+      73,
+      47,
+      37,
+      34
+    ],
+    "hearth-quay/ferry-sign/01": [
+      456,
+      1,
+      48,
+      87,
+      24,
+      84
+    ],
+    "hearth-quay/sea-lavender/01": [
+      648,
+      103,
+      41,
+      39,
+      22,
+      30
+    ],
+    "hearth-quay/oyster-bed/01": [
+      445,
+      171,
+      34,
+      22,
+      19,
+      14
+    ],
+    "hearth-quay/beach-grass/01": [
+      1,
+      171,
+      35,
+      37,
+      13,
+      33
+    ],
+    "hearth-quay/marsh-fern/01": [
+      561,
+      103,
+      43,
+      44,
+      23,
+      40
+    ],
+    "hearth-quay/lemon-pot/01": [
+      170,
+      103,
+      46,
+      61,
+      22,
+      53
+    ],
+    "hearth-quay/guild-pennants/01": [
+      113,
+      103,
+      56,
+      62,
+      28,
+      49
+    ],
+    "hearth-quay/tar-pots/01": [
+      236,
+      171,
+      34,
+      31,
+      17,
+      24
+    ],
+    "hearth-quay/tackle-box/01": [
+      605,
+      103,
+      42,
+      43,
+      21,
+      33
+    ],
+    "hearth-quay/fish-scales/01": [
+      170,
+      171,
+      65,
+      31,
+      39,
+      13
+    ],
+    "hearth-quay/flour-traces/01": [
+      271,
+      171,
+      57,
+      30,
+      32,
+      17
+    ],
+    "hearth-quay/wet-boards/01": [
+      388,
+      103,
+      98,
+      52,
+      49,
+      26
+    ],
+    "hearth-quay/tidal-foam/01": [
+      329,
+      171,
+      57,
+      30,
+      32,
+      15
+    ],
+    "hearth-quay/strewn-shells/01": [
+      103,
+      171,
+      66,
+      31,
+      35,
+      14
+    ],
+    "hearth-quay/torn-net/01": [
+      690,
+      103,
+      73,
+      38,
+      37,
+      19
+    ],
+    "hearth-quay/bootprints/01": [
+      387,
+      171,
+      57,
+      30,
+      32,
+      14
+    ],
+    "hearth-quay/scattered-coins/01": [
+      37,
+      171,
+      65,
+      33,
+      32,
+      18
+    ]
+  }
+}

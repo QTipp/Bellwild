@@ -1,0 +1,774 @@
+{
+  "w": 1024,
+  "h": 485,
+  "frames": {
+    "orchard/scarecrow/01": [
+      135,
+      109,
+      68,
+      94,
+      33,
+      92
+    ],
+    "orchard/scarecrow/02": [
+      338,
+      109,
+      63,
+      94,
+      28,
+      92
+    ],
+    "orchard/scarecrow/03": [
+      402,
+      109,
+      62,
+      94,
+      28,
+      92
+    ],
+    "orchard/scarecrow/04": [
+      586,
+      109,
+      57,
+      94,
+      28,
+      92
+    ],
+    "orchard/scarecrow/05": [
+      644,
+      109,
+      56,
+      94,
+      28,
+      92
+    ],
+    "orchard/scarecrow/06": [
+      701,
+      109,
+      56,
+      94,
+      28,
+      92
+    ],
+    "orchard/scarecrow/07": [
+      758,
+      109,
+      56,
+      94,
+      28,
+      92
+    ],
+    "orchard/scarecrow/08": [
+      815,
+      109,
+      56,
+      94,
+      28,
+      92
+    ],
+    "orchard/scarecrow/09": [
+      527,
+      109,
+      58,
+      94,
+      30,
+      92
+    ],
+    "orchard/scarecrow/10": [
+      465,
+      109,
+      61,
+      94,
+      33,
+      92
+    ],
+    "orchard/scarecrow/11": [
+      273,
+      109,
+      64,
+      94,
+      35,
+      92
+    ],
+    "orchard/scarecrow/12": [
+      204,
+      109,
+      68,
+      94,
+      36,
+      92
+    ],
+    "orchard/painted-butterflies/01": [
+      164,
+      296,
+      75,
+      72,
+      29,
+      112
+    ],
+    "orchard/painted-butterflies/02": [
+      536,
+      375,
+      86,
+      53,
+      42,
+      99
+    ],
+    "orchard/painted-butterflies/03": [
+      778,
+      434,
+      77,
+      39,
+      47,
+      84
+    ],
+    "orchard/painted-butterflies/04": [
+      416,
+      296,
+      83,
+      67,
+      41,
+      99
+    ],
+    "orchard/painted-butterflies/05": [
+      1,
+      296,
+      77,
+      78,
+      29,
+      105
+    ],
+    "orchard/painted-butterflies/06": [
+      139,
+      375,
+      84,
+      55,
+      40,
+      93
+    ],
+    "orchard/painted-butterflies/07": [
+      940,
+      434,
+      76,
+      17,
+      46,
+      76
+    ],
+    "orchard/painted-butterflies/08": [
+      523,
+      434,
+      86,
+      46,
+      44,
+      94
+    ],
+    "orchard/painted-butterflies/09": [
+      109,
+      434,
+      77,
+      49,
+      30,
+      94
+    ],
+    "orchard/painted-butterflies/10": [
+      856,
+      434,
+      83,
+      31,
+      42,
+      81
+    ],
+    "orchard/painted-butterflies/11": [
+      946,
+      296,
+      77,
+      58,
+      48,
+      100
+    ],
+    "orchard/painted-butterflies/12": [
+      79,
+      296,
+      84,
+      77,
+      44,
+      112
+    ],
+    "orchard/pollen-hive/01": [
+      670,
+      434,
+      47,
+      46,
+      23,
+      37
+    ],
+    "orchard/pollen-hive/02": [
+      367,
+      434,
+      47,
+      49,
+      24,
+      40
+    ],
+    "orchard/pollen-hive/03": [
+      61,
+      434,
+      47,
+      50,
+      24,
+      41
+    ],
+    "orchard/pollen-hive/04": [
+      623,
+      375,
+      47,
+      53,
+      23,
+      44
+    ],
+    "orchard/pollen-hive/05": [
+      392,
+      375,
+      47,
+      54,
+      23,
+      45
+    ],
+    "orchard/pollen-hive/06": [
+      440,
+      375,
+      47,
+      54,
+      24,
+      45
+    ],
+    "orchard/pollen-hive/07": [
+      224,
+      375,
+      47,
+      55,
+      24,
+      46
+    ],
+    "orchard/pollen-hive/08": [
+      671,
+      375,
+      47,
+      53,
+      23,
+      44
+    ],
+    "orchard/pollen-hive/09": [
+      488,
+      375,
+      47,
+      54,
+      23,
+      45
+    ],
+    "orchard/pollen-hive/10": [
+      779,
+      375,
+      47,
+      51,
+      24,
+      42
+    ],
+    "orchard/pollen-hive/11": [
+      827,
+      375,
+      47,
+      51,
+      24,
+      42
+    ],
+    "orchard/pollen-hive/12": [
+      475,
+      434,
+      47,
+      48,
+      23,
+      39
+    ],
+    "orchard/windsock/01": [
+      383,
+      1,
+      47,
+      107,
+      27,
+      115
+    ],
+    "orchard/windsock/02": [
+      282,
+      1,
+      51,
+      107,
+      27,
+      115
+    ],
+    "orchard/windsock/03": [
+      117,
+      1,
+      55,
+      107,
+      27,
+      115
+    ],
+    "orchard/windsock/04": [
+      1,
+      1,
+      57,
+      107,
+      27,
+      115
+    ],
+    "orchard/windsock/05": [
+      59,
+      1,
+      57,
+      107,
+      27,
+      115
+    ],
+    "orchard/windsock/06": [
+      173,
+      1,
+      55,
+      107,
+      27,
+      115
+    ],
+    "orchard/windsock/07": [
+      229,
+      1,
+      52,
+      107,
+      27,
+      115
+    ],
+    "orchard/windsock/08": [
+      334,
+      1,
+      48,
+      107,
+      27,
+      115
+    ],
+    "orchard/windsock/09": [
+      431,
+      1,
+      44,
+      107,
+      27,
+      115
+    ],
+    "orchard/windsock/10": [
+      521,
+      1,
+      42,
+      107,
+      27,
+      115
+    ],
+    "orchard/windsock/11": [
+      564,
+      1,
+      42,
+      107,
+      27,
+      115
+    ],
+    "orchard/windsock/12": [
+      476,
+      1,
+      44,
+      107,
+      27,
+      115
+    ],
+    "orchard/bonfire/01": [
+      875,
+      375,
+      59,
+      50,
+      30,
+      34
+    ],
+    "orchard/bonfire/02": [
+      272,
+      375,
+      59,
+      54,
+      30,
+      38
+    ],
+    "orchard/bonfire/03": [
+      332,
+      375,
+      59,
+      54,
+      30,
+      38
+    ],
+    "orchard/bonfire/04": [
+      719,
+      375,
+      59,
+      52,
+      30,
+      36
+    ],
+    "orchard/bonfire/05": [
+      187,
+      434,
+      59,
+      49,
+      30,
+      33
+    ],
+    "orchard/bonfire/06": [
+      247,
+      434,
+      59,
+      49,
+      30,
+      33
+    ],
+    "orchard/bonfire/07": [
+      935,
+      375,
+      59,
+      50,
+      30,
+      34
+    ],
+    "orchard/bonfire/08": [
+      1,
+      434,
+      59,
+      50,
+      30,
+      34
+    ],
+    "orchard/bonfire/09": [
+      307,
+      434,
+      59,
+      49,
+      30,
+      33
+    ],
+    "orchard/bonfire/10": [
+      415,
+      434,
+      59,
+      48,
+      30,
+      32
+    ],
+    "orchard/bonfire/11": [
+      718,
+      434,
+      59,
+      45,
+      30,
+      29
+    ],
+    "orchard/bonfire/12": [
+      610,
+      434,
+      59,
+      46,
+      30,
+      30
+    ],
+    "orchard/apple-fall/01": [
+      607,
+      1,
+      74,
+      106,
+      37,
+      101
+    ],
+    "orchard/apple-fall/02": [
+      753,
+      1,
+      76,
+      105,
+      38,
+      96
+    ],
+    "orchard/apple-fall/03": [
+      830,
+      1,
+      75,
+      102,
+      37,
+      91
+    ],
+    "orchard/apple-fall/04": [
+      1,
+      109,
+      72,
+      95,
+      36,
+      85
+    ],
+    "orchard/apple-fall/05": [
+      947,
+      205,
+      68,
+      80,
+      34,
+      87
+    ],
+    "orchard/apple-fall/06": [
+      884,
+      205,
+      62,
+      82,
+      31,
+      93
+    ],
+    "orchard/apple-fall/07": [
+      825,
+      205,
+      58,
+      86,
+      29,
+      99
+    ],
+    "orchard/apple-fall/08": [
+      72,
+      205,
+      56,
+      90,
+      28,
+      103
+    ],
+    "orchard/apple-fall/09": [
+      768,
+      205,
+      56,
+      87,
+      28,
+      106
+    ],
+    "orchard/apple-fall/10": [
+      74,
+      109,
+      60,
+      95,
+      30,
+      107
+    ],
+    "orchard/apple-fall/11": [
+      906,
+      1,
+      65,
+      101,
+      33,
+      106
+    ],
+    "orchard/apple-fall/12": [
+      682,
+      1,
+      70,
+      106,
+      35,
+      103
+    ],
+    "orchard/fireflies/01": [
+      761,
+      296,
+      50,
+      64,
+      25,
+      62
+    ],
+    "orchard/fireflies/02": [
+      500,
+      296,
+      62,
+      67,
+      32,
+      62
+    ],
+    "orchard/fireflies/03": [
+      627,
+      296,
+      67,
+      64,
+      32,
+      63
+    ],
+    "orchard/fireflies/04": [
+      70,
+      375,
+      68,
+      57,
+      33,
+      62
+    ],
+    "orchard/fireflies/05": [
+      695,
+      296,
+      65,
+      64,
+      33,
+      59
+    ],
+    "orchard/fireflies/06": [
+      563,
+      296,
+      63,
+      66,
+      31,
+      60
+    ],
+    "orchard/fireflies/07": [
+      240,
+      296,
+      48,
+      69,
+      23,
+      63
+    ],
+    "orchard/fireflies/08": [
+      353,
+      296,
+      62,
+      68,
+      29,
+      63
+    ],
+    "orchard/fireflies/09": [
+      812,
+      296,
+      67,
+      63,
+      34,
+      62
+    ],
+    "orchard/fireflies/10": [
+      1,
+      375,
+      68,
+      58,
+      34,
+      62
+    ],
+    "orchard/fireflies/11": [
+      880,
+      296,
+      65,
+      63,
+      31,
+      59
+    ],
+    "orchard/fireflies/12": [
+      289,
+      296,
+      63,
+      68,
+      31,
+      62
+    ],
+    "orchard/water-wheel/01": [
+      872,
+      109,
+      70,
+      90,
+      42,
+      77
+    ],
+    "orchard/water-wheel/02": [
+      129,
+      205,
+      70,
+      89,
+      42,
+      76
+    ],
+    "orchard/water-wheel/03": [
+      200,
+      205,
+      70,
+      89,
+      42,
+      76
+    ],
+    "orchard/water-wheel/04": [
+      271,
+      205,
+      70,
+      89,
+      42,
+      76
+    ],
+    "orchard/water-wheel/05": [
+      943,
+      109,
+      70,
+      90,
+      42,
+      77
+    ],
+    "orchard/water-wheel/06": [
+      342,
+      205,
+      70,
+      89,
+      42,
+      76
+    ],
+    "orchard/water-wheel/07": [
+      413,
+      205,
+      70,
+      89,
+      42,
+      76
+    ],
+    "orchard/water-wheel/08": [
+      484,
+      205,
+      70,
+      89,
+      42,
+      76
+    ],
+    "orchard/water-wheel/09": [
+      1,
+      205,
+      70,
+      90,
+      42,
+      77
+    ],
+    "orchard/water-wheel/10": [
+      555,
+      205,
+      70,
+      89,
+      42,
+      76
+    ],
+    "orchard/water-wheel/11": [
+      626,
+      205,
+      70,
+      89,
+      42,
+      76
+    ],
+    "orchard/water-wheel/12": [
+      697,
+      205,
+      70,
+      89,
+      42,
+      76
+    ]
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "w": 768,
+  "h": 192,
+  "frames": {
+    "foundry/slag-caps/01": [
+      380,
+      96,
+      64,
+      51,
+      32,
+      33
+    ],
+    "foundry/scrap-bin/01": [
+      424,
+      1,
+      74,
+      74,
+      37,
+      56
+    ],
+    "foundry/mould-table/01": [
+      257,
+      1,
+      83,
+      79,
+      41,
+      60
+    ],
+    "foundry/pipe-elbow/01": [
+      556,
+      1,
+      63,
+      71,
+      17,
+      58
+    ],
+    "foundry/rivet-bucket/01": [
+      445,
+      96,
+      48,
+      48,
+      24,
+      39
+    ],
+    "foundry/anvil-block/01": [
+      1,
+      96,
+      53,
+      60,
+      29,
+      49
+    ],
+    "foundry/hot-rails/01": [
+      55,
+      96,
+      90,
+      55,
+      45,
+      37
+    ],
+    "foundry/cooling-manifold/01": [
+      669,
+      1,
+      68,
+      70,
+      29,
+      55
+    ],
+    "foundry/safety-cage/01": [
+      204,
+      1,
+      52,
+      86,
+      26,
+      72
+    ],
+    "foundry/chain-drum/01": [
+      499,
+      1,
+      56,
+      74,
+      28,
+      61
+    ],
+    "foundry/cast-wheels/01": [
+      620,
+      1,
+      48,
+      71,
+      31,
+      55
+    ],
+    "foundry/ingot-skid/01": [
+      341,
+      1,
+      82,
+      78,
+      41,
+      57
+    ],
+    "foundry/coal-shovels/01": [
+      1,
+      1,
+      62,
+      94,
+      31,
+      79
+    ],
+    "foundry/riveted-fence/01": [
+      64,
+      1,
+      90,
+      91,
+      45,
+      70
+    ],
+    "foundry/slag-barricade/01": [
+      285,
+      96,
+      64,
+      52,
+      35,
+      31
+    ],
+    "foundry/kiln-sign/01": [
+      155,
+      1,
+      48,
+      87,
+      24,
+      84
+    ],
+    "foundry/brass-ore/01": [
+      350,
+      157,
+      52,
+      28,
+      33,
+      15
+    ],
+    "foundry/chimney-bricks/01": [
+      258,
+      157,
+      51,
+      30,
+      17,
+      13
+    ],
+    "foundry/heat-crystals/01": [
+      249,
+      96,
+      35,
+      53,
+      25,
+      40
+    ],
+    "foundry/iron-spikes/01": [
+      350,
+      96,
+      29,
+      52,
+      19,
+      38
+    ],
+    "foundry/copper-scrap/01": [
+      632,
+      96,
+      49,
+      36,
+      22,
+      20
+    ],
+    "foundry/bent-pins/01": [
+      310,
+      157,
+      39,
+      29,
+      23,
+      15
+    ],
+    "foundry/quenching-oil/01": [
+      165,
+      157,
+      34,
+      31,
+      17,
+      24
+    ],
+    "foundry/clinker-tub/01": [
+      130,
+      157,
+      34,
+      33,
+      17,
+      26
+    ],
+    "foundry/iron-shavings/01": [
+      68,
+      157,
+      61,
+      33,
+      27,
+      16
+    ],
+    "foundry/cinder-patch/01": [
+      682,
+      96,
+      62,
+      35,
+      27,
+      16
+    ],
+    "foundry/sleepers/01": [
+      146,
+      96,
+      102,
+      53,
+      51,
+      27
+    ],
+    "foundry/slag-spill/01": [
+      494,
+      96,
+      66,
+      38,
+      26,
+      20
+    ],
+    "foundry/bolts-and-nuts/01": [
+      1,
+      157,
+      66,
+      34,
+      37,
+      17
+    ],
+    "foundry/oil-stain/01": [
+      561,
+      96,
+      70,
+      36,
+      36,
+      17
+    ],
+    "foundry/soot-tracks/01": [
+      200,
+      157,
+      57,
+      30,
+      32,
+      17
+    ],
+    "foundry/molten-seams/01": [
+      403,
+      157,
+      59,
+      22,
+      6,
+      5
+    ]
+  }
+}

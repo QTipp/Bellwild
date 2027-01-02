@@ -1,0 +1,30 @@
+{
+  "spin": {
+    "keys": [
+      "crown/0",
+      "crown/1",
+      "crown/2",
+      "crown/3",
+      "crown/4",
+      "crown/5"
+    ],
+    "loop": true,
+    "durationMs": 600
+  },
+  "pulse": {
+    "keys": [
+      "heart/0",
+      "heart/1",
+      "heart/2",
+      "heart/3"
+    ],
+    "loop": true,
+    "durationMs": 760
+  },
+  "brassVariants": [
+    "bell-brass/0",
+    "bell-brass/1",
+    "bell-brass/2"
+  ],
+  "bread": "bread-roll/0"
+}

@@ -1,0 +1,102 @@
+{
+  "w": 1536,
+  "h": 605,
+  "frames": {
+    "crown-tower/singing-steeple/01": [
+      1,
+      1,
+      205,
+      396,
+      102,
+      362
+    ],
+    "crown-tower/empty-throne/01": [
+      1074,
+      1,
+      152,
+      246,
+      76,
+      216
+    ],
+    "crown-tower/great-orrery/01": [
+      1315,
+      1,
+      176,
+      224,
+      88,
+      196
+    ],
+    "crown-tower/rose-window/01": [
+      207,
+      1,
+      181,
+      319,
+      90,
+      301
+    ],
+    "crown-tower/fallen-king/01": [
+      126,
+      398,
+      242,
+      188,
+      121,
+      158
+    ],
+    "crown-tower/king-organ/01": [
+      389,
+      1,
+      246,
+      273,
+      123,
+      231
+    ],
+    "crown-tower/guardian-griffins/01": [
+      369,
+      398,
+      209,
+      179,
+      104,
+      157
+    ],
+    "crown-tower/broken-hour/01": [
+      1,
+      398,
+      124,
+      206,
+      62,
+      187
+    ],
+    "crown-tower/last-stair/01": [
+      636,
+      1,
+      213,
+      265,
+      106,
+      231
+    ],
+    "crown-tower/court-cypress/01": [
+      1227,
+      1,
+      87,
+      227,
+      43,
+      210
+    ],
+    "crown-tower/white-rose-spire/01": [
+      850,
+      1,
+      223,
+      248,
+      111,
+      226
+    ],
+    "crown-tower/sun-laurel/01": [
+      579,
+      398,
+      157,
+      155,
+      78,
+      137
+    ]
+  }
+}

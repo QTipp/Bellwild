@@ -1,0 +1,470 @@
+{
+  "w": 320,
+  "h": 224,
+  "frames": {
+    "finds/bent-spoon": [
+      0,
+      0,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/childs-mitten": [
+      40,
+      0,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/string-of-corks": [
+      80,
+      0,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/apple-wood-whistle": [
+      120,
+      0,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/sealed-honey-pot": [
+      160,
+      0,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/first-prize": [
+      200,
+      0,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/tin-of-rivets": [
+      240,
+      0,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/notched-stick": [
+      280,
+      0,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/lunch-tin": [
+      0,
+      28,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/dogs-collar": [
+      40,
+      28,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/furnace-gauge": [
+      80,
+      28,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/thumb-bell": [
+      120,
+      28,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/box-of-nibs": [
+      160,
+      28,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/bookmark": [
+      200,
+      28,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/school-primer": [
+      240,
+      28,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/registrars-seal": [
+      280,
+      28,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/folded-spectacles": [
+      0,
+      56,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/this-years-almanac": [
+      40,
+      56,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/watch-candle": [
+      80,
+      56,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/bell-rope-end": [
+      120,
+      56,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/tin-guard": [
+      160,
+      56,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/silver-rattle": [
+      200,
+      56,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/stair-key": [
+      240,
+      56,
+      28,
+      28,
+      14,
+      23
+    ],
+    "finds/glass-star": [
+      280,
+      56,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/warm-hands": [
+      0,
+      84,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/the-second-door": [
+      40,
+      84,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/wetfooted": [
+      80,
+      84,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/the-end-piece": [
+      120,
+      84,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/magpies-eye": [
+      160,
+      84,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/cold-iron": [
+      200,
+      84,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/tally-stick": [
+      240,
+      84,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/bell-wire": [
+      280,
+      84,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/running-stitch": [
+      0,
+      112,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/night-light": [
+      40,
+      112,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/crust-for-later": [
+      80,
+      112,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/loose-thread": [
+      120,
+      112,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/the-bellfounder": [
+      160,
+      112,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/the-long-answer": [
+      200,
+      112,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/second-thought": [
+      240,
+      112,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/pips-ribbon": [
+      280,
+      112,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/borrowed-light": [
+      0,
+      140,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/small-voices": [
+      40,
+      140,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/the-last-boat": [
+      80,
+      140,
+      28,
+      28,
+      14,
+      23
+    ],
+    "keepsakes/two-tides": [
+      120,
+      140,
+      28,
+      28,
+      14,
+      23
+    ],
+    "crown/0": [
+      160,
+      140,
+      22,
+      22,
+      11,
+      11
+    ],
+    "crown/1": [
+      200,
+      140,
+      22,
+      22,
+      11,
+      11
+    ],
+    "crown/2": [
+      240,
+      140,
+      22,
+      22,
+      11,
+      11
+    ],
+    "crown/3": [
+      280,
+      140,
+      22,
+      22,
+      11,
+      11
+    ],
+    "crown/4": [
+      0,
+      168,
+      22,
+      22,
+      11,
+      11
+    ],
+    "crown/5": [
+      40,
+      168,
+      22,
+      22,
+      11,
+      11
+    ],
+    "heart/0": [
+      80,
+      168,
+      22,
+      22,
+      11,
+      11
+    ],
+    "heart/1": [
+      120,
+      168,
+      22,
+      22,
+      11,
+      11
+    ],
+    "heart/2": [
+      160,
+      168,
+      22,
+      22,
+      11,
+      11
+    ],
+    "heart/3": [
+      200,
+      168,
+      22,
+      22,
+      11,
+      11
+    ],
+    "bell-brass/0": [
+      240,
+      168,
+      20,
+      20,
+      10,
+      10
+    ],
+    "bell-brass/1": [
+      280,
+      168,
+      20,
+      20,
+      10,
+      10
+    ],
+    "bell-brass/2": [
+      0,
+      196,
+      20,
+      20,
+      10,
+      10
+    ],
+    "bread-roll/0": [
+      40,
+      196,
+      34,
+      28,
+      17,
+      14
+    ]
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "name": "Pip",
+  "kind": "companion",
+  "group": "Companion",
+  "pivot": [
+    32,
+    52
+  ],
+  "cell": 64,
+  "description": "Kit’s stoat",
+  "clips": {
+    "idle": {
+      "ms": [
+        170,
+        160,
+        180,
+        210,
+        140,
+        140
+      ],
+      "total": 1000,
+      "loop": true,
+      "views": {
+        "s": {
+          "file": "pip/s.png",
+          "row": 0,
+          "sequence": "pip.sit.s"
+        },
+        "sw": {
+          "file": "pip/sw.png",
+          "row": 0,
+          "sequence": "pip.sit.sw"
+        },
+        "w": {
+          "file": "pip/w.png",
+          "row": 0,
+          "sequence": "pip.sit.w"
+        },
+        "nw": {
+          "file": "pip/nw.png",
+          "row": 0,
+          "sequence": "pip.sit.nw"
+        },
+        "n": {
+          "file": "pip/n.png",
+          "row": 0,
+          "sequence": "pip.sit.n"
+        },
+        "ne": {
+          "file": "pip/ne.png",
+          "row": 0,
+          "sequence": "pip.sit.ne"
+        },
+        "e": {
+          "file": "pip/e.png",
+          "row": 0,
+          "sequence": "pip.sit.e"
+        },
+        "se": {
+          "file": "pip/se.png",
+          "row": 0,
+          "sequence": "pip.sit.se"
+        }
+      }
+    },
+    "run": {
+      "ms": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "total": 420,
+      "loop": true,
+      "views": {
+        "s": {
+          "file": "pip/s.png",
+          "row": 1,
+          "sequence": "pip.run.s"
+        },
+        "sw": {
+          "file": "pip/sw.png",
+          "row": 1,
+          "sequence": "pip.run.sw"
+        },
+        "w": {
+          "file": "pip/w.png",
+          "row": 1,
+          "sequence": "pip.run.w"
+        },
+        "nw": {
+          "file": "pip/nw.png",
+          "row": 1,
+          "sequence": "pip.run.nw"
+        },
+        "n": {
+          "file": "pip/n.png",
+          "row": 1,
+          "sequence": "pip.run.n"
+        },
+        "ne": {
+          "file": "pip/ne.png",
+          "row": 1,
+          "sequence": "pip.run.ne"
+        },
+        "e": {
+          "file": "pip/e.png",
+          "row": 1,
+          "sequence": "pip.run.e"
+        },
+        "se": {
+          "file": "pip/se.png",
+          "row": 1,
+          "sequence": "pip.run.se"
+        }
+      }
+    },
+    "bite": {
+      "ms": [
+        50,
+        75,
+        65,
+        65,
+        75,
+        100
+      ],
+      "total": 430,
+      "loop": false,
+      "views": {
+        "s": {
+          "file": "pip/s.png",
+          "row": 2,
+          "sequence": "pip.bite.s"
+        },
+        "sw": {
+          "file": "pip/sw.png",
+          "row": 2,
+          "sequence": "pip.bite.sw"
+        },
+        "w": {
+          "file": "pip/w.png",
+          "row": 2,
+          "sequence": "pip.bite.w"
+        },
+        "nw": {
+          "file": "pip/nw.png",
+          "row": 2,
+          "sequence": "pip.bite.nw"
+        },
+        "n": {
+          "file": "pip/n.png",
+          "row": 2,
+          "sequence": "pip.bite.n"
+        },
+        "ne": {
+          "file": "pip/ne.png",
+          "row": 2,
+          "sequence": "pip.bite.ne"
+        },
+        "e": {
+          "file": "pip/e.png",
+          "row": 2,
+          "sequence": "pip.bite.e"
+        },
+        "se": {
+          "file": "pip/se.png",
+          "row": 2,
+          "sequence": "pip.bite.se"
+        }
+      },
+      "cue": "contact",
+      "cueFrame": 3,
+      "cueMs": 190
+    },
+    "scratch": {
+      "ms": [
+        80,
+        80,
+        65,
+        65,
+        75,
+        85
+      ],
+      "total": 450,
+      "loop": false,
+      "views": {
+        "s": {
+          "file": "pip/s.png",
+          "row": 3,
+          "sequence": "pip.scratch.s"
+        },
+        "sw": {
+          "file": "pip/sw.png",
+          "row": 3,
+          "sequence": "pip.scratch.sw"
+        },
+        "w": {
+          "file": "pip/w.png",
+          "row": 3,
+          "sequence": "pip.scratch.w"
+        },
+        "nw": {
+          "file": "pip/nw.png",
+          "row": 3,
+          "sequence": "pip.scratch.nw"
+        },
+        "n": {
+          "file": "pip/n.png",
+          "row": 3,
+          "sequence": "pip.scratch.n"
+        },
+        "ne": {
+          "file": "pip/ne.png",
+          "row": 3,
+          "sequence": "pip.scratch.ne"
+        },
+        "e": {
+          "file": "pip/e.png",
+          "row": 3,
+          "sequence": "pip.scratch.e"
+        },
+        "se": {
+          "file": "pip/se.png",
+          "row": 3,
+          "sequence": "pip.scratch.se"
+        }
+      },
+      "cue": "contact",
+      "cueFrame": 2,
+      "cueMs": 160
+    }
+  },
+  "moves": {
+    "idle": "sit"
+  }
+}
