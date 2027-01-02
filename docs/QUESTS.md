@@ -105,7 +105,7 @@ Keepsake: White blossom circlet.
 
 ### Wheels for a wedding
 
-*S19. Shortcuts, Press Hill. From “The oven on the hill”. Tobin asks. The note is in Orchard Causeway.*
+*S19. Shortcuts, Press Hill. From “The crooked bar”. Tobin asks. The note is in Orchard Causeway.*
 
 1. Orchard Causeway: Look at the rut
 2. Beat Husker
@@ -115,7 +115,7 @@ Opens the short lane past the bridal cart.
 
 ### Pruning season
 
-*S20. Shortcuts, The Red Orchard. From “A door in the orchard”. Lio asks. The note is in The Old Bridge.*
+*S20. Shortcuts, The Red Orchard. From “The crooked bar”. Lio asks. The note is in The Old Bridge.*
 
 1. The Old Bridge: Tap the ladder
 2. Beat Hookjaw
@@ -125,7 +125,7 @@ Opens a ladder over the flooded furrow.
 
 ### No hunting here
 
-*S21. Shortcuts, The Deer Sanctuary. From “A mouthful of salt”. Harl asks. The note is in The Root Court.*
+*S21. Shortcuts, The Deer Sanctuary. From “The crooked bar”. Harl asks. The note is in The Root Court.*
 
 1. The Root Court: Look at the arrows
 2. Beat Hartguard
@@ -135,7 +135,7 @@ Opens the tomb gate.
 
 ### When the hive falls quiet
 
-*S31. Secrets, Press Hill. From “The oven on the hill”. The first trace is in Orchard Causeway.*
+*S31. Secrets, Press Hill. From “The chain that still runs”. The first trace is in Orchard Causeway.*
 
 1. Orchard Causeway: Tap the hives. **One notch**, then **Two notches**, then **Three notches**
 2. “Call the Queen”, then beat Queen of the Skep
@@ -144,7 +144,7 @@ Keepsake: Wax coronet.
 
 ### The man who missed the harvest
 
-*S32. Secrets, The Red Orchard. From “A door in the orchard”. The first trace is in The Drowned Row.*
+*S32. Secrets, The Red Orchard. From “The chain that still runs”. The first trace is in The Drowned Row.*
 
 1. The Drowned Row: Straighten the stake (3 places)
 2. “Wake the scarecrow”, then beat The Last Scarecrow
@@ -153,7 +153,7 @@ Keepsake: Ragged ribbon.
 
 ### One voice short
 
-*S33. Secrets, The Deer Sanctuary. From “A mouthful of salt”. The first trace is in The Wayside Bell.*
+*S33. Secrets, The Deer Sanctuary. From “Rain inside the walls”. The first trace is in The Wayside Bell.*
 
 1. The Wayside Bell: Plant a white blossom (3 places)
 2. “Meet the choir”, then beat The Thorn Choir
@@ -162,7 +162,7 @@ Keepsake: Three-petal brooch.
 
 ### A chapel full of spring
 
-*S43. Off the path, The Deer Sanctuary. From “A mouthful of salt”. Harl asks. The note is in The Wayside Bell.*
+*S43. Off the path, The Deer Sanctuary. From “Rain inside the walls”. Harl asks. The note is in The Wayside Bell.*
 
 1. The Root Court: Watch the flowers
 2. Beat Prioress of Petals
@@ -235,7 +235,7 @@ Opens the floating gangway.
 
 ### A fire with no heat
 
-*S34. Secrets, Kiln Alley. From “The chain that still runs”. The first trace is in Sluice Row.*
+*S34. Secrets, Kiln Alley. From “Rain inside the walls”. The first trace is in Sluice Row.*
 
 1. Sluice Row: Reach into the chute
 2. Sluice Row: Put it in the brazier
@@ -245,7 +245,7 @@ Keepsake: Ember scales.
 
 ### North is uphill
 
-*S35. Secrets, The Hammer Line. From “Rain inside the walls”. The first trace is in The Casting Floor.*
+*S35. Secrets, The Hammer Line. From “What the brass remembers”. The first trace is in The Casting Floor.*
 
 1. The Casting Floor: Read the gauges. Turn each one to its red mark
 2. “Throw the last switch”, then beat The Lodestone
@@ -254,7 +254,7 @@ Keepsake: Twin pole clasp.
 
 ### The weight of a house
 
-*S36. Secrets, Blackwater Works. From “What the brass remembers”. The first trace is in The Bell Store.*
+*S36. Secrets, Blackwater Works. From “Eleven years of horseshoes”. The first trace is in The Bell Store.*
 
 1. The Bell Store: Try the links. Round with **A round hole**; Square with **A square one**; Long with **A long slot**
 2. “Haul on the chain”, then beat Living Ballast
@@ -263,7 +263,7 @@ Keepsake: Anchor seal.
 
 ### Pay the ferryman
 
-*S44. Off the path, Blackwater Works. From “What the brass remembers”. Tobin asks. The note is in The Bell Store.*
+*S44. Off the path, Blackwater Works. From “Eleven years of horseshoes”. Tobin asks. The note is in The Bell Store.*
 
 1. The Bell Store: Read the crew list
 2. Beat Captain Undertow
@@ -315,7 +315,7 @@ Opens the stair of light to the balcony.
 
 ### Letters on the loose
 
-*S26. Shortcuts, Drowned Stacks. After “The stair in the spine”. Wenna asks. The note is in The Copy Hall.*
+*S26. Shortcuts, Drowned Stacks. From “The name beside the ink”. Wenna asks. The note is in The Copy Hall.*
 
 1. The Copy Hall: Follow the smudges
 2. Beat The Eraser
@@ -335,7 +335,7 @@ Opens the divers’ ladder.
 
 ### A moon for a fish
 
-*S37. Secrets, Star Gallery. From “Beds below the stars”. The first trace is in The Flooded Stacks.*
+*S37. Secrets, Star Gallery. From “The stair in the spine”. The first trace is in The Flooded Stacks.*
 
 1. The Flooded Stacks: Look through the glass. Turn it until the picture sits right
 2. “Uncover the lamp”, then beat Moonray
@@ -344,7 +344,7 @@ Keepsake: Moonfin veil.
 
 ### The book beneath the book
 
-*S38. Secrets, Drowned Stacks. From “The stair in the spine”. The first trace is in The Scriptorium.*
+*S38. Secrets, Drowned Stacks. From “The name beside the ink”. The first trace is in The Scriptorium.*
 
 1. The Scriptorium: Pick up the margin (3 places)
 2. The Copy Hall: Join the halves. A fork with **Two legs**; A flat roof with **One straight leg**; A round shoulder with **A round foot**
@@ -354,7 +354,7 @@ Keepsake: Paper halo.
 
 ### A song without a singer
 
-*S39. Secrets, The Tidal Vault. From “The name beside the ink”. The first trace is in The Hall of Names.*
+*S39. Secrets, The Tidal Vault. From “The purple thumbprint”. The first trace is in The Hall of Names.*
 
 1. The Hall of Names: Play the basins. **Big shell, low**, then **Small shell, high**, then **Middle shell**
 2. “Sing the last note”, then beat The Unwritten Siren
@@ -363,7 +363,7 @@ Keepsake: Shell comb.
 
 ### The fleet in a drawer
 
-*S45. Off the path, The Tidal Vault. From “The name beside the ink”. Pell asks. The note is in The Hall of Names.*
+*S45. Off the path, The Tidal Vault. From “The purple thumbprint”. Pell asks. The note is in The Hall of Names.*
 
 1. The Hall of Names: Look under the skiff
 2. Beat The Paper Admiral
@@ -439,7 +439,7 @@ Opens the grille by the hourglass.
 
 ### A rest in the music
 
-*S40. Secrets, The Carillon. From “A lamp lit yesterday”. The first trace is in The Rain Gallery.*
+*S40. Secrets, The Carillon. From “The key left turning”. The first trace is in The Rain Gallery.*
 
 1. The Rain Gallery: Still the chimes. Tap each one while its mark is lit
 2. “Stand in the quiet”, then beat The Hush
@@ -448,7 +448,7 @@ Keepsake: A silent bell.
 
 ### The king’s good side
 
-*S41. Secrets, Crown Court. From “The key left turning”. The first trace is in The Dawn Before.*
+*S41. Secrets, Crown Court. From “Water at the last stair”. The first trace is in The Dawn Before.*
 
 1. The Dawn Before: Give the mask its smile. Turn it until the picture sits right
 2. “Take a bow”, then beat The Fool in Red
@@ -457,16 +457,16 @@ Keepsake: A painted smile.
 
 ### An eclipse indoors
 
-*S42. Secrets, The Astronomer’s Walk. From “Water at the last stair”. The first trace is in The First Dawn.*
+*S42. Secrets, The Astronomer’s Walk. From “The Thirteenth Toll”. The first trace is in The First Dawn.*
 
-1. The First Dawn: Turn the small orrery. Turn each one to its red mark
+1. The First Dawn: Turn the small orrery. Turn it until the picture sits right
 2. “Touch the black disc”, then beat The Black Noon
 
 Keepsake: A black sun pin.
 
 ### The shadow of tomorrow
 
-*S46. Off the path, The Astronomer’s Walk. From “Water at the last stair”. Sera asks, or Kit if you are playing Sera. The note is in The First Dawn.*
+*S46. Off the path, The Astronomer’s Walk. From “The Thirteenth Toll”. Sera asks, or Kit if you are playing Sera. The note is in The First Dawn.*
 
 1. Beat High Meridian
 2. The First Dawn: Turn the brass shade

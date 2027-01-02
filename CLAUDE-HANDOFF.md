@@ -17,25 +17,30 @@ The repository has the built game in `dist/web/`, which is what GitHub Pages ser
 
 ### The regions
 
+- Each region's wider ground is in a file of its own, such as `tools/places/orchard-wider.ts`, made of `Wider` pieces that `widen()` adds to the region. `scenes.ts` has the scenes and helpers. Coordinates are metres on the joined map as it was before any of this. New ground past the top or left edge moves the map's corner, and `dress.ts` writes by how much to `moved` in `world.json`. `src/sim/corner.ts` applies it to quest spots and verses, and the save keeps nothing that depends on it.
+- `spots` are the quiet corners. Each needs a name and a line under `nooks` in `story.json`. `sites` gives an optional boss its place and the area it belongs to.
+- Where the ground stands high, `fill` closes the gaps between gardens with lawn and hedges.
 - `tools/places/*.ts` is the world as it was set out by hand, one file to a region, in metres on the joined map: ground, houses, hedges, landmarks, scenes, packs and the rings of the optional bosses. `node tools/dress.ts` checks it, adds the small growth and writes `src/data/world.json`. Run it with no names after any change there or to the quests' pieces. It reports anything that stands on nothing, blocks a path or lets somebody walk round a gate.
 - A piece can answer to what has happened: `when` (it is only there then), `still` (it stops moving) and `lit`. Each takes a fact from `facts()` in `src/sim/places.ts`, such as `seed`, `done_dawn2`, `clear:court`, `st:sluice2.v1`, `q:S19` or `q:S04:1`. `!` turns one round and `&` joins two.
 - Supplied sheets are never written to. `tools/redraw.ts`, `tools/world.ts` and `tools/bestiary.ts` copy them and write only the lookups.
 
 ### The optional bosses
 
+- `from` in `chiefs.json` is the chapter each comes in, and `about()` in `sites.ts` reads it. A story that already has a record of its quest may meet it earlier.
 - `src/data/bestiary.json` is the pack's own layout, `chiefs.json` the 36 and how each fights, and `sites` in each file of `tools/places` says where they stand. `src/sim/sites.ts` seats them.
 - One wakes when she steps into its ring. `roomy()` in `src/sim/foes.ts` opens the ring as the fight starts, wider for Kit and Sera. Hidden ones have no body until their trace is solved (`key_<id>`) and she calls them.
 - Beating one writes `enc_<id>` once, in the same save as what it drops. None of them opens a gate or counts towards clearing an area.
 
 ### The campaign
 
+- The riddles' pictures are drawn in `tools/forge/pictures.ts` on the table in `pix.ts`, and the benches and wide pieces in `benches.ts`. `node tools/art.ts tokens` packs them into `assets/ui/tokens.png`, `boards.png` and five `bench-*.png`. `src/ui/riddles.ts` has one board for each kind of riddle. A name that starts with `c-` is one side of a decision, `g-` a keepsake and `v-` a sign of the rhyme.
 - **Chapters** are in `src/sim/chapters.ts`. `chapterOf(p)` works out the chapter from the flags and quests in the save, so there is nothing to keep in step. The words are in `src/data/quests.json` under `chapters`, `verses` and `asides`.
 - **The optional quests** are the rest of that file. Each has a `kind`, a `district`, the `chapter` it starts with, a `giver` or a `note`, its `steps`, and what it leaves. A step is a spot (`at`), several (`each`), somebody to beat (`foe`), somebody to talk to (`who`) or the seed (`memory`). It can hold a `puzzle` or the quest's `choice`. `src/sim/quests.ts` has every field with its meaning.
 - `src/sim/errands.ts` plays them: what is near, who wants a word, what follows an answer, and `finish()`, which pays and saves once. `Game` only asks it once the story has nothing to say.
 - A quest's record is `p.side['bw_s19']`. Keep those names and the order of the two choices.
 - **Shortcuts** are `way`: a bar that stays until the quest is done, and ground that is drawn from the start or only afterwards (`g`). `behind` names a story flag when the way crosses one of the story's gates. Both bars have to go.
 - **Riddles** have ten boards in `src/ui/riddles.ts`. To add one, give it a `kind` in `quests.ts`, an answer in `solution()` and a board. `tests/browser/errands.mjs` solves every one with a thumb on two sizes of phone.
-- **What is left in the world** is `left` and `way.props`, read by `src/sim/leavings.ts`. The pictures are in `tools/forge/trinkets.ts`, and the riddles' own in `tokens.ts`.
+- **What is left in the world** is `left` and `way.props`, read by `src/sim/leavings.ts`. The pictures are in `tools/forge/trinkets.ts`.
 - `docs/QUESTS.md` is the whole list with its answers. `node tools/questbook.ts` writes it.
 - **The hatch**: `Game.answered()` after the last note, then `review()`, then the page with the three endings. `witnesses()` says whose memory is missing and where it is. `endingLines()` in `conversations.ts` puts in what she did for the neighbours. The last line of each ending always stays last.
 

@@ -5,7 +5,9 @@
 // The valley floor lies a little lower than the road and goes on to the edge of the screen: apple rows and woods on the uphill side, where nothing is hidden by them, and low crops
 // on the near side. Two rivers cross it, at the Old Bridge and under the votive oak, and the brooks that feed them pass below every plank. Past the oak the ground has gone under.
 import { brook } from './shapes.ts';
+import { widen } from './scenes.ts';
 import type { Place } from './types.ts';
+import { WIDE, WIDER } from './orchard-wider.ts';
 type F = NonNullable<NonNullable<Place['ground']>['wild']>[number];
 /** The brooks. Each winds through the points given. */
 const BROOKS: F[] = [
@@ -17,23 +19,23 @@ const BROOKS: F[] = [
 ];
 /** Meadow. */
 const field = (...f: F[]): F[] => f.map(q => ({ ...q, t: 'grass' })), /** a wandering bank: rounded ends along a river */ bank = (z: number, r: number, ...xs: number[]): F[] => field(...xs.map((x, i) => ({ c: [x, z + [0, 1.2, -0.7, 0.6, -1.1][i % 5], r + [0, 0.7, -0.6, 0.4][i % 4]] }) as F));
-export const ORCHARD: Place = {
+export const ORCHARD: Place = widen({
   key: 'orchard', map: 'orchard', bank: 'grass', sunk: 0.45, verge: { t: 'grass', r: [1.5, 3], much: 0.86, not: [[36, 224, 50, 232], [36, 22, 44, 74], [14, 10, 36, 32]] },
   districts: {
     'press-hill': { areas: ['orchard1'], at: [41.5, 196], views: [[41.9, 224, 'cider-mill'], [32, 213.4, 'cider-mill'], [47.5, 187.6, 'brill-cottage']] },
     'red-orchard': { areas: ['orchard2', 'wayside', 'sidepath'], at: [43, 116], views: [[43.6, 113, 'votive-oak'], [47, 104.6, 'votive-oak'], [62.4, 112.4, 'harvest-wain'], [27.4, 27.4, 'lightning-tree']] },
-    'deer-sanctuary': { areas: ['court', 'wayside'], /* the chapel meadow, the tomb path and the lawns, counted from the wayside's own corner */ rects: [[29.8, -6, 70, 52]], at: [86.8, 62.8], views: [[66, 74, 'rose-chapel'], [56, 79.6, 'rose-chapel'], [72.4, 73.6, 'kings-rest']] },
+    'deer-sanctuary': { areas: ['court', 'wayside'], /* the chapel meadow, the tomb path, the lawns and the King's Wood, counted from the wayside's own corner */ rects: [[22, -46, 126, 52]], at: [86.8, 62.8], views: [[66, 74, 'rose-chapel'], [56, 79.6, 'rose-chapel'], [72.4, 73.6, 'kings-rest']] },
   },
   ground: {
     holes: BROOKS, wild: [
       // south of the Old Bridge, down to the landing
-      ...field({ r: [-20, 171, 128, 224] }, { c: [20, 230, 13] }, { c: [4, 236, 15] }, { c: [64, 228, 9.5] }, { c: [80, 233, 13] }, { c: [102, 238, 17] }, { c: [-10, 228, 14] }), ...bank(171, 5, -16, -8, 1, 10, 19, 28, 50, 58, 67, 76, 85, 95, 105, 116, 124),
+      ...field({ r: [-62, 171, 156, 224] }, { c: [20, 230, 13] }, { c: [4, 236, 15] }, { c: [64, 228, 9.5] }, { c: [80, 233, 13] }, { c: [102, 238, 17] }, { c: [-10, 228, 14] }, { c: [-30, 232, 15] }, { c: [-50, 230, 13] }, { c: [124, 236, 16] }, { c: [144, 230, 13] }), ...bank(171, 5, -58, -50, -41, -33, -24, -16, -8, 1, 10, 19, 28, 50, 58, 67, 76, 85, 95, 105, 116, 124, 133, 142, 151),
       // between the rivers
-      ...field({ r: [-20, 106, 128, 153] }), ...bank(153, 5, -14, -5, 5, 14, 23, 32, 48, 56, 66, 75, 84, 94, 104, 114, 123), ...bank(106, 4.6, -16, -7, 2, 11, 20, 29, 40, 62, 71, 80, 90, 100, 110, 120),
+      ...field({ r: [-62, 106, 156, 153] }), ...bank(153, 5, -58, -49, -40, -31, -23, -14, -5, 5, 14, 23, 32, 48, 56, 66, 75, 84, 94, 104, 114, 123, 132, 141, 150), ...bank(106, 4.6, -58, -50, -42, -33, -25, -16, -7, 2, 11, 20, 29, 40, 62, 71, 80, 90, 100, 110, 120, 129, 138, 147),
       // the north bank: woods round the Wayside Bell and the sanctuary
-      ...field({ r: [53, 46, 128, 88] }, { c: [56, 56, 7] }, { c: [64, 46, 9] }, { c: [80, 42, 11] }, { c: [100, 42, 13] }, { c: [44.5, 84, 3] }), ...bank(87.4, 4.4, 57, 66, 75, 84, 94, 104, 114, 123),
+      ...field({ r: [53, 8, 156, 88] }, { c: [56, 56, 7] }, { c: [64, 46, 9] }, { c: [80, 42, 11] }, { c: [100, 42, 13] }, { c: [44.5, 84, 3] }), ...bank(87.4, 4.4, 57, 66, 75, 84, 94, 104, 114, 123, 132, 141, 150), { c: [90, 90, 9] }, { c: [104, 92, 9] }, { c: [118, 92, 10] }, { c: [132, 91, 9] },
       // what is left above water west of the Drowned Row, and the high ground behind it
-      ...field({ r: [-20, 44, 24, 84] }, { c: [24, 52, 5] }, { c: [26, 63, 5.4] }, { c: [25, 75, 6] }, { c: [20, 86, 7] }, { c: [4, 88, 7] }, { c: [-10, 87, 8] }, { c: [6, 38, 10] }, { c: [-8, 30, 12] }, { c: [2, 12, 10] }, { c: [16, -2, 11] }, { c: [34, -4, 10] }, { c: [52, 2, 9] }, { c: [54, 14, 7] }, { c: [47, 8, 6.5] }, { c: [46, 17, 6] }, { c: [60, 26, 8] }, { c: [58, 40, 6] }),
+      ...field({ r: [-62, 10, 24, 84] }, { c: [24, 52, 5] }, { c: [26, 63, 5.4] }, { c: [25, 75, 6] }, { c: [20, 86, 7] }, { c: [4, 88, 7] }, { c: [-10, 87, 8] }, { c: [6, 38, 10] }, { c: [-8, 30, 12] }, { c: [2, 12, 10] }, { c: [16, -2, 11] }, { c: [34, -4, 10] }, { c: [52, 2, 9] }, { c: [54, 14, 7] }, { c: [47, 8, 6.5] }, { c: [46, 17, 6] }, { c: [60, 26, 8] }, { c: [58, 40, 6] }),
     ],
     land: [/* the meadow between the mill road and the press yard, and the slope up to the sanctuary */ { c: [35, 204, 3.6], t: 'grass' }, { c: [52, 199, 3.4], t: 'grass' }, { c: [60.6, 64.6, 3], t: 'grass' }, { c: [67, 91, 3.4], t: 'grass' }, { c: [73.6, 89.6, 3], t: 'grass' }, { c: [43.6, 96, 2.6], t: 'grass' },
       /* rings for the chiefs: the flower strip below the hives, the verge behind the cart, the clearing past the lightning tree, the chapel's outer lawn, the old tomb path, and the thicket behind the chapel */ { c: [63, 198, 6.5], t: 'grass' }, { c: [54.6, 214.6, 3.9], t: 'grass' }, { c: [39.5, 12.5, 6.5], t: 'grass' }, { c: [83.5, 84, 7.2], t: 'grass', of: 'wayside' }, { c: [68.5, 59, 5.5], t: 'grass' }, { r: [62, 57.4, 66, 64], t: 'grass' }, { c: [67.6, 95.2, 5.9], t: 'grass' }],
@@ -45,7 +47,7 @@ export const ORCHARD: Place = {
     /* by the lightning tree */ { c: [29, 19.4, 3.9], t: 'grass' }, { p: [31.5, 18, 35.5, 15, 3], t: 'cobblemoss' }, { p: [24.8, 24.8, 28.8, 20.6, 3.2], t: 'cobblemoss' },
     /* the sanctuary: a strip behind the road, and the chapel meadow */ { r: [60.4, 65.6, 75.2, 71.2], t: 'grass' }, { r: [60.4, 76.4, 76.6, 89.4], t: 'grass' }, { p: [63, 77, 65.4, 82, 2.6], t: 'cobblemoss' }, { r: [74.6, 80.6, 79, 87], t: 'grass', of: 'wayside' }, { p: [71, 82.6, 80, 84, 2.4], t: 'cobblemoss', of: 'wayside' },
   ], uncut: [[49.6, 215.8]] },
-  sites: { millwife: [42.5, 200, 6], husker: [52.9, 214.6, 4.6], queenbee: [63, 198, 5.6], graftking: [42.5, 115.4, 7], hookjaw: [68.4, 116, 5], scarecrow: [39.5, 12.5, 5.6], prioress: [83.5, 84, 6.2, 'wayside'], hartguard: [68.5, 59, 4.6], thornchoir: [67.6, 95.2, 5] },
+  /* each at the far end of somewhere, and never two in sight of one another */ sites: { millwife: [133, 186, 6, 'orchard1'], husker: [-27, 198, 4.8, 'orchard1'], queenbee: [90, 214, 5.6, 'orchard1'], graftking: [-25, 131, 7, 'orchard2'], hookjaw: [123, 118, 5, 'orchard2'], scarecrow: [39.5, 12.5, 5.6, 'sidepath'], prioress: [123, 84, 6.2, 'wayside'], hartguard: [63, 34.6, 4.6, 'wayside'], thornchoir: [121.6, 23.6, 5, 'wayside'] },
   houses: [
     // farms on the slopes
     { r: [8, 196, 14, 203], walls: 'stone', roof: 'rust', h: 2.75, up: 2.7, ridge: 'z' }, { r: [1, 186, 8.4, 191.4], walls: 'timber', roof: 'slate', h: 2.7, up: 2.6 }, { r: [16, 176, 22, 181.4], walls: 'lime', roof: 'teal', h: 2.72, up: 2.7 }, { r: [66, 174, 72.6, 179.6], walls: 'stone', roof: 'teal', h: 2.75, up: 2.7 },
@@ -55,13 +57,13 @@ export const ORCHARD: Place = {
   ],
   woods: [
     // apple rows, and woods further off. Nothing tall stands between you and the road
-    { on: { r: [-20, 170, 34, 224] }, rows: [7.6, 7.6], per: 0.82, of: ['=appletree', '=orchard/apple-tree'], apart: 5 }, { on: { r: [50, 168, 128, 232] }, rows: [7.6, 7.6], per: 0.82, of: ['=appletree', '=orchard/apple-tree'], apart: 5 }, { on: { r: [-20, 104, 128, 156] }, rows: [7.6, 7.6], per: 0.8, of: ['=appletree', '=orchard/apple-tree', '=cherry'], apart: 5 },
-    { on: { r: [53, 40, 128, 92] }, per: 3.4, of: ['w/birch-copse', 'w/windbreak-pines', 'w/coppice', '=cherry', 'w/crimson-maple'], apart: 7 }, { on: { r: [-20, -12, 30, 96] }, per: 3, of: ['w/windbreak-pines', 'w/coppice', 'w/birch-copse', '=deadtree'], apart: 8 }, { on: { r: [30, -14, 62, 46] }, per: 3, of: ['w/windbreak-pines', 'w/coppice', '=deadtree'], apart: 8 },
+    { on: { r: [-62, 170, 34, 224] }, rows: [7.6, 7.6], per: 0.82, of: ['=appletree', '=orchard/apple-tree'], apart: 5 }, { on: { r: [50, 168, 156, 232] }, rows: [7.6, 7.6], per: 0.82, of: ['=appletree', '=orchard/apple-tree'], apart: 5 }, { on: { r: [-62, 104, 156, 156] }, rows: [7.6, 7.6], per: 0.8, of: ['=appletree', '=orchard/apple-tree', '=cherry'], apart: 5 },
+    { on: { r: [53, 4, 156, 98] }, per: 3.4, of: ['w/birch-copse', 'w/windbreak-pines', 'w/coppice', '=cherry', 'w/crimson-maple'], apart: 7 }, { on: { r: [-62, -12, 30, 96] }, per: 3, of: ['w/windbreak-pines', 'w/coppice', 'w/birch-copse', '=deadtree'], apart: 8 }, { on: { r: [30, -14, 62, 46] }, per: 3, of: ['w/windbreak-pines', 'w/coppice', '=deadtree'], apart: 8 },
     // crops and hay on the near side
-    { on: { r: [-20, 176, 34, 226] }, rows: [2.3, 2.3], per: 0.5, of: ['w/barley-clump', 'w/barley-clump', 'w/grass-wind'], apart: 1.9, off: 1.4 }, { on: { r: [60, 184, 100, 204] }, rows: [2.3, 2.3], per: 0.62, of: ['w/barley-clump', 'w/grass-wind'], apart: 1.9, off: 1.4 }, { on: { r: [60, 132, 100, 150] }, rows: [2.3, 2.3], per: 0.6, of: ['w/barley-clump', 'w/grass-wind'], apart: 1.9, off: 1.4 }, { on: { r: [0, 134, 34, 152] }, rows: [2.3, 2.3], per: 0.6, of: ['w/barley-clump', 'w/grass-wind'], apart: 1.9, off: 1.4 },
+    { on: { r: [-62, 176, 34, 226], not: WIDE }, rows: [2.3, 2.3], per: 0.5, of: ['w/barley-clump', 'w/barley-clump', 'w/grass-wind'], apart: 1.9, off: 1.4, not: WIDE }, { on: { r: [60, 184, 156, 226], not: WIDE }, rows: [2.3, 2.3], per: 0.62, of: ['w/barley-clump', 'w/grass-wind'], apart: 1.9, off: 1.4, not: WIDE }, { on: { r: [60, 110, 156, 152], not: WIDE }, rows: [2.3, 2.3], per: 0.6, of: ['w/barley-clump', 'w/grass-wind'], apart: 1.9, off: 1.4, not: WIDE }, { on: { r: [-62, 110, 34, 152], not: WIDE }, rows: [2.3, 2.3], per: 0.6, of: ['w/barley-clump', 'w/grass-wind'], apart: 1.9, off: 1.4, not: WIDE },
     // hedges and wild flowers along the verges, and reeds by the water
-    { on: { r: [-20, 166, 128, 236] }, per: 20, of: ['=bush', '=bushw', '=bush', 'w/fern-bank', 'w/meadow-daisies', 'red-poppies', 'w/lupins', 'w/bramble-patch', '=bushp', 'w/thistles'], by: 3.2, off: 0.5 }, { on: { r: [-20, 100, 128, 158] }, per: 20, of: ['=bush', '=bushw', 'w/fern-bank', 'w/meadow-daisies', 'red-poppies', 'w/foxgloves', 'blackberries', '=bushp', 'nettles', 'w/moss-boulder'], by: 3.2, off: 0.5 },
-    { on: { r: [52, 40, 128, 92] }, per: 18, of: ['=bush', 'w/fern-bank', 'w/bluebells', 'w/foxgloves', '=bushw', 'bellflowers', 'w/stump-shelf', 'w/moss-boulder', 'w/red-toadstools'], by: 4, off: 0.5 }, { on: { r: [-20, -12, 34, 96] }, per: 9, of: ['=bush', 'w/fern-bank', 'w/marsh-iris', 'w/thistles', 'w/stump-shelf', 'w/old-roots'], off: 0.5 },
+    { on: { r: [-62, 166, 156, 236], not: WIDE }, per: 20, of: ['=bush', '=bushw', '=bush', 'w/fern-bank', 'w/meadow-daisies', 'red-poppies', 'w/lupins', 'w/bramble-patch', '=bushp', 'w/thistles'], by: 3.2, off: 0.5, not: WIDE }, { on: { r: [-62, 100, 156, 158], not: WIDE }, per: 20, of: ['=bush', '=bushw', 'w/fern-bank', 'w/meadow-daisies', 'red-poppies', 'w/foxgloves', 'blackberries', '=bushp', 'nettles', 'w/moss-boulder'], by: 3.2, off: 0.5, not: WIDE },
+    { on: { r: [52, 4, 156, 98], not: WIDE }, per: 18, of: ['=bush', 'w/fern-bank', 'w/bluebells', 'w/foxgloves', '=bushw', 'bellflowers', 'w/stump-shelf', 'w/moss-boulder', 'w/red-toadstools'], by: 4, off: 0.5, not: WIDE }, { on: { r: [-62, -12, 34, 96], not: WIDE }, per: 9, of: ['=bush', 'w/fern-bank', 'w/marsh-iris', 'w/thistles', 'w/stump-shelf', 'w/old-roots'], off: 0.5, not: WIDE },
   ],
   put: [
     // ---- Press Hill: the landing and the mill road
@@ -91,4 +93,4 @@ export const ORCHARD: Place = {
     { at: [67.6, 75.8], of: [['vesper', 1]] }, { at: [64.8, 79.9], of: [['vesper', 1], ['picker', 1]] }, { at: [72.9, 89.4], of: [['warden', 1], ['picker', 2]], lead: 'stubborn' }, { at: [70.4, 78.4], of: [['vesper', 2]] },
   ],
   quiet: [[86.8, 62.8, 9.5], [37.6, 80, 4], [28, 206, 5]],
-};
+}, ...WIDER);

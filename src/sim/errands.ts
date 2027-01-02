@@ -37,9 +37,9 @@ export class Errands {
       if (s.foe && s.call && !w.duel) { const t = this.seat(s.foe); if (t) put(`call:${id}`, t.x, t.z, t.r + 0.4, s.call, () => this.call(id)); } }
   }
   /** The spots with something to do at them, for the scenery to mark and the small map to show. */
-  marks(): { id: string; x: number; z: number; note: boolean }[] {
-    const p = this.p, out: { id: string; x: number; z: number; note: boolean }[] = []; for (const id of QUEST_IDS) { const q = QUESTS[id], r = side(p, id); if (q.note && this.here(q.note.at) && this.waiting(id) && !(q.kind === 'secret' && r)) out.push({ id: `note:${id}`, x: q.note.at[1], z: q.note.at[2], note: q.kind !== 'secret' });
-      const s = stepOf(p, id); if (s && r) (s.each ?? (s.at ? [s.at] : [])).forEach((at, i) => { if (this.here(at) && !r.puzzle.includes(i)) out.push({ id: `q:${id}:${i}`, x: at[1], z: at[2], note: false }); }); } return out;
+  marks(): { id: string; x: number; z: number; note: boolean; /** it belongs to the one she is following */ mine?: boolean }[] {
+    const p = this.p, out: { id: string; x: number; z: number; note: boolean; mine?: boolean }[] = []; for (const id of QUEST_IDS) { const q = QUESTS[id], r = side(p, id); if (q.note && this.here(q.note.at) && this.waiting(id) && !(q.kind === 'secret' && r)) out.push({ id: `note:${id}`, x: q.note.at[1], z: q.note.at[2], note: q.kind !== 'secret' });
+      const s = stepOf(p, id); if (s && r) (s.each ?? (s.at ? [s.at] : [])).forEach((at, i) => { if (this.here(at) && !r.puzzle.includes(i)) out.push({ id: `q:${id}:${i}`, x: at[1], z: at[2], note: false, mine: p.pin === id }); }); } return out;
   }
   /** Whether somebody would like a word about one of these: something to ask, something she has in hand for them, or the last word on it. */
   wants(who: string): boolean { const p = this.p; return QUEST_IDS.some(id => { const r = side(p, id); return r?.status === 'done' ? !r.told && voiceOf(p, id) === who : r?.status === 'active' ? stepOf(p, id)?.who === who : QUESTS[id].kind !== 'secret' && giverOf(p, id) === who && this.waiting(id) && !this.asked.has(who); }); }

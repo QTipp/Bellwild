@@ -1,6 +1,33 @@
 # What changed
 
-## Shooting where you point (newest)
+## Wider regions, later bosses and redrawn riddles (newest)
+
+The four regions have two to four times as much ground. No optional boss can be met before the Hollow Hart is beaten, and none stands near a landing or near another. The riddles have new pictures and new boards.
+
+| | Before | Now |
+| --- | --- | --- |
+| Ground to walk on, in m² | Orchard 5,300, Brasswater 6,900, Archive 6,400, Tower 8,300 | 20,700, 16,000, 16,700 and 18,900 |
+| First optional boss in the Orchard | 12 m from the landing, from the first visit | 104 m, from chapter 5. The next is 115 m, from chapter 6 |
+| Shortest walk between two bosses | 17 m | 48 m |
+| Places to come across | None | 46 quiet corners, each with a name, a line and a little XP |
+
+| | |
+| --- | --- |
+| `tools/places/*-wider.ts`, `scenes.ts` | The new ground, region by region, and the small scenes and helpers it is laid out with. Everything that was there before is where it was |
+| `fill` in `tools/places/crown-tower.ts`, `tools/dress.ts` | In the Tower, whatever lies between two gardens is lawn at the same height with a hedge round it, so there is no wall in the middle of the map |
+| `from` in `src/data/chiefs.json`, `about()` in `src/sim/sites.ts` | The chapter each optional boss comes in. `stirs` in `story.json` is what is said when new ones have moved in |
+| `chapter` and `when` in `src/data/quests.json` | The quests with a boss in them come in the same chapter |
+| `src/sim/corner.ts`, `moved` in `world.json` | New ground past the top or left edge moves a map's corner. Quest spots stay in the coordinates they were written in, and are moved as they are read |
+| `nooks()` in `src/sim/places.ts`, `nooks` in `story.json` | The quiet corners |
+| `outgrown` in `tuning.json` | Ordinary enemies teach less to somebody who has outgrown a region, so clearing everything puts her a level or two ahead and no more |
+| `tools/forge/gate.ts`, `look: 'doors'` in `rooms1.json` | The harbour gate: a gatehouse in the town wall, with doors that swing open after the last lesson |
+| `tools/forge/pix.ts`, `pictures.ts`, `benches.ts` | The riddles' 172 pictures at twice the size, in the manner of the supplied icons, a bench for each region, and the boat, the oven, the scales and the rest |
+| `src/ui/riddles.ts`, `errands.ts` | The boards. Charts, gauges and gutters turn under a finger, petals and charcoal go down in one stroke, weights and chimes swing, and the fountain plays its tune. Right answers light up and wrong ones shake. Each decision shows two cards |
+| `signs()` in `src/render/scene.ts` | What the quest she is following wants looked at has a brighter glint, with motes going up from it |
+| `squares()` in `src/sim/level.ts`, `thin` houses in `src/render/scene.ts` | Regions open as fast as the small ones did. A house only thins out when somebody is right behind it |
+| `tests/wide.test.ts`, `tests/browser/errands.mjs` | Who may be met and when, how far apart, every quiet corner within reach, and the riddles with a real finger |
+
+## Shooting where you point
 
 Hold the attack button as Kit or Sera and pull on it, and the shots go the way the thumb points. Chevrons on the ground show where. With the thumb back in the middle, or let go and pressed again, they find the nearest by themselves as before.
 

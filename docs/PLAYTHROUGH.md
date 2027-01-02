@@ -25,9 +25,11 @@ Each region is one map, with three neighbourhoods in it. A gate shuts in front o
 
 - **Neighbours** ask in town, or leave a note where the trouble is. None of it is urgent, and it all waits for you.
 - **Shortcuts** open for good once you've dealt with whoever is sitting on them.
+- **Something to look at** has a glint over it, and the one you're following has the brightest.
 - **Secrets** start with a glint in the world. Solve what you find there, and somebody steps into the empty ring nearby.
-- **Optional bosses** stand in rings of their own. Nothing starts until you step in, and you can walk out. Walk round them if you'd rather.
-- **A riddle can't be failed.** After one wrong try there's a **Show me** button.
+- **Optional bosses** come once the Hollow Hart is beaten, a few more with each chapter. They stand in rings of their own, well off the road. Nothing starts until you step in, and you can walk out.
+- **Quiet corners** are places worth finding in their own right: an old camp, a maze, a pond with a wreck in it. Each pays a little XP the first time, and the region's map counts them.
+- **A riddle can't be failed.** After one wrong try there's a **Show me** button. Charts, gauges and gutters can be turned with a finger, and anything to be traced can be drawn in one go.
 - **Twelve small stones** along the way carry the counting rhyme. Passing one is enough.
 
 ## Conversations
@@ -36,9 +38,9 @@ Use **Talk** to hear a personal story or ask about local news. Mara and Tobin of
 
 ## Act I: the orchard (levels 1 to 3)
 
-1. **New journey**, pick a slot, tap a figure to see its attacks, then **Choose**. The lane into town teaches your hero's moves, one at a time.
+1. **New journey**, pick a slot, tap a figure to see its attacks, then **Choose**. The lane into town teaches your hero's moves, one at a time. After the last one the harbour gate swings open.
 2. Talk to **Mara** at the bakery. **Tell me more** plays her counting rhyme, which matters at the end.
-3. Follow the flour prints to the ferry. Fight through two stretches of pickers, windfalls and worse.
+3. Follow the flour prints to the ferry. Fight through two stretches of pickers, windfalls and worse. There's far more orchard to either side of the road if you feel like looking round.
 4. At the **Wayside Bell**, rest, spend your first talent point and open the chest. The quiet path leads to a brass seed.
 5. **The Hollow Hart.** When its antlers dip, step out of the lane so it hits a pillar. Its heart is open for two seconds. From its second part it rushes twice running and rains blossom. In its third, a whole herd crosses the court: stand in the gap.
 6. Take the stamp back to Mara, then decide: keep the breakfast memory for its healing, or return it and be recognised.

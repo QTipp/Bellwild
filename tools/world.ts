@@ -5,6 +5,7 @@ import { Img, clamp, fbm, hash2, rampAt } from './forge/core.ts';
 import { loadPNG, pack, savePNG, type Cel } from './forge/png.ts';
 import { lower } from './redraw.ts';
 import { TRINKETS } from './forge/trinkets.ts';
+import { doors } from './forge/gate.ts';
 import { LEVEL, LOW, MX } from '../src/core/view.ts';
 
 export const WD = 'art/world/';
@@ -51,7 +52,7 @@ function footings(m: Manifest): Cel[] {
 }
 export function world() {
   const m = MANIFEST(), out = 'assets/sprites/'; mkdirSync(out, { recursive: true }); let n = 0; for (const key of Object.keys(m.atlas)) { copyFileSync(`${WD}${m.atlas[key].file}`, `${out}scene-${key}.png`); const j = lookup(m, key); writeFileSync(`${out}scene-${key}.json`, JSON.stringify(j)); n += Object.keys(j.frames).length; }
-  /* what the optional quests leave about is drawn here */ const own = pack(Object.entries(TRINKETS()).map(([k, t]) => ({ name: `errands/${k}`, img: t.img, px: t.px, py: t.py })), 1000); savePNG(`${out}scene-errands-objects.png`, own.img); writeFileSync(`${out}scene-errands-objects.json`, JSON.stringify({ w: own.img.w, h: own.img.h, frames: Object.fromEntries(Object.entries(own.frames).map(([k, f]) => [k, [f.x, f.y, f.w, f.h, f.px, f.py]])), clips: {} }));
+  /* what the optional quests leave about is drawn here */ const own = pack(Object.entries({ ...TRINKETS(), /* and the harbour gate's doors, at every angle */ ...doors() }).map(([k, t]) => ({ name: `errands/${k}`, img: t.img, px: t.px, py: t.py })), 1000); savePNG(`${out}scene-errands-objects.png`, own.img); writeFileSync(`${out}scene-errands-objects.json`, JSON.stringify({ w: own.img.w, h: own.img.h, frames: Object.fromEntries(Object.entries(own.frames).map(([k, f]) => [k, [f.x, f.y, f.w, f.h, f.px, f.py]])), clips: {} }));
   const { img, frames } = pack([...lowGround(m), ...footings(m)], 1200); savePNG(`${out}scene-ground-low.png`, img); writeFileSync(`${out}scene-ground-low.json`, JSON.stringify({ w: img.w, h: img.h, frames: Object.fromEntries(Object.entries(frames).map(([k, f]) => [k, [f.x, f.y, f.w, f.h, f.px, f.py]])) }));
   mkdirSync('assets/map', { recursive: true }); copyFileSync(`${WD}map/sea-chart.webp`, 'assets/map/sea-chart.webp');
   writeFileSync('src/data/pieces.json', `{\n${Object.entries(pieces()).map(([k, q]) => `${JSON.stringify(k)}: ${JSON.stringify(q)}`).join(',\n')}\n}\n`); return `${Object.keys(m.sprites).length} pieces on ${Object.keys(m.atlas).length} sheets, and the sea chart`;
@@ -71,7 +72,7 @@ const SOFT = /sea-lavender|oyster-bed|beach-grass|marsh-fern|wild-strawberries|c
 const OWN: Record<string, number[][]> = {
   'hearth-quay/sea-pine': [[-0.35, 0.35, 1.1]], 'hearth-quay/river-willow': [[0, 0, 0.8]], 'hearth-quay/ribbon-pole': [[0, 0, 0.32]], 'orchard/votive-oak': [[-0.1, -0.1, 2.1], [0.9, -0.7, 1], [-1.3, 0.9, 1]], 'orchard/lightning-tree': [[0, 0, 1.05]], 'orchard/pear-tree': [[0, 0, 0.75]], 'orchard/mourning-tree': [[-0.45, 0.45, 0.95]], 'orchard/rose-brake': [[0, 0, 0.85]],
   'orchard/harvest-wain': [[-0.75, 1.05, 0.42], [-0.3, 0.35, 0.62], [0.1, -0.5, 0.66], [0.55, -0.95, 0.5]], 'orchard/grape-arbour': [[-0.92, 1.24, 0.3], [0.09, 1.16, 0.3], [-0.23, -0.39, 0.3], [-0.3, -1.57, 0.3], [-0.4, -2.72, 0.3]], 'foundry/chained-oak': [[0, 0, 1]], 'archive/kelp-bed': [[0, 0, 0.85]], 'crown-tower/court-cypress': [[0, 0, 0.55]], 'crown-tower/sun-laurel': [[0, 0, 0.5]], 'wilds/crimson-maple': [[0, 0, 0.7]], 'wilds/coppice': [[0, 0, 0.62]], 'wilds/birch-copse': [[0, 0, 0.62]], 'wilds/windbreak-pines': [[0, 0, 0.7]],
-  'hearth-quay/fresh-laundry': [[0, 1.05, 0.16], [0, -1, 0.16]], 'crown-tower/clock-pendulum': [[-0.6, 0, 0.16], [0.6, 0, 0.16]], 'hearth-quay/bobbing-buoy': [], 'wilds/old-roots': [[0, 0, 0.5]], 'hearth-quay/wrecked-prow': [[0, 0, 1.5]],
+  'hearth-quay/fresh-laundry': [[0, 1.05, 0.16], [0, -1, 0.16]], 'crown-tower/clock-pendulum': [[-0.6, 0, 0.16], [0.6, 0, 0.16]], 'hearth-quay/bobbing-buoy': [], 'wilds/old-roots': [[0, 0, 0.5]], 'hearth-quay/wrecked-prow': [[0, 0, 1.5]], 'foundry/ore-crusher': [[-0.2, -0.5, 0.42], [-0.08, 0.16, 0.46]], 'foundry/coal-shovels': [[-0.58, -0.2, 0.3], [-0.06, -0.06, 0.36], [0.42, 0, 0.3]],
 };
 /** Columns of a drawing that hang clear of the floor: a basket on a hoist, a pair of scales. First and last column of the foot, from its ground point. */
 const HANGS: Record<string, [number, number]> = { 'hearth-quay/netmakers-house': [-96, 146], 'hearth-quay/customs-house': [-136, 92], 'hearth-quay/maras-bakehouse': [-152, 118], 'hearth-quay/boatwright-shed': [-140, 148] };

@@ -11,7 +11,7 @@ import { QUESTS, side } from '../sim/quests.ts';
 import { STORY as S, type Ask, type Game, type Line } from '../sim/game.ts';
 import { HERO_IDS, MEMORY_IDS, TRACKS, type EndingId, type Find, type HeroId, type MemoryId, type Track } from '../sim/types.ts';
 import { journal, choose, errand, memento, type Leaf } from './errands.ts';
-import { riddle, type Desk } from './riddles.ts';
+import { BOARD_ART, riddle, type Desk } from './riddles.ts';
 import type { Settings } from '../save/save.ts';
 import { clamp } from '../core/util.ts';
 
@@ -25,7 +25,7 @@ const SP = S.speakers as Record<string, { name: string; role: string }>, MEM = S
 /** Portraits came as a mixture of two formats. */
 const faceFile = (id: string) => `ui/${id}.${HERO_IDS.includes(id as HeroId) || ['mara', 'oren', 'vale'].includes(id) ? 'jpg' : 'png'}`, face = (id: string) => picture(faceFile(id));
 /** Whatever shows the moment she opens something or speaks to somebody: the heroes, the sea chart, everybody's portrait and the creatures in the journal. Fetched while there is time. */
-export const LARDER = [...HERO_IDS.map(k => `ui/fig-${k}.jpg`), ...HERO_IDS.map(faceFile), 'map/sea-chart.webp', ...['mara', 'oren', 'tobin', 'nell', 'vale', 'lio', 'wenna', 'harl', 'pell', 'minnow'].map(faceFile), 'ui/masks.png', 'ui/tokens.png'];
+export const LARDER = [...HERO_IDS.map(k => `ui/fig-${k}.jpg`), ...HERO_IDS.map(faceFile), 'map/sea-chart.webp', ...['mara', 'oren', 'tobin', 'nell', 'vale', 'lio', 'wenna', 'harl', 'pell', 'minnow'].map(faceFile), 'ui/masks.png', ...BOARD_ART];
 const round = (icon: string, on: () => void, id: string, label: string) => h('button', { cls: 'round', id, 'aria-label': label, on }, ico(icon, 24));
 const cost = (n: number, kind: string, short = false) => h('span', { cls: `cost ${short ? 'short' : ''}` }, ico(kind, 20), String(n));
 const rule = () => h('div', { cls: 'rule' });

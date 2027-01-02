@@ -2,6 +2,8 @@
 import { CHIEFS, ENEMIES, type Role, type Site } from './world.ts';
 import { DRESSING, districtAt } from './places.ts';
 import type { RoomDef } from './level.ts';
+import { reached } from './chapters.ts';
+import { QUESTS, side } from './quests.ts';
 import type { Profile } from './types.ts';
 
 /** The save's own names: beaten, seen, and for a secret whether its riddle is solved. */
@@ -12,5 +14,8 @@ export const SEATS: Seat[] = Object.entries(DRESSING).flatMap(([area, w]) => (w.
 export const seatOf = (id: string) => SEATS.find(s => s.id === id);
 /** The same on a joined map. */
 export const onMap = (s: Seat, def: RoomDef): Site | null => { const a = (def.areas ?? [def]).find(q => q.id === s.area); return a ? { id: s.id, area: s.area, r: s.r, x: s.at[0] + (a.at?.[0] ?? 0), z: s.at[1] + (a.at?.[1] ?? 0) } : null; };
-/** Who stands on a map today: everybody she hasn't beaten, but a secret only once she has called it out. */
-export const sitesFor = (def: RoomDef, p: Profile): Site[] => SEATS.filter(s => !p.flags[won(s.id)] && s.role !== 'secret').flatMap(s => onMap(s, def) ?? []);
+const ASKED = new Map(Object.values(QUESTS).flatMap(q => (q.foe ? [[q.foe, q.id] as const] : [])));
+/** Whether one has turned up yet. None of them is about before its chapter: the first thing of that size she meets is the story's own. Somebody she has already been asked about stays where she was told. */
+export const about = (p: Profile, id: string): boolean => reached(p, ENEMIES[id].from ?? 1) || !!(ASKED.has(id) && side(p, ASKED.get(id)!));
+/** Who stands on a map today: everybody who has turned up and hasn't been beaten, but a secret only once she has called it out. */
+export const sitesFor = (def: RoomDef, p: Profile): Site[] => SEATS.filter(s => !p.flags[won(s.id)] && s.role !== 'secret' && about(p, s.id)).flatMap(s => onMap(s, def) ?? []);

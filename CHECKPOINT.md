@@ -5,9 +5,9 @@ Where the game stands. [CLAUDE-HANDOFF.md](CLAUDE-HANDOFF.md) explains how it wo
 ## Done
 
 - **The whole story is playable**: a walk into town that teaches each hero's moves, twenty chapters, the hatch, three endings, credits, album and harder routes
-- **Five regions, 15 neighbourhoods and 45 landmarks**, with a sea chart, regional maps and the round chart
+- **Five regions, 15 neighbourhoods and 45 landmarks**, with a sea chart, regional maps and the round chart. The four outside town have 16,000 to 21,000 m² of ground each and 46 quiet corners between them
 - **46 optional quests** with 36 riddles. Each leaves something behind: a keepsake, a way that stays open, or a change in the world
-- **Every boss of the story in three parts**, and 36 optional ones that stand in rings of their own
+- **Every boss of the story in three parts**, and 36 optional ones that stand in rings of their own, far apart, and come chapter by chapter once the Hart is beaten
 - All four heroes, 36 talents with live previews, tempering, 20 keepsakes, finds and the bag, memories and respec
 - **Supplied art, used untouched**: every character, creature, icon, frame, effect and piece of scenery. Checksums are in `art/`
 - Offline build, single-file build, saves with recovery, settings, large text, left-handed layout, and play on a screen that won't rotate

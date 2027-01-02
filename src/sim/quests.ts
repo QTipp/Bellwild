@@ -2,11 +2,12 @@
 // What each of them is comes from src/data/quests.json. This file says when one can be had, what its next step is, and what there is to solve on the way. None of them is ever needed for the story, and the story never waits for one.
 import J from '../data/quests.json' with { type: 'json' };
 import { reached } from './chapters.ts';
+import { floorOn, lineOn, propOn, spotOn } from './corner.ts';
 import type { Floor, GateDef, Prop } from './level.ts';
 import { HERO_IDS, type HeroId, type MemoryId, type Profile } from './types.ts';
 
 type Line = [string, string];
-/** An area, and a spot in the coordinates of the map it belongs to. */
+/** An area, and a spot on the map it belongs to. The data gives it in the coordinates the regions are laid out in; here it has already moved along with its map. */
 export type Spot = [string, number, number];
 export interface Step {
   /** something to use at a spot, or at each of several in any order */ at?: Spot; each?: Spot[]; do?: string; say?: Line[] | Line[][]; /** it has to be solved first */ puzzle?: string;
@@ -19,18 +20,20 @@ export interface Way { area: string; /** it crosses a line the story draws, and 
 /** What a story keeps about each of them. */
 export interface Side { status: 'open' | 'active' | 'done'; step: number; choice: number; /** which of several have been seen to, or how far along a riddle is */ puzzle: number[]; /** whoever is at the end of it has been beaten */ win: boolean; /** paid, once and for all */ reward: boolean; /** the last word has been said */ told: boolean }
 export type Puzzle = { ask: string; art?: string; no?: string | string[]; do?: string } & (
-  | { kind: 'pick'; items: [string, string][]; answer: number | number[] } | { kind: 'order' | 'code'; items: [string, string][]; answer: number[] } | { kind: 'match'; left: [string, string][]; right: [string, string][]; answer: number[] }
+  | { kind: 'pick'; items: [string, string][]; answer: number | number[] } | { kind: 'order' | 'code'; items: [string, string][]; answer: number[]; /** it is played over to her first */ tune?: boolean } | { kind: 'match'; left: [string, string][]; right: [string, string][]; answer: number[] }
   | { kind: 'weigh'; items: [string, string, number][]; left: [string, string, number]; lean: number; found: string } | { kind: 'dial'; dials: { name: string; of: number; from: number; /** a picture that stands still, one that turns on it, and the point it turns about */ art?: string; turn?: string; pivot?: [number, number] }[]; answer: number[]; /** the right notch is marked on each */ shown?: boolean } | { kind: 'wait'; /** the pictures it goes through while she waits */ frames?: string[] } | { /** several that swing, each to be caught as it crosses its mark */ kind: 'catch'; n: number } | { kind: 'trace'; points: [number, number][] } | { kind: 'seat'; items: [string, string][]; seats: number; clear: number[] });
 
-export const QUESTS: Record<string, Quest> = Object.fromEntries(Object.entries(J.quests as unknown as Record<string, Omit<Quest, 'id'>>).map(([id, q]) => [id, { ...q, id }])), PUZZLES = J.puzzles as unknown as Record<string, Puzzle>, /** what is said at the next supper once certain things have been done */ TABLE = J.table as unknown as { id: string; needs: string[]; lines: Line[]; /** and what has then been said with it */ also?: string[] }[], QUEST_IDS = Object.keys(QUESTS);
+/** Everything about one that has a place, where that place is now. */
+const placed = (id: string, q: Omit<Quest, 'id'>): Quest => { const w = q.way, at = <S extends Partial<Step>>(s: S): S => ({ ...s, ...(s.at ? { at: spotOn(s.at) } : {}), ...(s.each ? { each: s.each.map(spotOn) } : {}), ...(s.self ? { self: at(s.self) } : {}) }); return { ...q, id, steps: q.steps.map(at), ...(q.note ? { note: { ...q.note, at: spotOn(q.note.at) } } : {}), ...(w ? { way: { ...w, ...(w.bar ? { bar: Array.isArray(w.bar[0]) ? (w.bar as GateDef['l'][]).map(l => lineOn(w.area, l)) : lineOn(w.area, w.bar as GateDef['l']) } : {}), ...(w.floor ? { floor: w.floor.map(f => floorOn(w.area, f)) } : {}), ...(w.props ? { props: w.props.map(p => propOn(w.area, p)) } : {}), ...(w.ends ? { ends: w.ends.map(e => lineOn(w.area, e)) as Way['ends'] } : {}) } } : {}), ...(q.left ? { left: q.left.map(l => { const p = propOn(l[0], [l[1], l[2], l[3]]); return [l[0], l[1], p[1], p[2], ...l.slice(4)] as NonNullable<Quest['left']>[number]; }) } : {}) }; };
+export const QUESTS: Record<string, Quest> = Object.fromEntries(Object.entries(J.quests as unknown as Record<string, Omit<Quest, 'id'>>).map(([id, q]) => [id, placed(id, q)])), PUZZLES = J.puzzles as unknown as Record<string, Puzzle>, /** what is said at the next supper once certain things have been done */ TABLE = J.table as unknown as { id: string; needs: string[]; lines: Line[]; /** and what has then been said with it */ also?: string[] }[], QUEST_IDS = Object.keys(QUESTS);
 /** What a story writes down when somebody has been beaten. (The same as in sites.ts, which needs the map: this file has to stand on its own.) */
 const won = (id: string) => `enc_${id}`;
 /** The name a story files one under. */
 export const keyOf = (id: string) => `bw_${id.toLowerCase()}`;
 export const side = (p: Profile, id: string): Side | undefined => p.side[keyOf(id)];
 export const fresh = (): Side => ({ status: 'open', step: 0, choice: -1, puzzle: [], win: false, reward: false, told: false });
-/** Whether it can be had yet. Once it can, it always can. */
-export const ready = (p: Profile, id: string) => reached(p, QUESTS[id].chapter, QUESTS[id].when);
+/** Whether it can be had yet. Once it can, or once she has heard of it, it always can. */
+export const ready = (p: Profile, id: string) => reached(p, QUESTS[id].chapter, QUESTS[id].when) || !!side(p, id);
 /** Who to ask about it. Nobody, for one that is only ever found lying about. */
 export const giverOf = (p: Profile, id: string): string | undefined => { const q = QUESTS[id]; return q.giver === p.hero ? q.alt : q.giver; };
 /** Who says the last word: never the hero herself. */

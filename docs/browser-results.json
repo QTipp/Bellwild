@@ -1,109 +1,109 @@
 {
  "runs": {
   "layout": {
-   "build": "5eafaf83d6d4",
-   "date": "2027-01-02T16:39:17.131Z",
+   "build": "ae1e5fa4c078",
+   "date": "2027-01-02T20:54:56.451Z",
    "rows": [
     {
      "name": "667×375: every menu and control fits",
      "ok": true,
-     "ms": 15063,
+     "ms": 11232,
      "note": "33 menus, 247 buttons"
     },
     {
      "name": "667×375, large text: every menu and control fits",
      "ok": true,
-     "ms": 13625,
+     "ms": 10755,
      "note": "33 menus, 241 buttons"
     },
     {
      "name": "844×390: every menu and control fits",
      "ok": true,
-     "ms": 18394,
+     "ms": 12222,
      "note": "33 menus, 252 buttons"
     },
     {
      "name": "844×390, large text: every menu and control fits",
      "ok": true,
-     "ms": 17636,
+     "ms": 12145,
      "note": "33 menus, 247 buttons"
     },
     {
      "name": "932×430: every menu and control fits",
      "ok": true,
-     "ms": 19372,
+     "ms": 12230,
      "note": "33 menus, 259 buttons"
     },
     {
      "name": "932×430, large text: every menu and control fits",
      "ok": true,
-     "ms": 20198,
+     "ms": 12306,
      "note": "33 menus, 258 buttons"
     },
     {
      "name": "814×352: every menu and control fits",
      "ok": true,
-     "ms": 19093,
+     "ms": 12719,
      "note": "33 menus, 248 buttons"
     },
     {
      "name": "814×352, large text: every menu and control fits",
      "ok": true,
-     "ms": 15228,
+     "ms": 12803,
      "note": "33 menus, 246 buttons"
     },
     {
      "name": "734×315: every menu and control fits",
      "ok": true,
-     "ms": 14758,
+     "ms": 12412,
      "note": "33 menus, 238 buttons"
     },
     {
      "name": "734×315, large text: every menu and control fits",
      "ok": true,
-     "ms": 15379,
+     "ms": 12237,
      "note": "33 menus, 235 buttons"
     },
     {
      "name": "390×844, laid on its side: every menu and control fits",
      "ok": true,
-     "ms": 17655,
+     "ms": 11317,
      "note": "33 menus, 252 buttons"
     },
     {
      "name": "852×393 full screen on an iPhone: every menu and control fits",
      "ok": true,
-     "ms": 14573,
+     "ms": 11411,
      "note": "33 menus, 246 buttons"
     },
     {
      "name": "852×393 full screen on an iPhone, large text: every menu and control fits",
      "ok": true,
-     "ms": 15385,
+     "ms": 11996,
      "note": "33 menus, 245 buttons"
     },
     {
      "name": "812×375 full screen on an iPhone: every menu and control fits",
      "ok": true,
-     "ms": 14290,
+     "ms": 11913,
      "note": "33 menus, 245 buttons"
     },
     {
      "name": "812×375 full screen on an iPhone, large text: every menu and control fits",
      "ok": true,
-     "ms": 16663,
+     "ms": 12040,
      "note": "33 menus, 241 buttons"
     },
     {
      "name": "956×440 full screen on an iPhone: every menu and control fits",
      "ok": true,
-     "ms": 14150,
+     "ms": 12235,
      "note": "33 menus, 254 buttons"
     },
     {
      "name": "956×440 full screen on an iPhone, large text: every menu and control fits",
      "ok": true,
-     "ms": 14139,
+     "ms": 12435,
      "note": "33 menus, 254 buttons"
     }
    ]
@@ -198,82 +198,82 @@
    ]
   },
   "controls": {
-   "build": "cfebe9013abc",
-   "date": "2027-01-02T17:20:59.559Z",
+   "build": "ae1e5fa4c078",
+   "date": "2027-01-02T20:51:31.726Z",
    "rows": [
     {
      "name": "attack, skill, finisher and dodge are on screen wherever she is, whichever way the phone is held, and work in town too",
      "ok": true,
-     "ms": 65767,
+     "ms": 53663,
      "note": "844×390, 667×375, 390×760"
     },
     {
      "name": "move while aiming a skill, and it lands where the thumb pointed",
      "ok": true,
-     "ms": 11991
+     "ms": 11341
     },
     {
      "name": "Kit and Sera shoot where the thumb on the attack button points, find the nearest again when it rests in the middle, and walk all the while",
      "ok": true,
-     "ms": 106331,
+     "ms": 121369,
      "note": "kit 844×390, sera 667×375, kit 390×844"
     },
     {
      "name": "drag back to cancel: no cast and no cooldown",
      "ok": true,
-     "ms": 11615
+     "ms": 11243
     },
     {
      "name": "swapping fingers never leaves a control stuck",
      "ok": true,
-     "ms": 20832
+     "ms": 22556
     },
     {
      "name": "leaving the app in the middle of a dodge pauses, forgets the fingers and casts nothing",
      "ok": true,
-     "ms": 13452
+     "ms": 14167
     },
     {
      "name": "losing the focus for a moment, as a page inside an app does all the time, neither pauses nor lets go of a finger",
      "ok": true,
-     "ms": 9836
+     "ms": 7282
     },
     {
      "name": "going somewhere else shows the chart, the name of the place and a bar that only fills up, and then makes way by itself",
      "ok": true,
-     "ms": 7842,
+     "ms": 6958,
      "note": "17 looks"
     },
     {
      "name": "nothing that opens on a tap has to wait for its picture: maps, portraits, pages and faces are all there already",
      "ok": true,
-     "ms": 15984,
+     "ms": 16521,
      "note": "21 pages and nothing fetched"
     },
     {
      "name": "the sprite viewer shows whoever is picked, whole, on a small phone, and has a way out",
      "ok": true,
-     "ms": 3907
+     "ms": 3739
     },
     {
      "name": "portrait pauses behind a hint and turning back resumes safely",
      "ok": true,
-     "ms": 8251
+     "ms": 7047
     },
     {
      "name": "a phone that won’t turn can play sideways: stick, buttons and aiming all follow",
      "ok": true,
-     "ms": 13856
+     "ms": 14821
     },
     {
      "name": "a double tap at the forge pays once, and so does one on the counter",
      "ok": true,
-     "ms": 6868
+     "ms": 6611
     },
     {
      "name": "attack toggle, left-handed layout and large text",
      "ok": true,
-     "ms": 12385
+     "ms": 12211
     }
    ]
   },
@@ -337,13 +337,13 @@
    ]
   },
   "opening": {
-   "build": "06ba9f0e2e6d",
-   "date": "2027-01-02T16:13:25.945Z",
+   "build": "ae1e5fa4c078",
+   "date": "2027-01-02T20:46:21.895Z",
    "rows": [
     {
      "name": "the complete prologue leads on to Harbour Lane with the selected hero",
      "ok": true,
-     "ms": 19570,
+     "ms": 19971,
      "note": "Four illustrations, five captions, Ren on Harbour Lane"
     }
    ]
@@ -455,68 +455,74 @@
    ]
   },
   "lane": {
-   "build": "cfebe9013abc",
-   "date": "2027-01-02T17:15:32.931Z",
+   "build": "ae1e5fa4c078",
+   "date": "2027-01-02T20:46:01.674Z",
    "rows": [
     {
      "name": "Ada walks in with both thumbs, and the next story may skip it",
      "ok": true,
-     "ms": 113276,
-     "note": "79 s at six tenths of the speed; 1 dodges, 1 braces, 1 peals"
+     "ms": 92369,
+     "note": "64 s at six tenths of the speed; 1 dodges, 1 braces, 1 peals"
     },
     {
      "name": "Sera does the same left-handed on a small phone",
      "ok": true,
-     "ms": 93207,
-     "note": "76 s; 1 dodges, 1 pools, 1 flares"
+     "ms": 96073,
+     "note": "83 s; 1 dodges, 1 pools, 1 flares"
     }
    ]
   },
   "maps": {
-   "build": "18d72096df6c",
-   "date": "2027-01-02T15:33:46.435Z",
+   "build": "ae1e5fa4c078",
+   "date": "2027-01-02T20:59:20.022Z",
    "rows": [
     {
      "name": "the chart names only what she has found, and picking a region takes her nowhere",
      "ok": true,
-     "ms": 91529,
+     "ms": 33742,
      "note": "5 regions, 1 open, nothing changed"
     },
     {
      "name": "a finger moves the chart, two pinch it, and a pull that starts on a name doesn’t pick it",
      "ok": true,
-     "ms": 128674,
+     "ms": 61739,
      "note": "814×352: 389, 756, 1134, 1672; 390×844: 446, 782, 1173, 1720"
     },
     {
      "name": "814×352: in all five regions every name has room of its own",
      "ok": true,
-     "ms": 167477,
-     "note": "107 names"
+     "ms": 85426,
+     "note": "111 names"
     },
     {
      "name": "734×315, large text: in all five regions every name has room of its own",
      "ok": true,
-     "ms": 164589,
-     "note": "104 names"
+     "ms": 82394,
+     "note": "105 names"
     }
    ]
   },
   "errands": {
-   "build": "5eafaf83d6d4",
-   "date": "2027-01-02T16:34:32.253Z",
+   "build": "ae1e5fa4c078",
+   "date": "2027-01-02T20:42:52.978Z",
    "rows": [
     {
      "name": "a favour from the first word to the keepsake, with the arrow and the journal keeping up",
      "ok": true,
-     "ms": 49165,
+     "ms": 54848,
      "note": "asked, solved, decided, kept"
     },
     {
      "name": "every riddle fits two sizes of phone and can be solved with a thumb",
      "ok": true,
-     "ms": 349439,
+     "ms": 371978,
      "note": "36 riddles of 10 kinds"
+    },
+    {
+     "name": "a chart turns under a finger, petals go down in one stroke, and the fountain plays its tune first",
+     "ok": true,
+     "ms": 44198,
+     "note": "turned, drawn, heard"
     }
    ]
   }

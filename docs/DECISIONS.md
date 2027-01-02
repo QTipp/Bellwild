@@ -7,6 +7,7 @@
 - **Each quest keeps one record**: its state, step, choice, puzzle, win and reward, and whether the last word has been said. The record, its reward and the change in the world are saved together.
 - **Beating somebody early counts.** The quest picks up at the step after.
 - **Shortcuts never pass a gate the story has shut.** One of them, the little stair, crosses such a line. It keeps a grille of its own until that gate has been opened.
+- **Side quests still give no XP or power of their own**, as the campaign asks. Their boss fights do.
 - **No riddle can be failed.** A wrong try costs nothing and brings up **Show me**. Nothing depends on sound or on quick hands, and the swinging chimes wait to be caught.
 - **Keepsakes from quests are only pages in the journal.** The campaign asks for clothes to wear, and the supplied heroes have one look each. So they are named, drawn and described there instead. One quest pays with a working keepsake.
 - **The next step of one quest at a time is on the round chart.** The story takes the arrow back when that quest is done.
@@ -17,9 +18,13 @@
 
 - **The paths and fights of the old rooms are still there.** The neighbourhoods were built around them, on ground that was empty.
 - **Supplied pieces are never altered.** The supplied buildings were replaced, at the owner's request, by houses drawn for this game so that every street matches. Landmark names stay.
-- **Walls stand only round the edge of a map.** Inside it there are hedges, rails and steps.
+- **Walls stand only round the edge of a map.** Inside it there are hedges, rails and steps. The Tower's gardens stand 9 m above the lower town, so the gaps between them are filled with lawn.
+- **The new ground joins the old in one place only for each area**, so that no gate can be walked round.
 - **An optional boss stands in its own ring and never leaves it.** Nothing starts until she steps in, and she can walk out again. Its ring opens wider for the two heroes who fight from a distance.
 - **Hidden ones are only there once their trace has been followed.** Their names stay out of the journal until then.
+- **None of them is about before the Hart is beaten.** The first region belongs to the story's own first boss. From chapter 5 they come a few at a time, each in its own chapter, and somebody says so the next time she lands.
+- **They keep their distance.** At least 64 m from a landing by the way she would walk, and 44 m from any other boss. `tests/wide.test.ts` holds them to it.
+- **Quiet corners pay a little XP and nothing else.** They are for somebody who likes to look round, so nobody who doesn't is any worse off.
 - **How many come at once grows with the story**: six in the orchard, ten in Brasswater, thirteen in the archive and fourteen in the tower. The rest hold back until there is room.
 - **A creature's drawings are fetched when it is near**, so a phone never holds all 61.
 

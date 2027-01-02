@@ -14,6 +14,7 @@ import { Level, floorIn, type RoomDef, type Solid } from '../src/sim/level.ts';
 import { SEATS, met, onMap, sitesFor, won } from '../src/sim/sites.ts';
 import { Game } from '../src/sim/game.ts';
 import { MemoryStore, Saves } from '../src/save/save.ts';
+import { STAGES, at } from './stages.ts';
 import * as R from '../src/sim/rules.ts';
 import S from '../src/data/story.json' with { type: 'json' };
 import WILD from '../src/data/bestiary.json' with { type: 'json' };
@@ -79,7 +80,7 @@ test('every ring is whole, nobody the way forward waits for stands in it, and th
 });
 test('each neighbourhood outside the quay has the three that belong to it', { skip: SEATS.length < 36 }, () => { const by: Record<string, string[]> = {}; for (const s of SEATS) (by[s.district] ??= []).push(s.role); assert.equal(Object.keys(by).length, 12); for (const [d, l] of Object.entries(by)) assert.deepEqual(l.sort(), ['main', 'secret', 'sub'], d); });
 test('nobody wanders about in a ring while its chief stands, and secrets are not on the map at all until they are called', () => {
-  const g = fresh(); g.enter('orchard1'); const w = g.world; for (const f of w.foes) { if (f.rank === 'object' || f.rank === 'chief') continue; for (const s of w.sites) assert.ok(Math.hypot(f.x - s.x, f.z - s.z) > s.r + 0.5, `a ${f.k} in ${s.id}’s ring`); } assert.ok(w.sites.length >= 6); assert.ok(w.sites.every(s => ENEMIES[s.id].role !== 'secret')); assert.deepEqual(g.chiefs(w.def), [], 'nothing is marked before she has seen it');
+  const g = at('ada', 7); g.enter('orchard1'); const w = g.world; for (const f of w.foes) { if (f.rank === 'object' || f.rank === 'chief') continue; for (const s of w.sites) assert.ok(Math.hypot(f.x - s.x, f.z - s.z) > s.r + 0.5, `a ${f.k} in ${s.id}’s ring`); } assert.ok(w.sites.length >= 6, `${w.sites.length}`); assert.ok(w.sites.every(s => ENEMIES[s.id].role !== 'secret')); assert.deepEqual(g.chiefs(w.def), [], 'nothing is marked before she has seen it');
 });
 
 // ---------------------------------------------------------------- the fights
@@ -98,7 +99,7 @@ test('they last about as long as the brief asks: twenty seconds, forty-five, six
 
 // ---------------------------------------------------------------- what it is worth, and what it must not touch
 test('beating one pays once, is saved, puts a tick on the map, and leaves every story flag, memory and quest alone', () => {
-  const store = new MemoryStore(), g = new Game(new Saves(store)); g.skipIntro = true; g.start(0, 'ada', 7); g.p.quests.loaf = 'active'; g.p.run = { id: 1, seed: 1, route: 'orchard', hard: false, cleared: [], claimed: [] }; g.enter('orchard1'); const p = g.p, before = JSON.stringify([p.memories, p.quests, p.endings, p.flags.stamp, p.flags.bell]), keeps = p.keeps.length, crowns = p.crowns, brass = p.brass, w = g.world, f = w.foes.find(q => q.k === 'millwife')!; w.p.x = f.x; w.p.z = f.z + 3; for (let n = 0; n < 90; n++) { g.step(NOOP); w.p.hp = w.stats.maxHp; } assert.equal(w.duel, f); f.data.phase = 2; w.hit(f, 1e6); for (let n = 0; n < 200; n++) g.step(NOOP); assert.ok(f.dead); assert.equal(w.duel, null);
+  const store = new MemoryStore(), g = new Game(new Saves(store)); g.skipIntro = true; g.start(0, 'ada', 7); STAGES.slice(0, 6).forEach(f => f(g)); g.queue = []; g.p.run = { id: 1, seed: 1, route: 'orchard', hard: false, cleared: [], claimed: [] }; g.enter('orchard1'); const p = g.p, before = JSON.stringify([p.memories, p.quests, p.endings, p.flags.stamp, p.flags.bell]), keeps = p.keeps.length, crowns = p.crowns, brass = p.brass, w = g.world, f = w.foes.find(q => q.k === 'millwife')!; w.p.x = f.x; w.p.z = f.z + 3; for (let n = 0; n < 90; n++) { g.step(NOOP); w.p.hp = w.stats.maxHp; } assert.equal(w.duel, f); f.data.phase = 2; w.hit(f, 1e6); for (let n = 0; n < 200; n++) g.step(NOOP); assert.ok(f.dead); assert.equal(w.duel, null);
   assert.equal(p.flags[won('millwife')], 1); assert.equal(p.keeps.length, keeps + 1); assert.ok(p.crowns > crowns && p.brass >= brass + 2); assert.equal(JSON.stringify([p.memories, p.quests, p.endings, p.flags.stamp, p.flags.bell]), before); assert.deepEqual(g.chiefs(w.def).filter(q => q.id === 'millwife').map(q => q.beaten), [true]);
   const h = new Game(new Saves(store)); assert.ok(h.resume(0)); h.p.run = { id: 2, seed: 2, route: 'orchard', hard: false, cleared: [], claimed: [] }; h.enter('orchard1'); assert.ok(!h.world.foes.some(q => q.k === 'millwife'), 'it stays beaten'); assert.ok(h.world.foes.some(q => q.k === 'husker'), 'the others don’t'); assert.ok(h.chiefs(h.world.def).some(q => q.id === 'millwife' && q.beaten)); assert.ok(h.world.foes.some(q => q.rank !== 'object' && Math.hypot(q.x - f.x, q.z - f.z) < 9) || true);
 });

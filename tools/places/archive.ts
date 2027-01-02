@@ -1,8 +1,10 @@
 // The Drowned Archive. The diving bell lands beneath a dome with its telescope still pointed at the sky; a dry balcony runs on past it to the aquarium and back over planks.
 // The Scriptorium is framed by a portal full of coral, with the pavilion's dry terrace beside it. A skiff that never got home lies below the Hall of Names, and the Witness
 // Book stands open behind the register.
+import { widen } from './scenes.ts';
 import type { Place } from './types.ts';
-export const ARCHIVE: Place = {
+import { WIDE, WIDER } from './archive-wider.ts';
+export const ARCHIVE: Place = widen({
   key: 'archive', map: 'archive', bank: 'sand', sunk: 0.42, around: { t: 'sand', out: 27, canal: 8.4, pools: { r: [2.6, 5.4], much: 0.62 } },
   // book halls on every side, green-leaded and lit, with drowned spires behind them
   rows: { walls: 'stacks', roofs: ['lead', 'slate', 'lead', 'green'], h: [2.86, 4.94], up: [1.9, 2.8], deep: [5, 6.4], wide: [6.4, 11], tall: ['archive/drowned-spire', 20], behind: 0.55 },
@@ -19,10 +21,10 @@ export const ARCHIVE: Place = {
     /* where the skiff lies, and the fountain court */ { r: [199.4, 52.8, 212.4, 63.2], t: 'archive' }, { r: [197.8, 37.8, 213.4, 49.4], t: 'archive' },
     /* the outer mooring, the diver's ledge, and the overflow */ { c: [221.6, 59.8, 6.9], t: 'archive' }, { r: [211.8, 56.4, 215.6, 60.4], t: 'planks' }, { r: [216.4, 39, 227, 50], t: 'archive' }, { r: [212.6, 42.4, 217.4, 46.4], t: 'planks' }, { c: [178.4, 35, 6.5], t: 'archive' }, { r: [183.6, 33, 188, 37], t: 'planks' },
   ], uncut: [[29.2, 195.6], [29.2, 172]], plinths: [/* the Witness Book's dais */ [246.9, 5.6, 252.3, 10.6, -0.1]] },
-  sites: { atlas: [25.5, 177.5, 6], stargazer: [53.4, 190.4, 4.5], moonray: [56.5, 206, 5.8], binder: [118, 115.6, 5.4], eraser: [138, 76.6, 4.5], palimpsest: [172.8, 74.6, 5.8], admiral: [221.6, 59.8, 6.2], diver: [221.8, 44.4, 4.5], siren: [178.4, 35, 5.8] },
+  /* each well away from the landing and from one another */ sites: { atlas: [120, 213.4, 6, 'stacks1'], stargazer: [122.6, 160.6, 4.5, 'stacks2'], moonray: [76, 180.4, 5.8, 'stacks1'], binder: [191.4, 140.6, 5.8, 'script1'], eraser: [220.4, 94.4, 4.5, 'script2'], palimpsest: [172.8, 74.6, 5.8], admiral: [254.6, 95, 6.2, 'index1'], diver: [284.4, 55.4, 4.5, 'index1'], siren: [143.4, 20.6, 5.6, 'index1'] },
   packs: [/* the first Star Nautilus hangs by itself over the low path */ { at: [35.4, 181], of: [['nautilus', 1]] }, { at: [23.6, 163.8], of: [['nautilus', 1], ['clerk', 2]] }, /* leaves loose on the book stair */ { at: [130, 124.6], of: [['folio', 2], ['clerk', 1]] }, /* by the skiff */ { at: [203.4, 55.6], of: [['widow', 1], ['silverfish', 4]] }],
   houses: [/* the reading halls round the Register */ { r: [243, -3.6, 251.4, 2.6], walls: 'stacks', roof: 'lead', h: 4.94, up: 2.6, attic: 0, chimney: 0 }, { r: [252, -4.4, 261, 2], walls: 'stacks', roof: 'slate', h: 4.94, up: 2.9, attic: 0, chimney: 0, ridge: 'z' }, { r: [261.6, -3.4, 271, 2.8], walls: 'stacks', roof: 'lead', h: 4.94, up: 2.4, attic: 0, chimney: 0 }],
-  woods: [/* what the sea has brought in, and what it has left standing */ { on: { r: [-20, -14, 306, 244] }, per: 10, of: ['ribbon-kelp', 'pearl-clam', 'violet-fan', 'anemones', 'azure-crystal', 'tube-sponges', 'ink-pots', 'oyster-breakwater', 'flooded-books', 'w/small-boulder', 'deep-sea-coral', 'open-coffer', 'kelp-bed', 'tangled-anchor'], by: 9, off: 1, apart: 11 }, { on: { r: [-20, -14, 306, 244] }, per: 0.5, of: ['=lamp_brass', 'mooncaps', 'pearl-reef'], by: 6, off: 1.4, apart: 14 }],
+  woods: [/* what the sea has brought in, and what it has left standing */ { on: { r: [-20, -14, 306, 244] }, per: 10, of: ['ribbon-kelp', 'pearl-clam', 'violet-fan', 'anemones', 'azure-crystal', 'tube-sponges', 'ink-pots', 'oyster-breakwater', 'flooded-books', 'w/small-boulder', 'deep-sea-coral', 'open-coffer', 'kelp-bed', 'tangled-anchor'], by: 9, off: 1, apart: 11, not: WIDE }, { on: { r: [-20, -14, 306, 244] }, per: 0.5, of: ['=lamp_brass', 'mooncaps', 'pearl-reef'], by: 6, off: 1.4, apart: 14, not: WIDE }],
   put: [
     // ---- the skyline
     ['archive/drowned-spire', 240, -1.4, { back: 1, soft: 1 }], ['archive/drowned-spire', 236, 3.4, { back: 1, soft: 1 }],
@@ -43,4 +45,4 @@ export const ARCHIVE: Place = {
     ['listening-pool', 200.4, 47.2, { still: 'clear:index' }], ['tidal-siphon', 199, 39.8], ['oyster-breakwater', 212.6, 44.6, { near: 1 }], ['ghost-censer', 204.6, 48.4], ['dispatch-cases', 188, 27.2], ['ink-spill', 202.9, 41.2], ['open-coffer', 236.5, 37.3], ['tidal-siphon', 236.1, 24], ['dispatch-cases', 215.6, 23.9], ['lost-pearls', 224.9, 34.6], ['wet-footsteps', 192.4, 49.6], ['tangled-anchor', 231.2, 36.4], ['listening-pool', 219.1, 36, { still: 'clear:index' }], ['ink-spill', 241.2, 29.4], ['w/moss-patch', 196.6, 61.2], ['w/red-toadstools', 199, 46.4],
   ],
   quiet: [[257.2, 20.8, 9.5], [121, 116, 5], [40, 194, 4]],
-};
+}, ...WIDER);

@@ -78,5 +78,5 @@ export class Hud {
   /** Something picked up, for a moment, at the side. */
   got(icon: string, text: string, cls = '') { const box = this.el.finds; while (box.children.length > 3) box.firstChild?.remove(); const e = h('div', { cls: 'got' }, /^v-/.test(icon) ? token(icon, 48) : ico(icon, 34), h('span', { cls }, text)); box.append(e); setTimeout(() => e.remove(), cls === 'verse' ? 6000 : 3400); }
   /** Something worth stopping for: a level, or a keepsake. */
-  news(title: string, icon: string | null, ...lines: string[]) { document.getElementById('news')?.remove(); const e = h('div', { id: 'news' }, h('span', { cls: 'cloth' }, title), icon ? h('span', { cls: 'slot big' }, ico(icon, 56)) : null, lines.filter(Boolean).map(l => h('p', null, l))); this.root.append(e); setTimeout(() => e.remove(), 4200); }
+  news(title: string, icon: string | null, ...lines: string[]) { document.getElementById('news')?.remove(); const e = h('div', { id: 'news' }, h('span', { cls: 'cloth' }, title), icon ? h('span', { cls: 'slot big' }, ico(icon, 56)) : null, lines.filter(Boolean).map(l => h('p', null, l))); this.root.append(e); /* whatever else there is to say goes underneath it */ this.root.style.setProperty('--news', `${e.offsetTop + e.offsetHeight + 5}px`); setTimeout(() => e.remove(), 4200); }
 }

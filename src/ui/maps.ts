@@ -4,7 +4,7 @@ import { btn, h } from './dom.ts';
 import { ico } from './icons.ts';
 import { Chart, mk } from './chart.ts';
 import { plate } from '../render/assets.ts';
-import { CHART, REGIONS, landmarks, regionOf, sightFlag, type Region } from '../sim/places.ts';
+import { CHART, DRESSING, REGIONS, landmarks, nookFlag, nooks, regionOf, sightFlag, type Region } from '../sim/places.ts';
 import { ROOMS, ROUTES } from '../sim/routes.ts';
 import { ZONES, zoneOf } from '../sim/zones.ts';
 import { clamp } from '../core/util.ts';
@@ -14,7 +14,7 @@ import type { Game } from '../sim/game.ts';
 
 /** What these pages need from the rest of the interface. */
 export interface Desk { g: Game; /** a page of the book, with its tabs */ page(back: () => void, ...kids: (Node | null)[]): HTMLElement; sound(n: string): void; face(id: string): string; /** where a pointer is in the game's own layout */ at(e: PointerEvent): [number, number] }
-const T = S.chart as { here: string; unseen: string; ways: Record<string, string>; shut: Record<string, string> }, NAMES = S.landmarks as Record<string, string>, SP = S.speakers as Record<string, { name: string }>;
+const T = S.chart as { here: string; unseen: string; ways: Record<string, string>; shut: Record<string, string> }, NAMES = S.landmarks as Record<string, string>, NOOKS = S.nooks as Record<string, string[]>, SP = S.speakers as Record<string, { name: string }>;
 
 /** A sheet under glass. Drag to move it, pinch or turn a wheel to go closer. Whatever is set down on it keeps its own size. */
 class Glass {
@@ -61,11 +61,13 @@ export class Maps {
   /** Whether she has been there, whether there is a way there now, and how much of it she has found. */
   private state(r: Region) {
     const p = this.p, been = r.map === 'quay' || r.districts.some(d => d.areas.some(a => this.seen(a))), open = r.map === 'quay' || ROUTES.some(q => zoneOf(q.rooms[0]) === r.map && q.open(p)), all = Object.keys(NAMES).filter(k => k.startsWith(`${r.key}/`));
-    return { been, open, hoods: r.districts.filter(d => p.flags[`hood_${d.id}`]).length, sights: all.filter(k => p.flags[sightFlag(k)]).length, of: all.length };
+    return { been, open, hoods: r.districts.filter(d => p.flags[`hood_${d.id}`]).length, sights: all.filter(k => p.flags[sightFlag(k)]).length, of: all.length, ...this.corners(r) };
   }
+  /** How many of its quiet corners she has come across, and how many there are. */
+  private corners(r: Region) { const all = [...new Set(r.districts.flatMap(d => d.areas))].flatMap(a => (DRESSING[a]?.spots ?? []).map(s => s[0])); return { nooks: all.filter(k => this.p.flags[nookFlag(k)]).length, out: all.length }; }
   private zoomer(glass: Glass) { return h('button', { cls: 'round lens', id: 'b-zoom', 'aria-label': 'Closer', on: () => { this.desk.sound('tick'); glass.closer(); } }, ico('eye', 24)); }
 
-  private found(s: { hoods: number; sights: number; of: number }) { return `${s.hoods}/3 neighbourhoods, ${s.sights}/${s.of} landmarks`; }
+  private found(s: { hoods: number; sights: number; of: number; nooks: number; out: number }) { return `${s.hoods}/3 neighbourhoods, ${s.sights}/${s.of} landmarks${s.out ? `, ${s.nooks}/${s.out} corners` : ''}`; }
   /** The heading of a chart: what it shows and a line about it, and the buttons beside them, so that nothing lies over the chart itself. */
   private top(name: string, count: string, line: (Node | string | null)[], ...kids: (Node | null)[]) { return h('div', { cls: 'head chartHead' }, h('div', { cls: 'grow' }, h('h2', null, name, count ? h('small', null, count) : null), h('p', null, line)), ...kids); }
 
@@ -82,7 +84,7 @@ export class Maps {
     /* chiefs she has met, and a tick where one has been beaten */ for (const q of g.chiefs(def)) put(q.x, q.z, mk(q.beaten ? 'open' : 'boss', 'small'));
     const st = R && this.state(R), line = live ? h('b', { cls: 'gold' }, p.objective) : h('span', null, T.ways[R!.key]), head = this.top(R?.name ?? g.def.name, st ? this.found(st) : '', [line], btn('Sea chart', () => { this.desk.sound('page'); this.world(back, R?.key); }, { cls: 'sm', id: 'b-world' }), this.zoomer(glass)); let held = '';
     if (R) {
-      for (const q of landmarks(def)) if (p.flags[sightFlag(q.id)]) put(q.x, q.z, h('i', { cls: 'gem' }), word('sight', NAMES[q.id]));
+      for (const q of landmarks(def)) if (p.flags[sightFlag(q.id)]) put(q.x, q.z, h('i', { cls: 'gem' }), word('sight', NAMES[q.id])); for (const q of nooks(def)) if (p.flags[nookFlag(q.id)]) put(q.x, q.z, h('i', { cls: 'gem leaf' }), word('sight', NOOKS[q.id][0]));
       /* a neighbourhood she hasn't found has no name yet, only a place on the map */ for (const d of R.districts) { const A = def.areas?.find(a => a.id === d.at[0]), found = !!p.flags[`hood_${d.id}`], e = h('button', { cls: `word hood ${found ? '' : 'off'}`, id: `hood-${d.id}`, 'aria-label': found ? d.name : 'Not found yet', on: () => { this.desk.sound('tick'); held = held === d.id ? '' : d.id; /* what is said about it goes in the heading, in place of what to do next */ head.querySelector('p')!.replaceChildren(held ? h('i', null, found ? d.hint : T.unseen) : line); for (const b of glass.hold.querySelectorAll('.hood')) b.classList.toggle('on', b.id === `hood-${held}`); glass.set(); } }, h('b', null, found ? d.name : '?')); put(d.at[1] + (A?.at?.[0] ?? 0), d.at[2] + (A?.at?.[1] ?? 0), e); }
     }
     if (live) { for (const q of w.gates) if (q.def.kind === 'way' && !q.open && seen(w.areas[q.def.area].id)) put((q.def.l[0] + q.def.l[2]) / 2, (q.def.l[1] + q.def.l[3]) / 2, mk('gate')); const goal = g.guide(); if (goal) put(goal.x, goal.z, mk(goal.k === 'talk' ? 'talk' : 'goal', 'pulse')).classList.add('goal'); const f = w.p.face, beak = h('i', { cls: 'beak' }); beak.style.rotate = `${Math.atan2((Math.cos(f) + Math.sin(f)) * ch.tilt, Math.cos(f) - Math.sin(f)) * 180 / Math.PI}deg`; put(w.p.x, w.p.z, beak, mk('hero')).classList.add('me'); }

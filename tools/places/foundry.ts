@@ -1,10 +1,12 @@
 // Brasswater. Coal rails run from the landing up Kiln Alley, past the pit mouth, to the Three Stacks. On the Hammer Line the great press beats beside the way bell, a hot rail
 // follows the high side of the casting floor, and the bull pours into the pit below it. Blackwater Works shows its wheel door over the last bridge; behind it a broken mill
 // and the anchor hoist stand on either side of the Bell Store.
+import { widen } from './scenes.ts';
 import type { Place, Put } from './types.ts';
+import { WIDE, WIDER } from './foundry-wider.ts';
 /** The rails: one tile every 1.42 m, which is how long the drawing is. */
 const rails: Put[] = Array.from({ length: 24 }, (_, i) => ['sleepers', 17.5, Math.round((191.6 - i * 1.42) * 100) / 100, { near: 1 }]), hot: Put[] = Array.from({ length: 6 }, (_, i) => ['hot-rails', 138.7 + i * 1.12, 90.3, { near: 1, still: 'st:casting2.v2' }]);
-export const FOUNDRY: Place = {
+export const FOUNDRY: Place = widen({
   key: 'foundry', map: 'foundry', bank: 'ash', sunk: 0.45, around: { t: 'ash', out: 27, canal: 7.4 }, verge: { t: 'ash', r: [1.3, 2.5], much: 0.5 },
   // where the yards had bare walls behind them there are works now: brick halls and sheds, and stacks standing up between
   rows: { walls: 'works', roofs: ['iron', 'slate', 'iron', 'rust'], h: [2.72, 4.9], up: [1.5, 2.4], deep: [5, 6.4], wide: [6, 10.6], tall: ['foundry/chimney', 17], behind: 0.6 },
@@ -22,10 +24,10 @@ export const FOUNDRY: Place = {
     /* the vault's step, the mill yard, the hoist yard and its way round */ { r: [190, 55.2, 200.2, 63.3], t: 'foundry' }, { r: [207.5, 60.4, 221.6, 72.6], t: 'foundry' }, { r: [207.3, 43.8, 220.6, 56.6], t: 'foundry' }, { r: [217.6, 42.4, 224.6, 46.6], t: 'grate' },
     /* the captain's basin beside the hoist, the chained landing below it, and the settling pool */ { c: [230.4, 52.2, 6.9], t: 'foundry' }, { r: [219.8, 50, 225.6, 54], t: 'grate' }, { r: [225, 61.8, 235.6, 72.6], t: 'foundry' }, { r: [220.8, 64.6, 226, 68.6], t: 'grate' }, { c: [181.4, 31.6, 6.6], t: 'foundry' }, { r: [186.6, 29.6, 191.4, 33.8], t: 'grate' },
   ], plinths: [/* the far works */ [97.4, 148.6, 106.4, 151.6, -0.1], /* beside the boat home */ [257.4, 28.4, 263, 32, -0.1]] },
-  sites: { kilnfather: [37.5, 153, 6], grate: [36.3, 171.8, 4.4], coalwyrm: [39.8, 187.2, 5.8], presslord: [131.5, 93.1, 5.5], tongsmith: [131, 119.5, 4.4], magnet: [155.3, 104.8, 5.6], undertow: [230.4, 52.2, 6.2], chainman: [230.3, 67.3, 4.5], ballast: [181.4, 31.6, 5.8] },
+  /* each well away from the landing and from one another */ sites: { kilnfather: [123, 207.4, 6, 'sluice1'], grate: [67, 167.2, 4.4, 'sluice2'], coalwyrm: [72, 212, 5.8, 'sluice1'], presslord: [178, 127.6, 5.5, 'casting1'], tongsmith: [214, 105.6, 4.4, 'casting2'], magnet: [155.3, 104.8, 5.6], undertow: [258, 108.6, 6.2, 'mould1'], chainman: [262, 54, 4.5, 'mould1'], ballast: [146.6, 22, 4.6, 'mould1'] },
   packs: [/* one Anchorite by the mill wheel, and another under the hoist */ { at: [211.4, 69.4], of: [['anchorite', 1], ['bellhand', 2]] }, { at: [212, 46.8], of: [['anchorite', 1], ['hound', 2]], lead: 'stubborn' }, /* the pit yard */ { at: [29, 191], of: [['bellhand', 1], ['flue', 1]] }],
   houses: [/* the casting house over the Bell Mould */ { r: [236.4, -3.4, 245.6, 3], walls: 'works', roof: 'iron', h: 4.9, up: 2.4, attic: 0, chimney: 0 }, { r: [246, -4.2, 256.4, 2.4], walls: 'works', roof: 'slate', h: 4.9, up: 2.6, attic: 0, chimney: 0, ridge: 'z' }, { r: [256.8, -3, 266, 3.2], walls: 'works', roof: 'iron', h: 4.9, up: 2.2, attic: 0, chimney: 0 }, { r: [225.6, 4, 231.6, 12.6], walls: 'works', roof: 'rust', h: 2.72, up: 2, attic: 0, chimney: 0, ridge: 'z' }],
-  woods: [/* what a works throws out, along the edges of its yards */ { on: { r: [-20, -14, 300, 232] }, per: 11, of: ['scrap-bin', 'clinker-tub', 'brass-ore', 'chimney-bricks', 'iron-spikes', 'copper-scrap', 'slag-caps', 'cast-wheels', 'chain-drum', 'coal-shovels', 'ingot-skid', 'w/small-boulder', 'w/moss-boulder', 'pipe-elbow', 'heat-crystals'], by: 9, off: 1.1, apart: 11 }, { on: { r: [-20, -14, 300, 232] }, per: 0.55, of: ['=lantern_iron'], by: 5, off: 1.3, apart: 13 }],
+  woods: [/* what a works throws out, along the edges of its yards */ { on: { r: [-20, -14, 300, 232] }, per: 11, of: ['scrap-bin', 'clinker-tub', 'brass-ore', 'chimney-bricks', 'iron-spikes', 'copper-scrap', 'slag-caps', 'cast-wheels', 'chain-drum', 'coal-shovels', 'ingot-skid', 'w/small-boulder', 'w/moss-boulder', 'pipe-elbow', 'heat-crystals'], by: 9, off: 1.1, apart: 11, not: WIDE }, { on: { r: [-20, -14, 300, 232] }, per: 0.55, of: ['=lantern_iron'], by: 5, off: 1.3, apart: 13, not: WIDE }],
   put: [
     // ---- the skyline
     ['foundry/chimney', 234.4, -1.6, { back: 1, soft: 1 }], ['foundry/chimney', 268.4, -0.6, { back: 1, soft: 1 }],
@@ -43,4 +45,4 @@ export const FOUNDRY: Place = {
     ['mould-table', 260.4, 30.2, { when: 'clear:foreman', soft: 1 }], ['cast-wheels', 258.6, 30.9, { soft: 1 }],
   ],
   quiet: [[250.5, 20.5, 9.4], [28, 188, 4], [195, 59, 5]],
-};
+}, ...WIDER);

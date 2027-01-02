@@ -6,10 +6,10 @@ import { ROOMS, ROUTES, before, routeOf, type Route } from './routes.ts';
 import { ZONES, zoneOf } from './zones.ts';
 import { floorIn, type RoomDef } from './level.ts';
 import { Lane } from './lane.ts';
-import { REGIONS, districtAt, facts, landmarks, sightFlag } from './places.ts';
+import { REGIONS, districtAt, facts, landmarks, nookFlag, nooks, sightFlag } from './places.ts';
 import { HERO_IDS, MEMORY_IDS, TRACKS, type EndingId, type HeroId, type MemoryId, type Profile, type Track } from './types.ts';
 import { ENEMIES, LEADS, World, type Ev, type Intent } from './world.ts';
-import { SEATS, onMap, seen, sitesFor, won } from './sites.ts';
+import { SEATS, about, onMap, seen, sitesFor, won } from './sites.ts';
 import { Errands } from './errands.ts';
 import { barsOn, trackOf } from './quests.ts';
 import { ASIDES, VERSES } from './chapters.ts';
@@ -26,7 +26,7 @@ export interface Near { id: string; label: string; x: number; z: number; run: ()
 export interface Actor { id: string; cell: string; x: number; z: number; y?: number; flip?: boolean; hero?: HeroId; who?: string; dir?: string; /** a short round to walk, for people with no fixed place */ path?: [number, number][] }
 /** Where the waypoint points: who to talk to, what to use, which way to go. */
 export interface Guide { x: number; z: number; k: 'talk' | 'boat' | 'go' | 'use' | 'foe' | 'boss'; label: string; /** the person it is about */ who?: string }
-export type Note = { k: 'toast' | 'level' | 'room' | 'phase' | 'hint' | 'crowns' | 'saved' | 'nosave' | 'objective' | 'find' | 'keep' | 'brass' | 'hood' | 'sight' | 'secret' | 'way' | 'thought' | 'verse'; text: string; v?: number };
+export type Note = { k: 'toast' | 'level' | 'room' | 'phase' | 'hint' | 'crowns' | 'saved' | 'nosave' | 'objective' | 'find' | 'keep' | 'brass' | 'hood' | 'sight' | 'nook' | 'secret' | 'way' | 'thought' | 'verse'; text: string; v?: number };
 
 /** A pack's leader goes by its habit as well as its name: “Stubborn Nan Orrick”, “The stubborn piano teacher”, “Wenna’s stubborn brother”. */
 export const styled = (lead: string, n: string) => { const a = LEADS[lead].name, l = a.toLowerCase(), own = n.indexOf('’s '), the = /^The (other )?/.exec(n)?.[0]; return own > 0 ? `${n.slice(0, own + 3)}${l} ${n.slice(own + 3)}` : the ? `${the}${l} ${n.slice(the.length)}` : `${a} ${n.replace(/^(Old|Little) /, q => q.toLowerCase())}`; };
@@ -49,14 +49,16 @@ export class Game {
   enter(id: string, at?: [number, number]) {
     const p = this.p, base = ROOMS[id]; if (!base) throw new Error(`No room ${id}`); const route = routeOf(id), zone = zoneOf(id); if (route && !this.onRun(route)) this.openRun(route, false); if (route && p.run) { p.run.route = route.id; for (const r of before(route)) if (!p.run.cleared.includes(r)) p.run.cleared.push(r); }
     this.gather(); this.charted(); this.laden = id === 'quay' && !!this.world?.def.areas && !!p.flags.mark && R.worthAVisit(p); this.errands.settle(); let def = zone ? ZONES[zone] : this.shape(base); const shut = barsOn(p, (def.areas ?? [def]).map(a => a.id)); def = { ...def, gates: [...(def.gates ?? []), ...shut], facts: new Set(facts(p)) }; if (def.town) p.hp = R.stats(p).maxHp;
-    this.world = new World(def, R.stats(p), { seed: R.runSeed(p, id) ^ (p.deaths * 977), hp: p.hp, at, area: id, done: p.run?.cleared, cleared: !zone && !!p.run?.cleared.includes(id), hard: !!p.run?.hard, assist: this.assist, sites: sitesFor(def, p) }); p.hp = this.world.p.hp; this.deadT = 0; (this.world as any).noIntro = !!p.flags.hart_demo || this.skipIntro; this.lane = def.lessons ? new Lane(def, p.hero, this.world) : null; this.sights = this.lane ? [] : landmarks(def); this.look = 0; this.spots = []; if (route && route.act >= 3) this.names(); this.into(); if (id === 'quay') this.homecoming();
+    this.world = new World(def, R.stats(p), { seed: R.runSeed(p, id) ^ (p.deaths * 977), hp: p.hp, at, area: id, done: p.run?.cleared, cleared: !zone && !!p.run?.cleared.includes(id), hard: !!p.run?.hard, assist: this.assist, sites: sitesFor(def, p) }); p.hp = this.world.p.hp; this.deadT = 0; (this.world as any).noIntro = !!p.flags.hart_demo || this.skipIntro; this.lane = def.lessons ? new Lane(def, p.hero, this.world) : null; this.sights = this.lane ? [] : landmarks(def); this.corners = this.lane ? [] : nooks(def); this.look = 0; this.spots = []; if (route && route.act >= 3) this.names(); const word = zone ? this.newcomers(zone) : ''; this.into(); if (word) this.note('hint', word); if (id === 'quay') this.homecoming();
   }
   /** She has come into an area, by boat or on foot. */
   private into() {
     const p = this.p, a = this.world.area, def = a.def, fresh = !p.flags[`seen_${a.id}`]; this.def = def; p.room = a.id; const r = routeOf(a.id); if (r && p.run) p.run.route = r.id; this.note('room', def.title ?? def.name); if (def.hint && fresh && !a.cleared) this.note('hint', (S.hints as Record<string, string>)[def.hint] ?? ''); p.flags[`seen_${a.id}`] = 1; /* the meal before the bell belongs before the bell: it comes back to her at the foot of the last stair */ if (a.id === 'dawn1a' && fresh && !p.flags.supper_dawn1 && !p.flags.done_dawn1) { p.flags.supper_dawn1 = 1; this.queue.push(this.supper('dawn1')); } this.progress(); if (def.safe) { p.safeRoom = a.id; this.save(); }
   }
+  /** Somebody large has moved in since she was last on this map: a line about it, or nothing. */
+  private newcomers(zone: string): string { const p = this.p, been = this.world.areas.some(a => p.flags[`seen_${a.id}`]), come = this.world.sites.filter(s => !p.flags[`here_${s.id}`]); for (const s of come) p.flags[`here_${s.id}`] = 1; return been && come.length ? (S.stirs as Record<string, string>)[zone] ?? '' : ''; }
   /** The chiefs she knows of on a map, where they stand, and whether they still do. */
-  chiefs(def: RoomDef): { id: string; x: number; z: number; beaten: boolean }[] { const f = this.p.flags; return SEATS.filter(s => f[seen(s.id)] || f[won(s.id)]).flatMap(s => { const q = onMap(s, def); return q ? [{ id: s.id, x: q.x, z: q.z, beaten: !!f[won(s.id)] }] : []; }); }
+  chiefs(def: RoomDef): { id: string; x: number; z: number; beaten: boolean }[] { const f = this.p.flags; return SEATS.filter(s => (f[seen(s.id)] && about(this.p, s.id)) || f[won(s.id)]).flatMap(s => { const q = onMap(s, def); return q ? [{ id: s.id, x: q.x, z: q.z, beaten: !!f[won(s.id)] }] : []; }); }
   /** Everything there is to walk to on this map: its areas and the passages between them. */
   get parts(): RoomDef[] { const d = this.world.def; return d.areas ? [...d.areas, ...(d.ways ?? [])] : [d]; }
   /** Whether the run in hand already covers this stretch: one run lasts for a whole zone. */
@@ -152,7 +154,7 @@ export class Game {
   hops(from: string, to: string): string[] { const ways = (this.world.def.ways ?? []).map(w => w.id.split('>')), prev = new Map<string, string>([[from, '']]), q = [from]; for (const a of q) for (const [b, c] of ways) for (const n of a === b ? [c] : a === c ? [b] : []) if (!prev.has(n)) { prev.set(n, a); q.push(n); } const out: string[] = []; for (let a = to; a && a !== from && prev.has(a); a = prev.get(a)!) out.unshift(a); return out.length ? out : [to]; }
 
   // ---------------------------------------------------------------- what she has found of the world
-  /** The landmarks on this map, and when to look round for them next. */ private sights: ReturnType<typeof landmarks> = []; private look = 0; /** what the optional quests have for her on this map, looked up now and then */ spots: ReturnType<Errands['marks']> = [];
+  /** The landmarks on this map, and when to look round for them next. */ private sights: ReturnType<typeof landmarks> = []; /** the quiet corners of it, likewise */ private corners: ReturnType<typeof nooks> = []; private look = 0; /** what the optional quests have for her on this map, looked up now and then */ spots: ReturnType<Errands['marks']> = [];
   /** The name of the neighbourhood round her, for a zone. In town she is told when she walks into one. */
   hood(): string { const d = this.def, w = this.world; return w.def.areas ? districtAt(d.id, w.p.x - (d.at?.[0] ?? 0), w.p.z - (d.at?.[1] ?? 0))?.name ?? '' : ''; }
   /** A neighbourhood counts as found once she has set foot in it, and a landmark once she has come close enough to see what it is. Nothing is said about either before that. */
@@ -163,6 +165,7 @@ export class Game {
     for (const [f, line] of ASIDES) if (p.flags[f] && !p.flags[`said_${f}`]) { p.flags[`said_${f}`] = 1; this.owed ||= 2; this.note('thought', line); break; }
     /* a chief she has had a good look at is on her map from then on */ for (const s of w.sites) if (!p.flags[seen(s.id)] && Math.hypot(s.x - w.p.x, s.z - w.p.z) < s.r + 7.5) { p.flags[seen(s.id)] = 1; this.owed ||= 2; }
     for (const q of this.sights) { const k = sightFlag(q.id); if (p.flags[k] || Math.hypot(q.x - w.p.x, q.z - w.p.z) > 10.5) continue; p.flags[k] = 1; this.owed ||= 2; this.note('sight', (S.landmarks as Record<string, string>)[q.id]); }
+    /* a corner well off the road is worth something to her */ for (const q of this.corners) { const k = nookFlag(q.id); if (p.flags[k] || Math.hypot(q.x - w.p.x, q.z - w.p.z) > q.r) continue; p.flags[k] = 1; this.owed ||= 2; const xp = R.TUNING.rewards.nook[d.act - 1], up = R.addXp(p, xp); this.note('nook', q.id, xp); if (up) this.levelled(up); }
   }
   /** A story from before the charts: wherever she has been counts as found, without any fuss. */
   private charted() { const p = this.p; /* the same for the rhyme, and for what she must have thought at the time */ for (const [i, v] of VERSES.entries()) if (p.flags[v.past]) p.flags[`verse_${i + 1}`] ??= 1; if (!this.world) for (const [f] of ASIDES) if (p.flags[f]) p.flags[`said_${f}`] ??= 1; if (p.flags.charted) return; p.flags.charted = 1; for (const r of REGIONS) for (const d of r.districts) { if (r.map === 'quay' ? d.id !== 'lantern-square' || !p.flags.seen_quay : !d.areas.some(a => p.flags[`seen_${a}`])) continue; p.flags[`hood_${d.id}`] = 1; for (const q of landmarks(r.map === 'quay' ? ROOMS.quay : ZONES[r.map])) if (q.district?.id === d.id && (r.map === 'quay' || p.flags[`seen_${q.area}`])) p.flags[sightFlag(q.id)] = 1; } }

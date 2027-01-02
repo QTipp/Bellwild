@@ -13,7 +13,7 @@
 | The 301 pieces of the five regions and the sea chart | Supplied world expansion, in `art/world`. Unmodified, checksums in `art/world.sha256` |
 | The bow on the Shoot button | Supplied, in `art/redraw-fixes` |
 | Houses, halls, quay walls, hedges, flower beds and the two moored ferries | Drawn for this game by Claude (`tools/forge/buildings.ts`, `facade.ts`, `walls.ts`, `src/render/crates.ts`) |
-| The riddles' pictures, the quests' keepsakes, and the notes, gates, ladders and oddments the quests leave about | Drawn for this game by Claude (`tools/forge/tokens.ts`, `trinkets.ts`). No supplied sprite was cut up or reused |
+| The riddles' pictures, the quests' keepsakes, and the notes, gates, ladders and oddments the quests leave about | Drawn for this game by Claude (`tools/forge/pictures.ts`, `benches.ts`, `trinkets.ts`). No supplied sprite was cut up or reused |
 | Foundry, archive and tower scenery, floors and walls, plus barrels, orchard pieces and the gondola | Supplied scenery pack. Unmodified, checksums in `art/scenery.sha256` |
 | Moving banners, lanterns, candles, braziers, furnaces, gears, desk lamps and tower clockwork (14 loops, 272 drawings) | Supplied scenery-loops pack. Unmodified, checksums in `art/scenery-loops.sha256` |
 | The helper that times those loops | Supplied with the pack (`src/render/scenery-motion.ts`). Unmodified |

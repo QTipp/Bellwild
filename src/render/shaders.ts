@@ -9,7 +9,7 @@ float dep(vec3 w){ return (w.x+w.z)*0.6124+w.y*0.5; }
 `;
 export const WORLD_V = HEAD + CAM + `
 layout(location=0) in vec3 aPos; layout(location=1) in vec2 aUV; layout(location=2) in vec4 aA; layout(location=3) in vec4 aB;
-uniform float uFade[16]; out vec2 vUV; out vec3 vW; flat out vec4 vA; out vec4 vB; flat out float vF;
+uniform float uFade[40]; out vec2 vUV; out vec3 vW; flat out vec4 vA; out vec4 vB; flat out float vF;
 void main(){ vUV=aUV; vW=aPos; vA=aA; vB=aB; vF=uFade[int(aA.y)]; gl_Position=clip(iso(aPos),dep(aPos)); }`;
 /** aA: layer, fade group, blur, emissive. aB: face light, occlusion, normal x, normal z. */
 export const WORLD_F = HEAD + `
