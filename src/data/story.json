@@ -1081,8 +1081,8 @@
      },
      "text": {
        "ada": "Hold Strike to swing. Break a way through the barrels.",
-       "kit": "Hold Shoot. Arrows find the nearest thing by themselves. Break a way through the barrels.",
-       "sera": "Hold Spark. Bolts find the nearest thing by themselves. Break a way through the barrels.",
+       "kit": "Hold Shoot and arrows find the nearest thing, or drag to aim. Break a way through the barrels.",
+       "sera": "Hold Spark and bolts find the nearest thing, or drag to aim. Break a way through the barrels.",
        "ren": "Hold Cut to use both sickles. Break a way through the barrels."
      }
    },
@@ -1159,7 +1159,7 @@
      ]
    ]
  },
- "tips": ["Red ground shows exactly where a blow will land.", "Hold the big button to keep attacking.", "Boxes, barrels and baskets break. Some of them have been saving up.", "A golden outline means somebody has something to say to you.", "Oren buys what you find, and turns crowns and bell brass into strength.", "Ring a way bell to rest. If you fall, you get up again beside it.", "The star on your map is where the story goes next.", "Some fights are in nobody’s way. Step out of the ring and they’re over.", "Dodge through a blow, not away from it.", "Three pips or more, and your last skill is ready.", "Nobody on the quay minds how long you take."],
+ "tips": ["Red ground shows exactly where a blow will land.", "Hold the big button to keep attacking.", "As Kit or Sera, drag from the big button to choose where you shoot.", "Boxes, barrels and baskets break. Some of them have been saving up.", "A golden outline means somebody has something to say to you.", "Oren buys what you find, and turns crowns and bell brass into strength.", "Ring a way bell to rest. If you fall, you get up again beside it.", "The star on your map is where the story goes next.", "Some fights are in nobody’s way. Step out of the ring and they’re over.", "Dodge through a blow, not away from it.", "Three pips or more, and your last skill is ready.", "Nobody on the quay minds how long you take."],
  "hints": {
   "walk": "Mara’s at the bakery door. Walk up to her, then tap the button.",
   "move": "Barrels, crates and baskets break open. Some have coins in, or a warm roll.",

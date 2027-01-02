@@ -18,7 +18,7 @@
     "line": "Keeps his distance. Every third hit marks a target for Pip to bite.",
     "about": "Kit reads a trail by its broken stems. His stoat, Pip, refuses to go near the flooded apple trees.",
     "job": "forager",
-    "basic": { "name": "Shoot", "icon": "bow", "text": "Fires one arrow for 100% power. Every third hit marks a target for 4 s and Pip bites it for 50%.", "range": 9.5, "half": 40 },
+    "basic": { "name": "Shoot", "icon": "bow", "aim": "dir", "text": "Fires one arrow for 100% power. Every third hit marks a target for 4 s and Pip bites it for 50%.", "range": 9.5, "half": 40 },
     "tech": { "name": "Snare", "icon": "snare", "cooldown": 6, "aim": "point", "reach": 7, "radius": 1.6, "text": "Pins foes for 2 s where it lands." },
     "fin": { "name": "Volley", "icon": "volley", "aim": "dir", "reach": 9, "text": "Fires five arrows at 55% each." },
     "talents": [
@@ -32,7 +32,7 @@
     "line": "Controls the ground. Drop a Pool, then burst foes who stand in it.",
     "about": "Sera used to catalogue the dead. The little voices in her lamp still ask her for directions home.",
     "job": "lamplighter",
-    "basic": { "name": "Spark", "icon": "spark", "text": "Fires a bolt for 100% power.", "range": 8, "half": 40 },
+    "basic": { "name": "Spark", "icon": "spark", "aim": "dir", "text": "Fires a bolt for 100% power.", "range": 8, "half": 40 },
     "tech": { "name": "Pool", "icon": "pool", "cooldown": 7, "aim": "point", "reach": 7, "radius": 1.9, "text": "Places a circle for 4 s, dealing 45% power each second." },
     "fin": { "name": "Flare", "icon": "flare", "aim": "point", "reach": 8, "radius": 2, "text": "Bursts at the target for 180%, plus 90% if inside Pool." },
     "talents": [

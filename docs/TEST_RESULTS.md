@@ -1,12 +1,12 @@
 # Test results
 
-Build `5eafaf83d6d4`, 2027-01-02. Written by `node tools/report.mjs` from the runs themselves.
+Build `cfebe9013abc`, 2027-01-02. Written by `node tools/report.mjs` from the runs themselves.
 
 | Suite | Result |
 | --- | --- |
 | Type check | pass |
-| Rules, fights, rooms, quests, campaigns, conversations, animations, scenery | 373 of 373 pass |
-| Browser: art, moving scenery, animations, layout, touch, maps, quests, offline, sound, opening, conversations, full playthrough | 70 of 70 pass (44 on an earlier build) |
+| Rules, fights, rooms, quests, campaigns, conversations, animations, scenery | 380 of 380 pass |
+| Browser: art, moving scenery, animations, layout, touch, maps, quests, offline, sound, opening, conversations, full playthrough | 71 of 71 pass (56 on an earlier build) |
 
 Machine: Intel(R) Xeon(R) Processor @ 2.30GHz, 2 cores, Linux 6.18.44, Node v22.24.0. Browser: headless Chrome with software graphics.
 
@@ -83,6 +83,7 @@ These numbers say the logic is cheap and memory holds steady. They are **not** a
 
 - Pass: attack, skill, finisher and dodge are on screen wherever she is, whichever way the phone is held, and work in town too (844×390, 667×375, 390×760)
 - Pass: move while aiming a skill, and it lands where the thumb pointed
+- Pass: Kit and Sera shoot where the thumb on the attack button points, find the nearest again when it rests in the middle, and walk all the while (kit 844×390, sera 667×375, kit 390×844)
 - Pass: drag back to cancel: no cast and no cooldown
 - Pass: swapping fingers never leaves a control stuck
 - Pass: leaving the app in the middle of a dodge pauses, forgets the fingers and casts nothing
@@ -136,8 +137,8 @@ These numbers say the logic is cheap and memory holds steady. They are **not** a
 
 **The walk into town**
 
-- Pass: Ada walks in with both thumbs, and the next story may skip it (69 s at six tenths of the speed; 1 dodges, 1 braces, 1 peals)
-- Pass: Sera does the same left-handed on a small phone (87 s; 1 dodges, 1 pools, 1 flares)
+- Pass: Ada walks in with both thumbs, and the next story may skip it (79 s at six tenths of the speed; 1 dodges, 1 braces, 1 peals)
+- Pass: Sera does the same left-handed on a small phone (76 s; 1 dodges, 1 pools, 1 flares)
 
 **The three maps**
 
@@ -364,6 +365,13 @@ These numbers say the logic is cheap and memory holds steady. They are **not** a
 - Pass: The Thirteenth Toll: three parts, each pressing harder than the first, with something to eat in between
 - Pass: a beaten boss leaves five hearts, and falling afterwards doesn’t bring it back
 - Pass: a boss hits hard: no hero at the level she meets it, untempered, stands four of its heaviest blows
+- Pass: Kit and Sera shoot the way they’re told, whoever is standing behind them
+- Pass: a shot leans to whoever stands within 12 degrees of the line, and aim assist decides whether it does
+- Pass: between two on the line it takes the nearer, and it never leans to a barrel
+- Pass: turning the thumb turns the very next shot, even one whose bow is already up
+- Pass: with the thumb back in the middle they find the nearest again, and the others take no notice of it
+- Pass: a pulled shot is a plain shot: same pace, same damage, same pips
+- Pass: backing away from a fight, Kit and Sera turn and shoot into it
 
 **Animations, supplied and new** (`tests/motion.test.ts`)
 

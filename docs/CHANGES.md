@@ -1,6 +1,18 @@
 # What changed
 
-## Playing it from a web address (newest)
+## Shooting where you point (newest)
+
+Hold the attack button as Kit or Sera and pull on it, and the shots go the way the thumb points. Chevrons on the ground show where. With the thumb back in the middle, or let go and pressed again, they find the nearest by themselves as before.
+
+| | |
+| --- | --- |
+| `src/input/input.ts` | `pulling()` is the way the attack button is being pulled. Its middle follows a thumb that goes far, as the stick's does, so turning round is quick. With "Tap to keep attacking" on, a pull is not a tap |
+| `src/sim/world.ts` | `to` in the intent. `along()` leans a shot up to 12 degrees towards whoever stands close to the line, if aim assist is on. `find()` now looks behind them too, when nobody is in front: they can back away from a fight and shoot into it |
+| `src/data/heroes.json`, `tuning.json` | `aim` on a plain attack says that it can be pointed, and `lean` is how far a shot may lean |
+| `src/render/shaders.ts` | Kind 25, the chevrons |
+| `tests/more.test.ts`, `tests/browser/controls.mjs` | Sixteen directions each, leaning, turning in mid-shot, and real thumbs: right-handed, left-handed, sideways and walking meanwhile |
+
+## Playing it from a web address
 
 GitHub Pages can serve this repository as it is. `README.md` has the steps.
 

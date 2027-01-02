@@ -40,7 +40,7 @@ npm run all
 | | Touch | Keyboard |
 | --- | --- | --- |
 | Move | Slide your left thumb anywhere on the left half | WASD or arrows |
-| Attack | Hold the big button | Hold J |
+| Attack | Hold the big button. As Kit or Sera, drag from it to choose where you shoot | Hold J |
 | Skill | Tap, or drag to aim and release. Drag back to cancel | K |
 | Finisher | Same, once three pips are lit | L |
 | Dodge | Tap. Always free | Space |

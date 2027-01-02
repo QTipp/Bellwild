@@ -92,6 +92,8 @@
 - **Brace, Peal and Reap** act on press. Aimed skills act on release.
 - **Slip** does no damage by itself. Its value is crossing a target and the talents that build on it.
 - Auto-aim prefers mirrors and cords while a boss is sealed.
+- **Kit and Sera can be steered, Ada and Ren can't.** Somebody who shoots may want to hit what isn't nearest, or lead a runner. A hammer only needs to turn to whoever is in reach.
+- A pulled shot takes no longer and hits no harder than one that aims itself. It leans a little towards anybody close to the line, because a thumb on glass is only so exact. Turning aim assist off stops that.
 - **Winged enemies cross water to reach you, but never rest beyond it.** They back away, circle and swoop only over the floor, so a hammer or daggers can always follow.
 
 ## Structure

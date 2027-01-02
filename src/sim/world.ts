@@ -21,7 +21,7 @@ export const CHIEFS = Object.keys(chiefs);
 export interface AtkDef { id: string; shape: 'arc' | 'circle' | 'lane' | 'ring'; r?: number; /** an arc that misses whoever stands this close */ r0?: number; half?: number; len?: number; w?: number; at?: number | 'target'; warn: number; active?: number; recover: number; dmg: number; min: number; max: number; cd: number; lunge?: number; sweep?: number; speed?: number; gaps?: number; gapHalf?: number; leaves?: { r: number; time: number; dps: number; /** how far along an arc it is left */ at?: number }; /** a lane struck along its whole length at once */ still?: boolean; /** lanes side by side, and the degrees between them */ fan?: number; spread?: number; /** the blow falls again on her new place, this many seconds apart */ times?: number; gap?: number; /** it lands where the blow does */ jump?: boolean }
 export interface FoeDef { name: string; act: number; rank: Rank; art: string[]; hp: number; speed: number; r: number; aggro: number; guard?: number; keep?: number; fly?: boolean; boss?: string; attacks: AtkDef[]; exposed?: number; sealed?: number; swarm?: boolean; asleep?: number; chorus?: number; xp?: number; crowns?: number; boom?: { r: number; warn: number; dmg: number }; split?: { k: string; n: number }; breaks?: boolean; /** a chief: what part it plays, and its two blows */ role?: Role; first?: Move; second?: Move; /** how much more a blow from behind does */ back?: number; [k: string]: any }
 export interface Cast { aim: { x: number; z: number } | null }
-export interface Intent { mx: number; mz: number; attack: boolean; dodge: boolean; tech: Cast | null; fin: Cast | null; aim: { x: number; z: number } | null }
+export interface Intent { mx: number; mz: number; attack: boolean; dodge: boolean; tech: Cast | null; fin: Cast | null; aim: { x: number; z: number } | null; /** where the thumb on the attack button is pulling, for the two who shoot. Without it a shot finds the nearest by itself */ to?: { x: number; z: number } | null }
 export const NOOP: Intent = { mx: 0, mz: 0, attack: false, dodge: false, tech: null, fin: null, aim: null };
 export type PAct = 'idle' | 'run' | 'basic' | 'tech' | 'fin' | 'dodge' | 'hurt' | 'level' | 'dead';
 export interface Player {
@@ -114,6 +114,18 @@ export class World {
     for (const f of this.foes) { if (f.dead || f.hidden || f.st === 'spawn' || this.resting(f)) continue; const dx = f.x - this.p.x, dz = f.z - this.p.z, d = Math.hypot(dx, dz) - f.r; if (d > range || (f.def.breaks && d > 4.5)) continue; const near = this.assist && d < 1.6 && !f.def.breaks; if (!near && Math.abs(wrap(Math.atan2(dz, dx) - a)) > h) continue; if (range > 3 && !f.def.fly && this.level.shot(this.p.x, this.p.z, Math.atan2(dz, dx), Math.max(0, d - 0.1)).d < d - 0.4) continue; const s = d + (f.def.breaks ? 20 : f.rank === 'object' ? 0.5 : 0) + (f.seal ? 5 : 0); if (s < bd) { bd = s; best = f; } }
     return best;
   }
+  /** The way she has been told to shoot, or nothing when she's to find somebody for herself. */
+  private told(i: Intent): number | null { return i.to && this.hd.basic.aim ? Math.atan2(i.to.z, i.to.x) : null; }
+  /** Whoever stands close to the line she's told to shoot along. A thumb on glass is only so exact, so with aim assist on the shot leans to them. */
+  private along(a: number, range: number): Foe | null {
+    if (!this.assist) return null; let best: Foe | null = null, bs = 1e9; const lean = T.lean * RAD;
+    for (const f of this.foes) { if (f.dead || f.hidden || f.st === 'spawn' || f.def.breaks || this.resting(f)) continue; const dx = f.x - this.p.x, dz = f.z - this.p.z, d = Math.hypot(dx, dz); if (d - f.r > range) continue; const to = Math.atan2(dz, dx), off = Math.max(0, Math.abs(wrap(to - a)) - Math.atan2(f.r, d)); if (off > lean || (!f.def.fly && this.level.shot(this.p.x, this.p.z, to, Math.max(0, d - f.r - 0.1)).d < d - f.r - 0.4)) continue; const s = off / lean + d / range * 0.4; if (s < bs) { bs = s; best = f; } }
+    return best;
+  }
+  /** Somebody to shoot at without being told: ahead of her if there's anybody, and otherwise behind her, so that she can back away from a fight and still shoot into it. Nobody turns round for a barrel. */
+  private find(range: number): Foe | null { const b = this.hd.basic, f = this.pick(range, b.half!); if (f || !b.aim || !this.assist) return f; const g = this.pick(range, 180); return g && !g.def.breaks ? g : null; }
+  /** Turns her to whoever the next shot is for, or the way she's told. */
+  private sight(i: Intent, range: number) { const p = this.p, a = this.told(i), f = a === null ? this.find(range) : this.along(a, range); if (f) p.face = Math.atan2(f.z - p.z, f.x - p.x); else if (a !== null) p.face = a; }
   private point(c: Cast, reach: number): [number, number] { const p = this.p; if (c.aim) { const l = Math.hypot(c.aim.x, c.aim.z), k = l > reach ? reach / l : 1; return [p.x + c.aim.x * k, p.z + c.aim.z * k]; } const f = this.pick(reach, 110) ?? this.nearest(reach); return f ? [f.x, f.z] : [p.x + Math.cos(p.face) * reach * 0.55, p.z + Math.sin(p.face) * reach * 0.55]; }
   nearest(range: number, x = this.p.x, z = this.p.z, skip?: Set<number>): Foe | null { let b: Foe | null = null, d = range; for (const f of this.foes) { if (f.dead || f.hidden || f.def.breaks || f.st === 'spawn' || skip?.has(f.id) || this.resting(f)) continue; const q = Math.hypot(f.x - x, f.z - z) - f.r + (f.seal ? 3 : 0); if (q < d) { d = q; b = f; } } return b; }
   within(x: number, z: number, r: number) { return this.foes.filter(f => !f.dead && !f.hidden && f.st !== 'spawn' && Math.hypot(f.x - x, f.z - z) <= r + f.r); }
@@ -171,15 +183,15 @@ export class World {
   private counter() { const p = this.p, R = 3; this.ev({ k: 'shock', x: p.x, z: p.z, r: R, look: 'counter' }); for (const f of this.within(p.x, p.z, R)) this.hit(f, 1.5, { knock: 4, heavy: true }); }
 
   // ---------------------------------------------------------------- hero actions
-  private startBasic() { const p = this.p, b = this.hd.basic, f = this.pick(b.range! + 0.6, b.half!); if (f) p.face = Math.atan2(f.z - p.z, f.x - p.x); p.combo = p.since < 1.15 ? (p.combo + 1) % 3 : 0; p.since = 0; p.act = 'basic'; p.t = 0; p.dur = T.basicInterval; p.fired = false; this.note('basic'); this.ev({ k: 'swing', x: p.x, z: p.z, a: p.face, n: p.combo, wide: this.stats.hero === 'ren' && p.wake && this.has('ren32') }); }
+  private startBasic(i: Intent) { const p = this.p; this.sight(i, this.hd.basic.range! + 0.6); p.combo = p.since < 1.15 ? (p.combo + 1) % 3 : 0; p.since = 0; p.act = 'basic'; p.t = 0; p.dur = T.basicInterval; p.fired = false; this.note('basic'); this.ev({ k: 'swing', x: p.x, z: p.z, a: p.face, n: p.combo, wide: this.stats.hero === 'ren' && p.wake && this.has('ren32') }); }
   private note(a: string) { this.last.acts.push(a); if (this.last.acts.length > 3) this.last.acts.shift(); if (a === 'tech') this.last.tech = this.stats.hero; }
   private arcFoes(r: number, half: number) { const s: Shape = { k: 'arc', x: this.p.x, z: this.p.z, a: this.p.face, r, half: half * RAD }; return this.foes.filter(f => !f.dead && !f.hidden && f.st !== 'spawn' && inShape(s, f.x, f.z, f.r)); }
-  private fireBasic() {
-    const p = this.p, h = this.stats.hero, b = this.hd.basic, third = p.combo === 2;
+  private fireBasic(i: Intent) {
+    const p = this.p, h = this.stats.hero, b = this.hd.basic, third = p.combo === 2, told = this.told(i) !== null, mark = () => (!this.assist ? null : told ? this.along(p.face, b.range!) : this.pick(b.range!, b.half!)); /* the thumb may have moved since the bow came up */ if (told) this.sight(i, b.range! + 0.6);
     if (h === 'ada') { const pct = third && this.has('ada21') ? 1.4 : 1, hs = this.arcFoes(b.range!, b.half!); for (const f of hs) { this.hit(f, pct, { basic: true, knock: third ? 3.4 : 1.8, heavy: third }); if (third && this.has('ada22')) this.stagger(f, 1); } if (hs.some(f => !f.def.breaks)) this.addPip(); if (third && this.has('ada23')) { const s: Shape = { k: 'lane', x: p.x, z: p.z, a: p.face, len: 5, w: 1.8 }; this.ev({ k: 'wavefront', x: p.x, z: p.z, a: p.face, len: 5 }); for (const f of this.foes) if (!f.dead && !f.hidden && inShape(s, f.x, f.z, f.r)) this.hit(f, 0.6, { knock: 1 }); } }
     else if (h === 'ren') { const wide = p.wake && this.has('ren32'), hs = this.arcFoes(b.range! * (wide ? 1.3 : 1), wide ? 150 : b.half!); p.wake = false; for (const f of hs) { this.hit(f, 1, { basic: true, knock: 1.2 }); this.bleed(f, 1); } if (hs.some(f => !f.def.breaks)) this.addPip(); if (p.prime) { p.prime = false; const h2 = this.arcFoes(b.range! * 1.15, 90); this.ev({ k: 'primecut', x: p.x, z: p.z, a: p.face }); for (const f of h2) this.hit(f, 1.2, { knock: 1.4, heavy: true }); } }
-    else if (h === 'kit') this.shoot('arrow', p.face, 1, { pip: true, pierce: this.has('kit11') ? 1 : 0, mark: true, target: this.assist ? this.pick(b.range!, b.half!) : null });
-    else { p.shots++; this.shoot('spark', p.face, p.shield && this.has('sera32') ? 1.25 : 1, { pip: true, fork: this.has('sera21') && p.shots % 3 === 0, target: this.assist ? this.pick(b.range!, b.half!) : null }); if (this.stats.worn.has('smallvoices') && p.shots % 4 === 0) this.addPip(); }
+    else if (h === 'kit') this.shoot('arrow', p.face, 1, { pip: true, pierce: this.has('kit11') ? 1 : 0, mark: true, target: mark() });
+    else { p.shots++; this.shoot('spark', p.face, p.shield && this.has('sera32') ? 1.25 : 1, { pip: true, fork: this.has('sera21') && p.shots % 3 === 0, target: mark() }); if (this.stats.worn.has('smallvoices') && p.shots % 4 === 0) this.addPip(); }
   }
   shoot(k: Shot['k'], a: number, pct: number, o: Partial<Shot> = {}) { const p = this.p, x = o.sx ?? p.x + Math.cos(a) * 0.45, z = o.sz ?? p.z + Math.sin(a) * 0.45; this.shots.push({ id: this.ids++, k, x, z, px: x, pz: z, a, speed: k === 'arrow' ? 17 : k === 'return' ? 15 : 12, left: k === 'arrow' ? this.hd.basic.range! + 1.5 : k === 'return' ? 7 : 9, pct, pierce: 0, hit: new Set(), pip: false, sx: x, sz: z, target: null, bounce: 0, trap: false, fork: false, dead: false, mark: false, fin: this.closing, ...o }); this.ev({ k: 'shoot', x, z, a, what: k }); }
   castTech(c: Cast): boolean {
@@ -239,9 +251,9 @@ export class World {
   private act(i: Intent) {
     const p = this.p, m = Math.min(1, Math.hypot(i.mx, i.mz)), dir = m > 0.05 ? Math.atan2(i.mz, i.mx) : p.face;
     if (p.act === 'level') i = { ...i, dodge: false, tech: null, fin: null, attack: false }; if (i.dodge) this.dodge(i); if (i.tech) { if (!this.castTech(i.tech)) this.ev({ k: 'denied', skill: 'tech' }); } if (i.fin) { if (!this.castFin(i.fin)) this.ev({ k: 'denied', skill: 'fin' }); }
-    if (p.act === 'basic') { if (!p.fired && p.t >= 0.17) { p.fired = true; this.fireBasic(); } if (p.t >= p.dur - 1e-9) { if (i.attack && this.hold <= 0) this.startBasic(); else { p.act = 'idle'; p.t = 0; } } }
+    if (p.act === 'basic') { if (!p.fired && p.t >= 0.17) { p.fired = true; this.fireBasic(i); } if (p.t >= p.dur - 1e-9) { if (i.attack && this.hold <= 0) this.startBasic(i); else { p.act = 'idle'; p.t = 0; } } }
     else if (p.act !== 'idle' && p.act !== 'run') { if (p.t >= p.dur) { p.act = 'idle'; p.t = 0; } }
-    if ((p.act === 'idle' || p.act === 'run') && i.attack && p.since >= T.basicInterval - 1e-9) this.startBasic();
+    if ((p.act === 'idle' || p.act === 'run') && i.attack && p.since >= T.basicInterval - 1e-9) this.startBasic(i);
     let v = T.move.speed * (1 + this.stats.speed / 100) * (p.haste > 0 ? 1.2 : 1), vx = 0, vz = 0;
     if (p.act === 'level') v = 0; if (p.act === 'dodge') { vx = p.dx; vz = p.dz; } else if (p.act === 'tech' && this.stats.hero === 'ren') { if (p.t < 0.18) { vx = p.dx; vz = p.dz; } }
     else if (this.hold <= 0) { if (p.act === 'basic') v *= T.move.attackMul; else if (p.act === 'fin') v *= 0.12; else if (p.act === 'tech') v *= 0.35; else if (i.aim) v *= T.move.aimMul; if (m > 0.05) { v *= evenPace(dir, this.tilt); vx = Math.cos(dir) * v * m; vz = Math.sin(dir) * v * m; } }

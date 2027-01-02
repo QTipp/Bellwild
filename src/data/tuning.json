@@ -4,6 +4,7 @@
   "start": { "crowns": 45, "brass": 0, "armour": { "ada": 18, "kit": 0, "sera": 0, "ren": 6 } },
   "pips": { "max": 5, "finisher": 3 },
   "basicInterval": 0.55,
+  "lean": 12,
   "move": { "speed": 4.3, "even": 0.6, "attackMul": 0.42, "aimMul": 0.7, "radius": 0.34 },
   "dodge": { "cooldown": 1.2, "invuln": 0.22, "time": 0.3, "distance": 3.1 },
   "armourK": 100,

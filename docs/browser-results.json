@@ -198,76 +198,82 @@
    ]
   },
   "controls": {
-   "build": "06ba9f0e2e6d",
-   "date": "2027-01-02T16:11:44.645Z",
+   "build": "cfebe9013abc",
+   "date": "2027-01-02T17:20:59.559Z",
    "rows": [
     {
      "name": "attack, skill, finisher and dodge are on screen wherever she is, whichever way the phone is held, and work in town too",
      "ok": true,
-     "ms": 58269,
+     "ms": 65767,
      "note": "844×390, 667×375, 390×760"
     },
     {
      "name": "move while aiming a skill, and it lands where the thumb pointed",
      "ok": true,
-     "ms": 11989
+     "ms": 11991
+    },
+    {
+     "name": "Kit and Sera shoot where the thumb on the attack button points, find the nearest again when it rests in the middle, and walk all the while",
+     "ok": true,
+     "ms": 106331,
+     "note": "kit 844×390, sera 667×375, kit 390×844"
     },
     {
      "name": "drag back to cancel: no cast and no cooldown",
      "ok": true,
-     "ms": 10529
+     "ms": 11615
     },
     {
      "name": "swapping fingers never leaves a control stuck",
      "ok": true,
-     "ms": 21007
+     "ms": 20832
     },
     {
      "name": "leaving the app in the middle of a dodge pauses, forgets the fingers and casts nothing",
      "ok": true,
-     "ms": 13135
+     "ms": 13452
     },
     {
      "name": "losing the focus for a moment, as a page inside an app does all the time, neither pauses nor lets go of a finger",
      "ok": true,
-     "ms": 7706
+     "ms": 9836
     },
     {
      "name": "going somewhere else shows the chart, the name of the place and a bar that only fills up, and then makes way by itself",
      "ok": true,
-     "ms": 6897,
+     "ms": 7842,
      "note": "17 looks"
     },
     {
      "name": "nothing that opens on a tap has to wait for its picture: maps, portraits, pages and faces are all there already",
      "ok": true,
-     "ms": 15813,
+     "ms": 15984,
      "note": "21 pages and nothing fetched"
     },
     {
      "name": "the sprite viewer shows whoever is picked, whole, on a small phone, and has a way out",
      "ok": true,
-     "ms": 3615
+     "ms": 3907
     },
     {
      "name": "portrait pauses behind a hint and turning back resumes safely",
      "ok": true,
-     "ms": 7561
+     "ms": 8251
     },
     {
      "name": "a phone that won’t turn can play sideways: stick, buttons and aiming all follow",
      "ok": true,
-     "ms": 12550
+     "ms": 13856
     },
     {
      "name": "a double tap at the forge pays once, and so does one on the counter",
      "ok": true,
-     "ms": 5759
+     "ms": 6868
     },
     {
      "name": "attack toggle, left-handed layout and large text",
      "ok": true,
-     "ms": 10890
+     "ms": 12385
     }
    ]
   },
@@ -449,20 +455,20 @@
    ]
   },
   "lane": {
-   "build": "18d72096df6c",
-   "date": "2027-01-02T15:05:53.300Z",
+   "build": "cfebe9013abc",
+   "date": "2027-01-02T17:15:32.931Z",
    "rows": [
     {
      "name": "Ada walks in with both thumbs, and the next story may skip it",
      "ok": true,
-     "ms": 103389,
-     "note": "69 s at six tenths of the speed; 1 dodges, 1 braces, 1 peals"
+     "ms": 113276,
+     "note": "79 s at six tenths of the speed; 1 dodges, 1 braces, 1 peals"
     },
     {
      "name": "Sera does the same left-handed on a small phone",
      "ok": true,
-     "ms": 104022,
-     "note": "87 s; 1 dodges, 1 pools, 1 flares"
+     "ms": 93207,
+     "note": "76 s; 1 dodges, 1 pools, 1 flares"
     }
    ]
   },
