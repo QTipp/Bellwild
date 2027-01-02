@@ -9,7 +9,7 @@ npm ci
 npm run all
 ```
 
-The archive omits `dist/` and `node_modules/`. The build tool regenerates both forms of the game locally. The original asset packs and their checksums are included. The opening art and audio are runtime assets and should travel with the source.
+The repository has the built game in `dist/web/`, which is what GitHub Pages serves, so build and commit it with every change. The one-file form is too large for GitHub, and the build tool makes it locally. The original asset packs and their checksums are included. The opening art and audio are runtime assets and should travel with the source.
 
 ## The regions, the optional bosses and the campaign (newest)
 

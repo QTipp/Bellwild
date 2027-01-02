@@ -9,8 +9,10 @@ GitHub Pages can serve this repository as it is. `README.md` has the steps.
 | `index.html` in the top folder | Leads to the game in `dist/web/` |
 | `src/begin.js`, `src/sw.js` | Starting the game, and the copy kept for playing offline. The first visit fetched all 149 MB. Now it is 12 MB to the title and 26 MB to the first steps, and the rest comes as it is needed, or in the background once the game is on the Home Screen. A newer version fetches only the files that have changed |
 | Settings | On the Home Screen it shows how much of the game is on the device. The music and sound sliders no longer have a white box behind them |
+| `edges()` and `resize()` in `src/main.ts` | Full screen on an iPhone, the menus are laid out by the room that the island, the rounded corners and the home bar leave. Before, they went by the whole screen, so the labels over the bag and on the hero page ran onto their frames |
 | `near()` in `src/sim/game.ts` | With a full bag, something lying at her feet could take the gold button from a way out or a person. Now it waits its turn |
 | `tests/browser/offline.mjs` | A first visit, the Home Screen, a newer version and a server that has gone |
+| `tests/browser/layout.mjs` | Three iPhones held sideways as well, and a check that every label keeps inside its frame |
 
 ## Every enemy redrawn
 

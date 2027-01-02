@@ -7,28 +7,24 @@ Built with HTML5, TypeScript and its own small WebGL2 renderer, bundled locally.
 
 ## Play it now
 
-**On a computer.** Unzip `Bellwild-Play.zip` and open `Bellwild.html` in Chrome, Edge, Safari or Firefox. That one file is the whole game. It is too large for GitHub, so to make your own run `npm ci` and `npm run build`, then open `dist/bellwild-offline.html`.
+Open <https://qtipp.github.io/Bellwild/> on a phone or a computer.
 
-**On your phone, over your own Wi-Fi.** You need Node 22.18 or later on a computer. (The project ZIP comes without `dist/`, so build it first.)
+**On a phone**, use Add to Home Screen, which gives it the full screen. Then open it from there and turn the phone sideways.
+
+On an iPhone, do that before you start a story. The Home Screen copy keeps its own saves, so one begun in Safari won't be in it. Safari also clears a site's saves if you leave it for a week, and the Home Screen copy is spared that.
+
+The first visit fetches about 26 MB before you are playing, and the rest as you reach it. Opened from the Home Screen, the game also keeps the rest of itself while you play (149 MB in all). Settings shows how far it has got, and once it says Ready you can play without a signal. After an update, the next launch fetches only what has changed.
+
+**Where that address comes from.** GitHub Pages serves it straight from this repository, so a push to `main` reaches it a few minutes later. To do the same with a copy of your own, open its Settings, then Pages. Leave the source as "Deploy from a branch", pick `main` and `/ (root)`, and press Save. Any other https host works too: give it the contents of `dist/web`.
+
+**Without the internet at all.** Run `npm ci` and `npm run build`, then open `dist/bellwild-offline.html` in a browser on a computer. That one file is the whole game. At 198 MB it is too large for GitHub and for most phones.
+
+**From your own computer, over Wi-Fi.** You need Node 22.18 or later.
 
 1. In this folder, run `node tools/serve.mjs`
 2. Open the "On your phone" address it prints, using Safari on iPhone or Chrome on Android
-3. Turn the phone sideways
 
 This route needs the computer to stay on, because phones only allow offline storage on secure (https) addresses.
-
-**On your phone, from GitHub Pages.** This repository is ready for it.
-
-1. In the repository, open Settings, then Pages
-2. Under "Build and deployment", leave the source as "Deploy from a branch"
-3. Pick the `main` branch and the `/ (root)` folder, then press Save
-4. Wait a few minutes, then open `https://YOUR-NAME.github.io/Bellwild/`
-
-On the phone, use Add to Home Screen to play it full screen. Anyone who has the address can play it.
-
-The first visit fetches about 26 MB before you are playing, and the rest as you reach it. Opened from the Home Screen, the game also keeps the rest of itself while you play (149 MB in all). Settings shows how far it has got, and once it says Ready you can play without a signal. After each push the next launch fetches only what has changed.
-
-Any other https host works too: give it the contents of `dist/web`.
 
 ## Working on the source
 
@@ -59,7 +55,7 @@ Settings has aim assist, tap-to-keep-attacking, a left-handed layout, large text
 
 | | |
 | --- | --- |
-| `dist/` | The built game. `web/` is the installable one, and `bellwild-offline.html` is the same thing in one file. GitHub has only `web/`, and the project ZIP has neither |
+| `dist/` | The built game. `web/` is the one on the web, and the one that can be installed. `bellwild-offline.html` is the same thing in one file, and only your own build has it |
 | `src/sim/` | The rules and fights. No screen code, so tests can play it |
 | `src/render/`, `src/ui/`, `src/input/`, `src/audio/`, `src/save/` | Drawing, menus, touch, sound and saves |
 | `src/data/` | **Everything you can edit**: heroes, talents, items, enemies, rooms, story and tuning |

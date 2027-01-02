@@ -18,6 +18,6 @@ self.addEventListener('install', e => e.waitUntil(open().then(c => Promise.all(O
 self.addEventListener('activate', e => e.waitUntil((async () => { for (const k of await caches.keys()) if (k.startsWith('bellwild-') && k !== NAME) await caches.delete(k); const c = await open(), now = new Set(Object.keys(FILES).map(key)); for (const q of await c.keys()) if (!now.has(q.url)) await c.delete(q); await self.clients.claim(); })()));
 self.addEventListener('message', e => { if (e.data === 'go') self.skipWaiting(); else if (e.data === 'more') e.waitUntil(more().then(q => e.source?.postMessage({ bellwild: q })).catch(() => 0)); });
 self.addEventListener('fetch', e => {
-  const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== self.location.origin || !u.pathname.startsWith(HERE)) return; const f = decodeURIComponent(u.pathname.slice(HERE.length)) || 'index.html'; if (!Object.hasOwn(FILES, f)) return;
+  const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== self.location.origin || !u.pathname.startsWith(HERE)) return; const f = decodeURIComponent(u.pathname.slice(HERE.length)) || 'index.html'; if (!FILES[f]) return;
   e.respondWith((async () => { const c = await open(), kept = await c.match(key(f)); if (kept) return kept; const r = await fetch(u.pathname, { cache: 'no-cache' }); if (r.ok) try { e.waitUntil(keep(c, f, r.clone()).catch(() => 0)); } catch { /* it can be kept another time */ } return r; })());
 });
