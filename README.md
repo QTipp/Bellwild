@@ -17,7 +17,7 @@ The first visit fetches about 26 MB before you are playing, and the rest as you 
 
 **Where that address comes from.** GitHub Pages serves it straight from this repository, so a push to `main` reaches it a few minutes later. To do the same with a copy of your own, open its Settings, then Pages. Leave the source as "Deploy from a branch", pick `main` and `/ (root)`, and press Save. Any other https host works too: give it the contents of `dist/web`.
 
-**Without the internet at all.** Run `npm ci` and `npm run build`, then open `dist/bellwild-offline.html` in a browser on a computer. That one file is the whole game. At 198 MB it is too large for GitHub and for most phones.
+**Without the internet at all.** Run `npm ci` and `npm run build`, then open `dist/bellwild-offline.html` in a browser on a computer. That one file is the whole game. At about 200 MB it is too large for GitHub and for most phones.
 
 **From your own computer, over Wi-Fi.** You need Node 22.18 or later.
 

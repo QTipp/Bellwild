@@ -82,7 +82,7 @@
 - **The hatch opens when Nell asks you to open it**, and stays open.
 - **The taut cord runs on upward.** The supplied piece stops at head height, so its own top rows repeat until they fade out of sight.
 - **Later-act floors end exactly where walking ends**, so arenas are round and slanting bridges are straight. Cranes, gears, statues and bookcases that stood in open water now have stone islands.
-- **Paintings from the brief** appear only as the title picture, portraits and hero line-up. The playable world never uses them, apart from the cat and the ducks, which are cut-outs from the paintings.
+- **Paintings from the brief** appear only as the title picture, portraits, hero line-up and the bell on the Home Screen icon. The playable world never uses them, apart from the cat and the ducks, which are cut-outs from the paintings.
 - **Fonts:** Cardo for titles and buttons, and Lora for reading.
 
 ## Fights

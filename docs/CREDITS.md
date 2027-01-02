@@ -18,6 +18,7 @@
 | Moving banners, lanterns, candles, braziers, furnaces, gears, desk lamps and tower clockwork (14 loops, 272 drawings) | Supplied scenery-loops pack. Unmodified, checksums in `art/scenery-loops.sha256` |
 | The helper that times those loops | Supplied with the pack (`src/render/scenery-motion.ts`). Unmodified |
 | Portraits, hero line-up and title | Cropped from the brief's paintings, or from the supplied sprites |
+| The Home Screen icon | The bell from the brief's title painting, cut out and set in front of a sun drawn in code (`tools/icon.py`, with the full size in `art/icon`) |
 | The quay’s and orchard’s first scenery, water, round arena floors, carpets, planks, effects | Drawn in code for this game (`tools/forge`) |
 | Prologue | Four original illustrations generated for Bellwild with OpenAI image generation. Composed for the opening in `assets/ui/prologue.jpg` |
 | Music and sound | Seven instrumental loops and eleven effects made for Bellwild with OpenAI Sound, edited, mixed and encoded for local use. The original synthesis code supplies ambience, additional cues and fallback playback, and the drums, strings, horn, anvils, clock and bells that join the boss music |
