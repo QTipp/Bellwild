@@ -1,6 +1,18 @@
 # What changed
 
-## Every enemy redrawn (newest)
+## Playing it from a web address (newest)
+
+GitHub Pages can serve this repository as it is. `README.md` has the steps.
+
+| | |
+| --- | --- |
+| `index.html` in the top folder | Leads to the game in `dist/web/` |
+| `src/begin.js`, `src/sw.js` | Starting the game, and the copy kept for playing offline. The first visit fetched all 149 MB. Now it is 12 MB to the title and 26 MB to the first steps, and the rest comes as it is needed, or in the background once the game is on the Home Screen. A newer version fetches only the files that have changed |
+| Settings | On the Home Screen it shows how much of the game is on the device. The music and sound sliders no longer have a white box behind them |
+| `near()` in `src/sim/game.ts` | With a full bag, something lying at her feet could take the gold button from a way out or a person. Now it waits its turn |
+| `tests/browser/offline.mjs` | A first visit, the Home Screen, a newer version and a server that has gone |
+
+## Every enemy redrawn
 
 All 78 enemies and bosses have new drawings: the 17 from the first animation pack and the 61 of the bestiary. Only the art changed. Names, places, health, speed, reach, damage, warnings, interrupts, drops and saves are as they were, and so is everything about the heroes, Pip, the townspeople and the scenery.
 

@@ -114,6 +114,15 @@ The consequences are narrative. Some answers also place props on the next visit,
 - **Pip** — His eight sheets are in `art/footwork/pip/`, as supplied. `src/render/motion.ts` lays their clips over the animation pack's, which keeps only his sleep. He faces any of eight ways with the same helper as the heroes, keeps his stride through a turn and holds his heading when he stops. Each attack is settled as it starts: a leaping bite, or a scratch every other time when his target is within `pip.beside` metres (`src/data/animations.json`). The contact drawing of either lands on the fight's own hit, and there is only ever one hit.
 - **World** — Check the boardwalk below Hearth Quay’s market, both Orchard detours, the sluice and casting catwalks, the Archive reading loop, and the bridges on the later Tower climbs. Approach the clockwork arenas and check the warnings against the new floors. The four `src/data/rooms*.json` files define geometry and dressing. The renderer bakes brass borders and thirteen-division dials into the floor mesh in `src/render/room.ts`. Each region has its own lighting and water in `src/render/looks.ts`.
 
+## Playing from a web address
+
+The pack in `dist/web` is meant for any https host. `src/begin.js` goes into its `index.html` and starts the game. `src/sw.js` becomes its service worker, and `tools/build.mjs` gives it a list of every file with a hash of its contents.
+
+- A first visit plays at once. The worker keeps the program, and from then on whatever the game fetches
+- `?keep` in the address does what the Home Screen does: it goes on to keep everything. `document.documentElement.dataset.left` counts down to 0
+- On later launches it looks for a newer worker for up to five seconds, lets it take over and reloads before anything has begun
+- The page on Claude and the one-file game have neither. Neither needs them
+
 ## Audio
 
 The seven instrumental loops use local MP3s. The title, opening, rest stops and ending share **home**. Each region uses its own music and all bosses share **hunt**, with layers over it that differ for each boss (below). Eleven WAVs supply the bell, blade sounds, impacts, three footsteps, lock, coin and chime. Music crossfades when cues change. The original Web Audio code supplies other cues, water, voices and a fallback for unavailable recordings. Audio starts with user interaction.

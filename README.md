@@ -1,7 +1,7 @@
 # Bellwild
 
 An offline, landscape action RPG for two thumbs. Four heroes, a harbour town and four regions beyond it, twenty chapters, 46 optional quests, 40 bosses and three endings.
-Built with HTML5, TypeScript and its own small WebGL2 renderer, bundled locally. It has no runtime dependencies and never uses the network while you play.
+Built with HTML5, TypeScript and its own small WebGL2 renderer, bundled locally. It has no runtime dependencies, no accounts and no tracking. It never contacts anything but the place it was opened from, and plays without a signal once it is on your device.
 
 **Drawing for Bellwild?** Start with [docs/FOR_ASTRA.md](docs/FOR_ASTRA.md). It says where every sheet is and which ones to send again.
 
@@ -24,7 +24,11 @@ This route needs the computer to stay on, because phones only allow offline stor
 3. Pick the `main` branch and the `/ (root)` folder, then press Save
 4. Wait a few minutes, then open `https://YOUR-NAME.github.io/Bellwild/`
 
-On the phone, use Add to Home Screen to play it full screen. Anyone who has the address can play it. Any other https host works too: give it the contents of `dist/web`.
+On the phone, use Add to Home Screen to play it full screen. Anyone who has the address can play it.
+
+The first visit fetches about 26 MB before you are playing, and the rest as you reach it. Opened from the Home Screen, the game also keeps the rest of itself while you play (149 MB in all). Settings shows how far it has got, and once it says Ready you can play without a signal. After each push the next launch fetches only what has changed.
+
+Any other https host works too: give it the contents of `dist/web`.
 
 ## Working on the source
 

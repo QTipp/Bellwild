@@ -104,9 +104,11 @@
 
 ## Technical
 
-- The renderer is written for this game in WebGL2 instead of using a library. That keeps the whole program under 0.4 MB, including the animation index, and gives exact control over pixels.
-- Character sheets stay as the pack saved them, one byte per pixel plus a colour table. That needs a quarter of the usual graphics memory, at most about 42 MB in the busiest room. Each room loads its own people and lets the last room's go.
+- The renderer is written for this game in WebGL2 instead of using a library. That keeps the whole program to 1.4 MB, with every quest, line of dialogue and the animation index in it, and gives exact control over pixels.
+- Character sheets stay as the pack saved them, one byte per pixel plus a colour table. That needs a quarter of the usual graphics memory, at most about 60 MB in the busiest room. Each room loads its own people and lets the last room's go.
 - On a phone held upright the game pauses with a rotate hint, as the brief asks. A button there lays the game on its side for apps and phones whose screen won't turn.
 - Fights run at a fixed 60 steps per second and are repeatable from a seed.
+- On a web address of its own, the game keeps a copy of itself for playing offline. It fetches what a place needs when she gets there, and only on the Home Screen does it go on to keep the rest: somebody having a look in a browser tab shouldn't pay for 149 MB. Each file is kept by its own contents, so a newer version fetches only what has changed.
+- A newer version takes over before the game begins, never in the middle. If it can't be had within five seconds, the copy on the phone opens instead.
 - Each save slot keeps two checksummed copies. A damaged one is skipped.
 - If a phone can't keep up, resolution and particles drop first, then bloom. The art stays the same.
