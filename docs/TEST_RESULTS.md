@@ -1,12 +1,12 @@
 # Test results
 
-Build `1c3ca46afee1`, 2027-01-02. Written by `node tools/report.mjs` from the runs themselves.
+Build `5eafaf83d6d4`, 2027-01-02. Written by `node tools/report.mjs` from the runs themselves.
 
 | Suite | Result |
 | --- | --- |
 | Type check | pass |
-| Rules, fights, rooms, quests, campaigns, conversations, animations, scenery | 372 of 372 pass |
-| Browser: art, moving scenery, animations, layout, touch, maps, quests, offline, sound, opening, conversations, full playthrough | 62 of 62 pass (8 on an earlier build) |
+| Rules, fights, rooms, quests, campaigns, conversations, animations, scenery | 373 of 373 pass |
+| Browser: art, moving scenery, animations, layout, touch, maps, quests, offline, sound, opening, conversations, full playthrough | 70 of 70 pass (44 on an earlier build) |
 
 Machine: Intel(R) Xeon(R) Processor @ 2.30GHz, 2 cores, Linux 6.18.44, Node v22.24.0. Browser: headless Chrome with software graphics.
 
@@ -51,6 +51,12 @@ These numbers say the logic is cheap and memory holds steady. They are **not** a
 - Pass: 734×315: every menu and control fits (33 menus, 238 buttons)
 - Pass: 734×315, large text: every menu and control fits (33 menus, 235 buttons)
 - Pass: 390×844, laid on its side: every menu and control fits (33 menus, 252 buttons)
+- Pass: 852×393 full screen on an iPhone: every menu and control fits (33 menus, 246 buttons)
+- Pass: 852×393 full screen on an iPhone, large text: every menu and control fits (33 menus, 245 buttons)
+- Pass: 812×375 full screen on an iPhone: every menu and control fits (33 menus, 245 buttons)
+- Pass: 812×375 full screen on an iPhone, large text: every menu and control fits (33 menus, 241 buttons)
+- Pass: 956×440 full screen on an iPhone: every menu and control fits (33 menus, 254 buttons)
+- Pass: 956×440 full screen on an iPhone, large text: every menu and control fits (33 menus, 254 buttons)
 
 **Conversations**
 
@@ -70,8 +76,8 @@ These numbers say the logic is cheap and memory holds steady. They are **not** a
 - Pass: Pip runs all eight ways, leaps in to bite, scratches what is beside him, and still sleeps (1,1 s  0,1 sw  -1,1 w  -1,0 nw  -1,-1 n  0,-1 ne  1,-1 e  1,0 se)
 - Pass: Mara gestures while she speaks, then listens; everyone else waits
 - Pass: Townsfolk with no fixed place stroll; everyone at a counter stays put (both townsfolk walked)
-- Pass: Every room loads the people it needs before it shows them, and lets the last room’s go (most 59 MB (court), slowest load 3653 ms here)
-- Pass: On a phone six times slower the same fight plays, with whole moves and nothing missed (5 pictures a second, 8 of 8 swings landed)
+- Pass: Every room loads the people it needs before it shows them, and lets the last room’s go (most 59 MB (court), slowest load 3020 ms here)
+- Pass: On a phone six times slower the same fight plays, with whole moves and nothing missed (7 pictures a second, 11 of 11 swings landed)
 
 **Real multi-touch**
 
@@ -81,7 +87,7 @@ These numbers say the logic is cheap and memory holds steady. They are **not** a
 - Pass: swapping fingers never leaves a control stuck
 - Pass: leaving the app in the middle of a dodge pauses, forgets the fingers and casts nothing
 - Pass: losing the focus for a moment, as a page inside an app does all the time, neither pauses nor lets go of a finger
-- Pass: going somewhere else shows the chart, the name of the place and a bar that only fills up, and then makes way by itself (16 looks)
+- Pass: going somewhere else shows the chart, the name of the place and a bar that only fills up, and then makes way by itself (17 looks)
 - Pass: nothing that opens on a tap has to wait for its picture: maps, portraits, pages and faces are all there already (21 pages and nothing fetched)
 - Pass: the sprite viewer shows whoever is picked, whole, on a small phone, and has a way out
 - Pass: portrait pauses behind a hint and turning back resumes safely
@@ -91,13 +97,15 @@ These numbers say the logic is cheap and memory holds steady. They are **not** a
 
 **Offline and saving**
 
-- Pass: the installed site starts a new journey with the network and the server gone (423 files stored on the first visit)
+- Pass: a first visit keeps what the game needs and whatever she has used, and that much plays again with the server gone (202 of 422 files kept)
+- Pass: on the Home Screen all of it is kept, a few files at a time, and then a new journey starts with the network and the server gone (422 files kept)
+- Pass: a newer version takes over before the game begins and fetches only what has changed, and one that can’t be reached keeps nobody waiting (opens alone in 0.7 s, 1 file fetched for the newer version)
 - Pass: the single file opens from disk, plays, saves and continues (198.0 MB)
 - Pass: blocked storage still plays, and says so
 
 **Music and sound effects**
 
-- Pass: the boss music builds with every phase, and lets go when she falls or the boss does (loudness 0.037, 0.049, 0.072 in phases 1, 2 and 3)
+- Pass: the boss music builds with every phase, and lets go when she falls or the boss does (loudness 0.036, 0.050, 0.079 in phases 1, 2 and 3)
 - Pass: the score and sound effects decode on mobile web (home, quay, wild, forge, abyss, crown, hunt and 11 effects)
 - Pass: the score and sound effects decode offline (home, quay, wild, forge, abyss, crown, hunt and 11 effects)
 
@@ -109,7 +117,7 @@ These numbers say the logic is cheap and memory holds steady. They are **not** a
 
 - Pass: the first defeat plays the good side of the loaf, then restarts the room at full health
 - Pass: the bag, keepsakes, memories and the loft by touch
-- Pass: Ada: the whole story, every ending, credits and album (246 real taps, 32 minutes of game time, level 20, tempering 8/8/8/7, 9 keepsakes)
+- Pass: Ada: the whole story, every ending, credits and album (247 real taps, 30 minutes of game time, level 20, tempering 8/8/7/7, 11 keepsakes)
 - Pass: Kit: a new save, title to the changed bakery, closed and reopened (23 real taps)
 - Pass: Sera: a new save, title to the waiting bakery, closed and reopened (23 real taps)
 - Pass: Ren: a new save, title to the waiting bakery, closed and reopened (23 real taps)
@@ -128,8 +136,8 @@ These numbers say the logic is cheap and memory holds steady. They are **not** a
 
 **The walk into town**
 
-- Pass: Ada walks in with both thumbs, and the next story may skip it (81 s at six tenths of the speed; 1 dodges, 3 braces, 1 peals)
-- Pass: Sera does the same left-handed on a small phone (78 s; 1 dodges, 1 pools, 1 flares)
+- Pass: Ada walks in with both thumbs, and the next story may skip it (69 s at six tenths of the speed; 1 dodges, 1 braces, 1 peals)
+- Pass: Sera does the same left-handed on a small phone (87 s; 1 dodges, 1 pools, 1 flares)
 
 **The three maps**
 
@@ -348,6 +356,7 @@ These numbers say the logic is cheap and memory holds steady. They are **not** a
 - Pass: leaders: tougher, named for their habit, and each changes how the pack fights
 - Pass: every new mask belonged to somebody: a name, a line for the journal, and a blank white face in the story’s words
 - Pass: with a full bag a find stays where it fell, can be swapped for, and comes along once there is room
+- Pass: something she has no room for never takes the gold button from the way out, or from somebody to talk to
 - Pass: coins count as they land, and nothing that fell is lost by leaving
 - Pass: The Hollow Hart: three parts, each pressing harder than the first, with something to eat in between
 - Pass: The Brass Foreman: three parts, each pressing harder than the first, with something to eat in between

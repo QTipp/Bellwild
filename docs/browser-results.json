@@ -1,122 +1,122 @@
 {
  "runs": {
   "layout": {
-   "build": "06ba9f0e2e6d",
-   "date": "2027-01-02T16:07:34.285Z",
+   "build": "5eafaf83d6d4",
+   "date": "2027-01-02T16:39:17.131Z",
    "rows": [
     {
      "name": "667×375: every menu and control fits",
      "ok": true,
-     "ms": 11247,
+     "ms": 15063,
      "note": "33 menus, 247 buttons"
     },
     {
      "name": "667×375, large text: every menu and control fits",
      "ok": true,
-     "ms": 10674,
+     "ms": 13625,
      "note": "33 menus, 241 buttons"
     },
     {
      "name": "844×390: every menu and control fits",
      "ok": true,
-     "ms": 11990,
+     "ms": 18394,
      "note": "33 menus, 252 buttons"
     },
     {
      "name": "844×390, large text: every menu and control fits",
      "ok": true,
-     "ms": 12508,
+     "ms": 17636,
      "note": "33 menus, 247 buttons"
     },
     {
      "name": "932×430: every menu and control fits",
      "ok": true,
-     "ms": 12785,
+     "ms": 19372,
      "note": "33 menus, 259 buttons"
     },
     {
      "name": "932×430, large text: every menu and control fits",
      "ok": true,
-     "ms": 12741,
+     "ms": 20198,
      "note": "33 menus, 258 buttons"
     },
     {
      "name": "814×352: every menu and control fits",
      "ok": true,
-     "ms": 13514,
+     "ms": 19093,
      "note": "33 menus, 248 buttons"
     },
     {
      "name": "814×352, large text: every menu and control fits",
      "ok": true,
-     "ms": 13628,
+     "ms": 15228,
      "note": "33 menus, 246 buttons"
     },
     {
      "name": "734×315: every menu and control fits",
      "ok": true,
-     "ms": 12876,
+     "ms": 14758,
      "note": "33 menus, 238 buttons"
     },
     {
      "name": "734×315, large text: every menu and control fits",
      "ok": true,
-     "ms": 12801,
+     "ms": 15379,
      "note": "33 menus, 235 buttons"
     },
     {
      "name": "390×844, laid on its side: every menu and control fits",
      "ok": true,
-     "ms": 13254,
+     "ms": 17655,
      "note": "33 menus, 252 buttons"
     },
     {
      "name": "852×393 full screen on an iPhone: every menu and control fits",
      "ok": true,
-     "ms": 13242,
+     "ms": 14573,
      "note": "33 menus, 246 buttons"
     },
     {
      "name": "852×393 full screen on an iPhone, large text: every menu and control fits",
      "ok": true,
-     "ms": 13168,
+     "ms": 15385,
      "note": "33 menus, 245 buttons"
     },
     {
      "name": "812×375 full screen on an iPhone: every menu and control fits",
      "ok": true,
-     "ms": 12757,
+     "ms": 14290,
      "note": "33 menus, 245 buttons"
     },
     {
      "name": "812×375 full screen on an iPhone, large text: every menu and control fits",
      "ok": true,
-     "ms": 12498,
+     "ms": 16663,
      "note": "33 menus, 241 buttons"
     },
     {
      "name": "956×440 full screen on an iPhone: every menu and control fits",
      "ok": true,
-     "ms": 12852,
+     "ms": 14150,
      "note": "33 menus, 254 buttons"
     },
     {
      "name": "956×440 full screen on an iPhone, large text: every menu and control fits",
      "ok": true,
-     "ms": 13126,
+     "ms": 14139,
      "note": "33 menus, 254 buttons"
     }
    ]
   },
   "dialogue": {
-   "build": "18d72096df6c",
-   "date": "2027-01-02T15:54:05.800Z",
+   "build": "5eafaf83d6d4",
+   "date": "2027-01-02T16:34:35.479Z",
    "rows": [
     {
      "name": "talk, decline, make a promise, check the journal, reload and hear from Pell",
-     "ok": false,
-     "ms": 56269,
-     "note": "page.tap: Target page, context or browser has been closed\nBrowser logs:\n\n[pid=24742][err] [24792:24848:0102/152244.445521:ERROR:net/socket/socket_posix.cc:121] CreatePlatformSocket() failed: Address family not supported by protocol (97)\n[pid=24742][err] [24792:24848:0102/152244.445623:ERROR:net/socket/socket_posix.cc:121] CreatePlatformSocket() failed: Address family not supported by protocol (97)\n[pid=24742][err] [24792:24848:0102/152244.445714:ERROR:net/socket/socket_posix.cc:121] CreatePlatformSocket() failed: Address family not supported by protocol (97)\n[pid=24742][err] [24792:24848:0102/152244.445801:ERROR:net/socket/socket_posix.cc:121] CreatePlatformSocket() failed: Address family not supported by protocol (97)\n[pid=24742][err] [24792:24848:0102/152300.739216:ERROR:net/socket/socket_posix.cc:121] CreatePlatformSocket() failed: Address family not supported by protocol (97)\n[pid=24"
+     "ok": true,
+     "ms": 3219,
+     "note": "Large text, 667×375, Sera. Quest, Journal, Pell, Kit, forge and hatch verified."
     }
    ]
   },
@@ -151,19 +151,49 @@
    ]
   },
   "motion": {
-   "build": "c7ba77008ea7",
-   "date": "2027-01-02T15:55:27.182Z",
+   "build": "5eafaf83d6d4",
+   "date": "2027-01-02T16:27:50.232Z",
    "rows": [
+    {
+     "name": "All four heroes run, strike, use both skills and dodge in all eight directions",
+     "ok": true,
+     "ms": 168884,
+     "note": "160 moves seen on screen"
+    },
+    {
+     "name": "Running any way, she holds still on the screen: the camera and her pixels move as one",
+     "ok": true,
+     "ms": 23501,
+     "note": "at most 0.03 of a pixel between pictures"
+    },
+    {
+     "name": "Pip runs all eight ways, leaps in to bite, scratches what is beside him, and still sleeps",
+     "ok": true,
+     "ms": 46597,
+     "note": "1,1 s  0,1 sw  -1,1 w  -1,0 nw  -1,-1 n  0,-1 ne  1,-1 e  1,0 se"
+    },
     {
      "name": "Mara gestures while she speaks, then listens; everyone else waits",
      "ok": true,
-     "ms": 6607
+     "ms": 21030
+    },
+    {
+     "name": "Townsfolk with no fixed place stroll; everyone at a counter stays put",
+     "ok": true,
+     "ms": 16003,
+     "note": "both townsfolk walked"
+    },
+    {
+     "name": "Every room loads the people it needs before it shows them, and lets the last room’s go",
+     "ok": true,
+     "ms": 31018,
+     "note": "most 59 MB (court), slowest load 3020 ms here"
     },
     {
      "name": "On a phone six times slower the same fight plays, with whole moves and nothing missed",
      "ok": true,
-     "ms": 17053,
-     "note": "6 pictures a second, 10 of 10 swings landed"
+     "ms": 15898,
+     "note": "7 pictures a second, 11 of 11 swings landed"
     }
    ]
   },
@@ -467,14 +497,20 @@
    ]
   },
   "errands": {
-   "build": "c7ba77008ea7",
-   "date": "2027-01-02T15:54:59.558Z",
+   "build": "5eafaf83d6d4",
+   "date": "2027-01-02T16:34:32.253Z",
    "rows": [
     {
      "name": "a favour from the first word to the keepsake, with the arrow and the journal keeping up",
      "ok": true,
-     "ms": 51498,
+     "ms": 49165,
      "note": "asked, solved, decided, kept"
+    },
+    {
+     "name": "every riddle fits two sizes of phone and can be solved with a thumb",
+     "ok": true,
+     "ms": 349439,
+     "note": "36 riddles of 10 kinds"
     }
    ]
   }
